@@ -1,0 +1,15 @@
+ 1. lawyerswarn.com          available?   new to tracker risk=low    lawyers warn
+ 2. iceagent.ai              available?   new to tracker risk=low    ice agent
+ 3. lawyerswarn.ai           available?   new to tracker risk=low    lawyers warn
+ 4. agentfacessix.com        available?   new to tracker risk=low    agent faces six
+ 5. prisonincase.com         available?   new to tracker risk=low    prison in case
+ 6. agentfacessix.ai         available?   new to tracker risk=low    agent faces six
+ 7. openfloodgates.ai        available?   new to tracker risk=low    open floodgates
+ 8. prisonincase.ai          available?   new to tracker risk=low    prison in case
+ 9. burnhamsukeudeal.com     available?   new to tracker risk=low    burnham's uk eu deal
+10. birdphotography.ai       available?   steady         risk=low    bird photography
+11. burnhamsukeudeal.ai      available?   new to tracker risk=low    burnham's uk eu deal
+12. iceagent.com             taken        new to tracker risk=low    ice agent
+13. openfloodgates.com       taken        new to tracker risk=low    open floodgates
+14. iceagent.co              unknown (no RDAP for .co) new to tracker risk=low    ice agent
+15. lawyerswarn.co           unknown (no RDAP for .co) new to tracker risk=low    lawyers warn
