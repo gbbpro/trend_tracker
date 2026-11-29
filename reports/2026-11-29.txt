@@ -1,0 +1,15 @@
+ 1. stateelection.ai         available?   breaking out   risk=medium state election
+ 2. burnhamsukeudeal.com     available?   steady         risk=low    burnham's uk eu deal
+ 3. birdphotography.ai       available?   steady         risk=low    bird photography
+ 4. burnhamsukeudeal.ai      available?   steady         risk=low    burnham's uk eu deal
+ 5. stateelection.com        taken        breaking out   risk=medium state election
+ 6. civilwar.com             taken        new to tracker risk=medium civil war
+ 7. stateelection.co         unknown (no RDAP for .co) breaking out   risk=medium state election
+ 8. boxoffice.com            taken        new to tracker risk=medium box office
+ 9. civilwar.ai              taken        new to tracker risk=medium civil war
+10. boxoffice.ai             taken        new to tracker risk=medium box office
+11. civilwar.co              taken        new to tracker risk=medium civil war
+12. boxoffice.co             taken        new to tracker risk=medium box office
+13. birdphotography.com      taken        steady         risk=low    bird photography
+14. birdphotography.co       unknown (no RDAP for .co) steady         risk=low    bird photography
+15. burnhamsukeudeal.co      unknown (no RDAP for .co) steady         risk=low    burnham's uk eu deal
