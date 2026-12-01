@@ -1,0 +1,7 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,birdphotography.ai,available?,0.27,bird photography,steady,0.94,low,generic phrase,82.7,82.7,bluesky,Bird photography
+2,cryptotoken.com,taken,0.96,crypto token,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news","As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
+3,cryptotoken.ai,taken,0.77,crypto token,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news","As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
+4,cryptotoken.co,taken,0.63,crypto token,new to tracker,1.0,medium,sometimes appears as a proper noun,2.37,31.2,"bluesky,google_news","As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
+5,birdphotography.com,taken,0.34,bird photography,steady,0.94,low,generic phrase,11.81,11.81,bluesky,Bird photography
+6,birdphotography.co,unknown (no RDAP for .co),0.22,bird photography,steady,0.94,low,generic phrase,2.37,31.2,bluesky,Bird photography

@@ -1,0 +1,1030 @@
+{
+ "date": "2026-12-01",
+ "signals": [
+  {
+   "text": "cher",
+   "source": "google_trends",
+   "weight": 1000,
+   "entity": true
+  },
+  {
+   "text": "kel'el ware",
+   "source": "google_trends",
+   "weight": 1000,
+   "entity": true
+  },
+  {
+   "text": "hbo max black friday deal",
+   "source": "google_trends",
+   "weight": 1000,
+   "entity": true
+  },
+  {
+   "text": "travis etienne",
+   "source": "google_trends",
+   "weight": 1000,
+   "entity": true
+  },
+  {
+   "text": "faa",
+   "source": "google_trends",
+   "weight": 1000,
+   "entity": true
+  },
+  {
+   "text": "road rage",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "christmas at graceland",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "anzalone",
+   "source": "google_trends",
+   "weight": 1000,
+   "entity": true
+  },
+  {
+   "text": "ryan rollins",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "julian champagnie",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "source": "hackernews",
+   "weight": 831
+  },
+  {
+   "text": "Cryptanalytic result from Anthropic: paper title leaked",
+   "source": "hackernews",
+   "weight": 535
+  },
+  {
+   "text": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "source": "hackernews",
+   "weight": 491
+  },
+  {
+   "text": "Roc version 0.1.0, eight years in the making",
+   "source": "hackernews",
+   "weight": 450
+  },
+  {
+   "text": "We Must Pace the Frontier, Part 2",
+   "source": "hackernews",
+   "weight": 401
+  },
+  {
+   "text": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "source": "hackernews",
+   "weight": 385
+  },
+  {
+   "text": "CrowdGPT \u2013 A Collaboratively Trained AI",
+   "source": "hackernews",
+   "weight": 346
+  },
+  {
+   "text": "A 5090 has more transistors than existed on the planet in 1972",
+   "source": "hackernews",
+   "weight": 344
+  },
+  {
+   "text": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+   "source": "hackernews",
+   "weight": 332
+  },
+  {
+   "text": "Best Buy will officially sell physical media in stores again",
+   "source": "hackernews",
+   "weight": 232
+  },
+  {
+   "text": "Behringer shuts down its German development center after 37 Years",
+   "source": "hackernews",
+   "weight": 229
+  },
+  {
+   "text": "A Visual Guide to Agent Harnesses",
+   "source": "hackernews",
+   "weight": 201
+  },
+  {
+   "text": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "source": "hackernews",
+   "weight": 193
+  },
+  {
+   "text": "People must remain in control of the future",
+   "source": "hackernews",
+   "weight": 173
+  },
+  {
+   "text": "iOS on iPod Nano",
+   "source": "hackernews",
+   "weight": 173
+  },
+  {
+   "text": "Usb2shell: Root on Linux from a USB Plug-In",
+   "source": "hackernews",
+   "weight": 152
+  },
+  {
+   "text": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+   "source": "hackernews",
+   "weight": 145
+  },
+  {
+   "text": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+   "source": "hackernews",
+   "weight": 109
+  },
+  {
+   "text": "FujiKit \u2013 Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+   "source": "hackernews",
+   "weight": 99
+  },
+  {
+   "text": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles",
+   "source": "hackernews",
+   "weight": 84
+  },
+  {
+   "text": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "source": "hackernews",
+   "weight": 80
+  },
+  {
+   "text": "ItaliaCiv",
+   "source": "hackernews",
+   "weight": 76
+  },
+  {
+   "text": "How to Crochet Hyperbolic Space",
+   "source": "hackernews",
+   "weight": 55
+  },
+  {
+   "text": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+   "source": "hackernews",
+   "weight": 46
+  },
+  {
+   "text": "Rail Cube in Prolog",
+   "source": "hackernews",
+   "weight": 35
+  },
+  {
+   "text": "Show HN: Understanding FAT16 \u2013 an interactive filesystem explainer",
+   "source": "hackernews",
+   "weight": 33
+  },
+  {
+   "text": "Post-quantum cryptography is still safe",
+   "source": "hackernews",
+   "weight": 31
+  },
+  {
+   "text": "Why is the keyboard and telephone numbers in a different order? (2020)",
+   "source": "hackernews",
+   "weight": 29
+  },
+  {
+   "text": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+   "source": "hackernews",
+   "weight": 29
+  },
+  {
+   "text": "'Tremendous' sight of bird 106 miles from home",
+   "source": "hackernews",
+   "weight": 7
+  },
+  {
+   "text": "Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding",
+   "source": "google_news",
+   "weight": 100
+  },
+  {
+   "text": "Judge halts Fort Hood shooter\u2019s execution three days before firing squad",
+   "source": "google_news",
+   "weight": 99
+  },
+  {
+   "text": "US issues rare warning over risks of doing business in China",
+   "source": "google_news",
+   "weight": 98
+  },
+  {
+   "text": "Budweiser six-pack pushed state to seize pilot\u2019s plane, now he\u2019s tapping Supreme Court for help",
+   "source": "google_news",
+   "weight": 97
+  },
+  {
+   "text": "Mississippi governor calls for lawmakers to redraw the state\u2019s Supreme Court districts",
+   "source": "google_news",
+   "weight": 96
+  },
+  {
+   "text": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+   "source": "google_news",
+   "weight": 95
+  },
+  {
+   "text": "Chris Murphy to miss Senate Democratic leadership vote",
+   "source": "google_news",
+   "weight": 94
+  },
+  {
+   "text": "EPA says no detectable lead found in air samples after Iowa detonation",
+   "source": "google_news",
+   "weight": 93
+  },
+  {
+   "text": "Macron to Trump: Don\u2019t \u2018interfere\u2019 in French elections",
+   "source": "google_news",
+   "weight": 92
+  },
+  {
+   "text": "Melania Trump covers the White House in blooms for Christmas \u2014 and there's a hologram tree",
+   "source": "google_news",
+   "weight": 91
+  },
+  {
+   "text": "After election loss, Spanish prime minister resigns as leader of the Socialist Party",
+   "source": "google_news",
+   "weight": 90
+  },
+  {
+   "text": "North Korea\u2019s Kim Jong Un in China for talks with Xi Jinping",
+   "source": "google_news",
+   "weight": 89
+  },
+  {
+   "text": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+   "source": "google_news",
+   "weight": 88
+  },
+  {
+   "text": "Another Step Toward a Changed Europe?",
+   "source": "google_news",
+   "weight": 87
+  },
+  {
+   "text": "Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing",
+   "source": "google_news",
+   "weight": 86
+  },
+  {
+   "text": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
+   "source": "google_news",
+   "weight": 85
+  },
+  {
+   "text": "Anthropic CEO delays model training, urges AI guardrails",
+   "source": "google_news",
+   "weight": 84
+  },
+  {
+   "text": "Anthropic\u2019s AI Finds Crack in Quantum-Proof Encryption Standards",
+   "source": "google_news",
+   "weight": 83
+  },
+  {
+   "text": "Phantom Blade Zero \u201cnew gameplay content\u201d in development",
+   "source": "google_news",
+   "weight": 82
+  },
+  {
+   "text": "Cyber Monday Apple deals: AirPods, iPads, MacBooks",
+   "source": "google_news",
+   "weight": 81
+  },
+  {
+   "text": "Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More",
+   "source": "google_news",
+   "weight": 80
+  },
+  {
+   "text": "PSA: Don't Update Google Authenticator on iOS 27 Right Now",
+   "source": "google_news",
+   "weight": 79
+  },
+  {
+   "text": "Star Wars: Starfighter Teaser Trailer and Poster Art",
+   "source": "google_news",
+   "weight": 78
+  },
+  {
+   "text": "Russell Brand accuser speaks out to criticise use of rape myths in court",
+   "source": "google_news",
+   "weight": 77
+  },
+  {
+   "text": "Gotham Film Awards Winners List \u2013 Updating Live",
+   "source": "google_news",
+   "weight": 76
+  },
+  {
+   "text": "Apple Replay is here. What\u2019s the No. 1 song on Apple Music\u2019s 2026 songs chart?",
+   "source": "google_news",
+   "weight": 75
+  },
+  {
+   "text": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
+   "source": "google_news",
+   "weight": 74
+  },
+  {
+   "text": "Buccaneers vs. Panthers live updates: Carolina extends lead on Chuba Hubbard TD",
+   "source": "google_news",
+   "weight": 73
+  },
+  {
+   "text": "Ravens great Haloti Ngata dies at 42",
+   "source": "google_news",
+   "weight": 72
+  },
+  {
+   "text": "Kyle Juszczyk\u2019s wife Kristin posts four-word message after nasty Nick Emmanwori clash",
+   "source": "google_news",
+   "weight": 71
+  },
+  {
+   "text": "SpaceX launches Northrop Grumman cargo ship on flight to International Space Station",
+   "source": "google_news",
+   "weight": 70
+  },
+  {
+   "text": "Watch The Moon Sweep Past Jupiter, Regulus And Mars This Week",
+   "source": "google_news",
+   "weight": 69
+  },
+  {
+   "text": "NASA flattened half of asteroid Dimorphos and left a 'big surprise' behind, new images reveal",
+   "source": "google_news",
+   "weight": 68
+  },
+  {
+   "text": "The long, dark nights of December bring one of the best meteor showers of the year",
+   "source": "google_news",
+   "weight": 67
+  },
+  {
+   "text": "Pennsylvania Races to Stem Measles Outbreak as Amish Wedding Season Draws Crowds",
+   "source": "google_news",
+   "weight": 66
+  },
+  {
+   "text": "Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study - ABC News",
+   "source": "google_news",
+   "weight": 65
+  },
+  {
+   "text": "Ebola death toll in Congo exceeds 6,000 as attacks disrupt health response",
+   "source": "google_news",
+   "weight": 64
+  },
+  {
+   "text": "Late-night snacking could trigger silent threat to vital organ, research warns",
+   "source": "google_news",
+   "weight": 63
+  },
+  {
+   "text": "Musk's USAID cuts and child deaths",
+   "source": "bluesky",
+   "weight": 50
+  },
+  {
+   "text": "Haloti Ngata dies at 42",
+   "source": "bluesky",
+   "weight": 49
+  },
+  {
+   "text": "Melania Trump unveils White House Christmas decor",
+   "source": "bluesky",
+   "weight": 48
+  },
+  {
+   "text": "Jensen Huang heads to Capitol Hill",
+   "source": "bluesky",
+   "weight": 47
+  },
+  {
+   "text": "Flash flood risk for Southern California",
+   "source": "bluesky",
+   "weight": 46
+  },
+  {
+   "text": "Things missed from the 2000s",
+   "source": "bluesky",
+   "weight": 45
+  },
+  {
+   "text": "Ryan Gosling's Star Wars movie",
+   "source": "bluesky",
+   "weight": 44
+  },
+  {
+   "text": "Dream final Spielberg film",
+   "source": "bluesky",
+   "weight": 43
+  },
+  {
+   "text": "GTA VI's Jason and Lucia",
+   "source": "bluesky",
+   "weight": 42
+  },
+  {
+   "text": "Knicks skip White House visit",
+   "source": "bluesky",
+   "weight": 41
+  },
+  {
+   "text": "Van Hollen challenges Schumer",
+   "source": "bluesky",
+   "weight": 40
+  },
+  {
+   "text": "Greens eye Victorian opposition role",
+   "source": "bluesky",
+   "weight": 39
+  },
+  {
+   "text": "Trump's agenda after midterm elections",
+   "source": "bluesky",
+   "weight": 38
+  },
+  {
+   "text": "Trump family crypto token crash",
+   "source": "bluesky",
+   "weight": 37
+  },
+  {
+   "text": "Russia's war in Ukraine continues",
+   "source": "bluesky",
+   "weight": 36
+  },
+  {
+   "text": "Trump nominates Louie Gohmert",
+   "source": "bluesky",
+   "weight": 35
+  },
+  {
+   "text": "US war with Iran",
+   "source": "bluesky",
+   "weight": 34
+  },
+  {
+   "text": "Iran Starlink use allegations",
+   "source": "bluesky",
+   "weight": 33
+  },
+  {
+   "text": "Rebel canners and botulism risks",
+   "source": "bluesky",
+   "weight": 32
+  },
+  {
+   "text": "Bird photography",
+   "source": "bluesky",
+   "weight": 31
+  },
+  {
+   "text": "Medicare for All and universal healthcare",
+   "source": "bluesky",
+   "weight": 30
+  },
+  {
+   "text": "Data center ballot measures",
+   "source": "bluesky",
+   "weight": 29
+  },
+  {
+   "text": "Cryptographers probe AI encryption rumor",
+   "source": "bluesky",
+   "weight": 28
+  },
+  {
+   "text": "Blade Runner 2099 on Prime Video",
+   "source": "bluesky",
+   "weight": 27
+  },
+  {
+   "text": "Steam cancels February Next Fest",
+   "source": "bluesky",
+   "weight": 26
+  },
+  {
+   "text": "At a Japanese aquarium, these baby otters have an end of day routine clean up the toys with grandpa, then collect their well-earned ice cube reward.",
+   "source": "reddit/popular",
+   "weight": 66357
+  },
+  {
+   "text": "Delta Blues [OC]",
+   "source": "reddit/popular",
+   "weight": 40018
+  },
+  {
+   "text": "me_irl",
+   "source": "reddit/popular",
+   "weight": 36694
+  },
+  {
+   "text": "White street lamps to be switched back to warm orange",
+   "source": "reddit/popular",
+   "weight": 32784
+  },
+  {
+   "text": "An orphaned lamb wearing the skin of a deceased lamb. Farmers do this so that a grieving mother ewe will accept the orphan by its scent.",
+   "source": "reddit/popular",
+   "weight": 33815
+  },
+  {
+   "text": "Only 2 options",
+   "source": "reddit/popular",
+   "weight": 30497
+  },
+  {
+   "text": "Now it makes sense",
+   "source": "reddit/popular",
+   "weight": 30108
+  },
+  {
+   "text": "Indian Railways is testing vertical-axis wind turbines along the tracks to harness train wind",
+   "source": "reddit/popular",
+   "weight": 29476
+  },
+  {
+   "text": "Meirl",
+   "source": "reddit/popular",
+   "weight": 29035
+  },
+  {
+   "text": "President Admits He Lied to Nvidia Board About Jensen Huang",
+   "source": "reddit/popular",
+   "weight": 27741
+  },
+  {
+   "text": "An albino raccoon with eyesight problems",
+   "source": "reddit/popular",
+   "weight": 26901
+  },
+  {
+   "text": "Meirl",
+   "source": "reddit/popular",
+   "weight": 26431
+  },
+  {
+   "text": "Nepali worker filmed a typical workday as a high rise window cleaner in Saudi Arabia",
+   "source": "reddit/popular",
+   "weight": 25776
+  },
+  {
+   "text": "The house always wins",
+   "source": "reddit/popular",
+   "weight": 25354
+  },
+  {
+   "text": "Democrats propose banning the president, lawmakers and justices from prediction market betting",
+   "source": "reddit/popular",
+   "weight": 25125
+  },
+  {
+   "text": "Hero without cape",
+   "source": "reddit/popular",
+   "weight": 24191
+  },
+  {
+   "text": "Not saying the USA is perfect, but it\u2019s nowhere near a third world country",
+   "source": "reddit/popular",
+   "weight": 24600
+  },
+  {
+   "text": "A worker syncs his work with the nearby band so as not to disturb them.",
+   "source": "reddit/popular",
+   "weight": 23878
+  },
+  {
+   "text": "Still in chapter 1 and loving it",
+   "source": "reddit/popular",
+   "weight": 23988
+  },
+  {
+   "text": "When you smell a delicious pie",
+   "source": "reddit/popular",
+   "weight": 23428
+  },
+  {
+   "text": "TIL Utako Okamoto, a Japanese scientist, discovered the drug Tranexamic Acid in the 1950s. Due to sexism from the medical community, it took a long time for the drug to be trialed. It wasn\u2019t until after her death in 2014 that TXA was proven as an effective treatment for postpartum hemorrhage",
+   "source": "reddit/popular",
+   "weight": 23727
+  },
+  {
+   "text": "Sometimes Crowley brings us crawfish from our creek.",
+   "source": "reddit/popular",
+   "weight": 23394
+  },
+  {
+   "text": "Pool deck security breach",
+   "source": "reddit/popular",
+   "weight": 21809
+  },
+  {
+   "text": "Rigged traffic when driving sports cars",
+   "source": "reddit/popular",
+   "weight": 23084
+  },
+  {
+   "text": "She really said \"put the fries in the bag",
+   "source": "reddit/popular",
+   "weight": 22103
+  },
+  {
+   "text": "Have y'all ever worked with anyone like this?",
+   "source": "reddit/popular",
+   "weight": 21203
+  },
+  {
+   "text": "Goofy comic [OC]",
+   "source": "reddit/popular",
+   "weight": 20239
+  },
+  {
+   "text": "Outraged by a musical, silent about an execution",
+   "source": "reddit/popular",
+   "weight": 19009
+  },
+  {
+   "text": "Same same but different \ud83d\ude05",
+   "source": "reddit/popular",
+   "weight": 19469
+  },
+  {
+   "text": "How to lose your top candidate before she even starts.",
+   "source": "reddit/popular",
+   "weight": 18487
+  },
+  {
+   "text": "People getting visibly distracted by someone walking pass them",
+   "source": "reddit/popular",
+   "weight": 18411
+  },
+  {
+   "text": "She is contradicting herself a bit...",
+   "source": "reddit/popular",
+   "weight": 17773
+  },
+  {
+   "text": "the hurricane katrina waterline, painted in a slidell restaurant",
+   "source": "reddit/popular",
+   "weight": 17305
+  },
+  {
+   "text": "A cat saves a chicken from a fox",
+   "source": "reddit/popular",
+   "weight": 16462
+  },
+  {
+   "text": "Trump Admits He Lied to Nvidia Board About Jensen Huang",
+   "source": "reddit/popular",
+   "weight": 16398
+  },
+  {
+   "text": "A new study suggests that using cannabis at any point in your life may have anti-aging effects on the brain \u2013 contradicting previous studies and general perception of cannabis users being zoned out by brain fog. Brain connectivity linked to the drug was inverse of that linked to getting older.",
+   "source": "reddit/popular",
+   "weight": 16221
+  },
+  {
+   "text": "I came to a cat cafe and",
+   "source": "reddit/popular",
+   "weight": 15889
+  },
+  {
+   "text": "When people in toxic spaces learn empathy",
+   "source": "reddit/popular",
+   "weight": 15628
+  },
+  {
+   "text": "Bro said \"I got you\" and cooked fried rice in 60 seconds",
+   "source": "reddit/popular",
+   "weight": 16390
+  },
+  {
+   "text": "6.8-magnitude earthquake strikes southern Mexico",
+   "source": "reddit/popular",
+   "weight": 15029
+  },
+  {
+   "text": "Scallop nerve activity",
+   "source": "reddit/popular",
+   "weight": 15419
+  },
+  {
+   "text": "WCGW sitting on a stadium railing and posing for photos",
+   "source": "reddit/popular",
+   "weight": 15456
+  },
+  {
+   "text": "Same street, same car \u2014 24 years apart.",
+   "source": "reddit/popular",
+   "weight": 15016
+  },
+  {
+   "text": "The urge to kiss and bite when you see a cat is common to all living beings",
+   "source": "reddit/popular",
+   "weight": 15233
+  },
+  {
+   "text": "Meirl",
+   "source": "reddit/popular",
+   "weight": 19641
+  },
+  {
+   "text": "The African Renaissance Monument located in Dakar, Senegal stands at 50m (164ft) tall and is the tallest statue in Africa to symbolise Africa's rebirth from the colonial times. And built by North Korea.",
+   "source": "reddit/popular",
+   "weight": 14528
+  },
+  {
+   "text": "i've never seen another cat do this. is this normal?",
+   "source": "reddit/popular",
+   "weight": 14619
+  },
+  {
+   "text": "Been planning on proposing to my long-term girlfriend, now can't open YouTube in front of her without ruining the surprise.",
+   "source": "reddit/popular",
+   "weight": 14565
+  },
+  {
+   "text": "The real 'inappropriate' was a month ago",
+   "source": "reddit/popular",
+   "weight": 14368
+  },
+  {
+   "text": "Elon Musk Spirals All Weekend Over His Deadly USAID Cuts",
+   "source": "reddit/popular",
+   "weight": 14286
+  },
+  {
+   "text": "It has to be inspected by the men in the family",
+   "source": "reddit/popular",
+   "weight": 14156
+  },
+  {
+   "text": "TIL that in 1976 alone, India sterilized 6.2 million men, and some men slept in fields and skipped festivals to avoid officials",
+   "source": "reddit/popular",
+   "weight": 15225
+  },
+  {
+   "text": "Breaking Grade",
+   "source": "reddit/popular",
+   "weight": 14437
+  },
+  {
+   "text": "Pedro Pascal insists he will pay for every dinner for the rest of his life and gets \u201cfurious\u201d when his friends try to pick up the check, because when he was a struggling actor and broke for 15 years in New York, his friends paid for his meals",
+   "source": "reddit/popular",
+   "weight": 14420
+  },
+  {
+   "text": "In case you didn\u2019t know you can bribe enemy guard dogs with pet treats",
+   "source": "reddit/popular",
+   "weight": 13778
+  },
+  {
+   "text": "Eight Days, No Overtime",
+   "source": "reddit/popular",
+   "weight": 13551
+  },
+  {
+   "text": "Deep-sea snapper with the most insane colors ever seen",
+   "source": "reddit/popular",
+   "weight": 13490
+  },
+  {
+   "text": "Judi Dench when asked if she\u2019d ever get a facelift like Kris Jenner: \u2018It\u2019s too late for me to have a facelift now; the whole thing has dropped off. But, whoever Kris Jenner is, good luck to her, I say.\u2019",
+   "source": "reddit/popular",
+   "weight": 13318
+  },
+  {
+   "text": "Now they also have to have someone work harder to train them up while they fall behind on their work.",
+   "source": "reddit/popular",
+   "weight": 13445
+  },
+  {
+   "text": "How is this \u201cfamily size\u201d lasagna supposed to feed any family?? (Hand for scale)",
+   "source": "reddit/popular",
+   "weight": 12559
+  },
+  {
+   "text": "Happy 44th Birthday to Ms. Rachel",
+   "source": "reddit/popular",
+   "weight": 12491
+  },
+  {
+   "text": "Maruay, a rescued tiger, loves playing in the water with his beloved red ball. As a cub, he was confined to a small cage and exploited at a zoo, but he now enjoys a much better life at the rescue centre.",
+   "source": "reddit/popular",
+   "weight": 13129
+  },
+  {
+   "text": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
+   "source": "reddit/popular",
+   "weight": 12184
+  },
+  {
+   "text": "I\u2019m supposed to consult the seafood stock exchange before ordering dinner?",
+   "source": "reddit/popular",
+   "weight": 12036
+  },
+  {
+   "text": "Lucia and Jason relationship locked",
+   "source": "reddit/popular",
+   "weight": 12035
+  },
+  {
+   "text": "Atleast he understood the basic principle",
+   "source": "reddit/popular",
+   "weight": 11796
+  },
+  {
+   "text": "This has to be a joke (Chipotle, $15)",
+   "source": "reddit/popular",
+   "weight": 12149
+  },
+  {
+   "text": "Grateful to whoever suggested using aluminium foil to clean limescale off bathroom fittings.",
+   "source": "reddit/popular",
+   "weight": 12262
+  },
+  {
+   "text": "New update 1.17gb",
+   "source": "reddit/popular",
+   "weight": 11369
+  },
+  {
+   "text": "The client's tattoo request vs the final tattoo",
+   "source": "reddit/popular",
+   "weight": 11717
+  },
+  {
+   "text": "Imagine if this dude made his own content",
+   "source": "reddit/popular",
+   "weight": 11271
+  },
+  {
+   "text": "Real Coach",
+   "source": "reddit/popular",
+   "weight": 10900
+  },
+  {
+   "text": "Petahhhh",
+   "source": "reddit/popular",
+   "weight": 11113
+  },
+  {
+   "text": "93960",
+   "source": "reddit/popular",
+   "weight": 10873
+  },
+  {
+   "text": "Be honest men \ud83e\udef6\ud83d\ude01",
+   "source": "reddit/popular",
+   "weight": 10924
+  },
+  {
+   "text": "\ud83d\udcaf",
+   "source": "reddit/popular",
+   "weight": 10719
+  },
+  {
+   "text": "TIL US 1974 penny made of aluminum is illegal to own. US mint experimented with aluminum pennies when copper price rose but was ordered all aluminum pennies destroyed. Some escaped and if US government finds out you have one, you're ordered to turn it over. Can't sell it at all.",
+   "source": "reddit/popular",
+   "weight": 10688
+  },
+  {
+   "text": "I went through my wife's ChatGPT history",
+   "source": "reddit/popular",
+   "weight": 10906
+  },
+  {
+   "text": "One dog did this in two minutes.",
+   "source": "reddit/popular",
+   "weight": 10581
+  },
+  {
+   "text": "Next level DND character",
+   "source": "reddit/popular",
+   "weight": 10380
+  },
+  {
+   "text": "Pokemon Adventure:The Previous Generation Chapter 171",
+   "source": "reddit/popular",
+   "weight": 10230
+  },
+  {
+   "text": "Russia moves to seize assets of Putin loyalists as war costs mount",
+   "source": "reddit/popular",
+   "weight": 10159
+  },
+  {
+   "text": "Someone Built a Drone That Spray-Paints Flock Cameras. Yes, Really.",
+   "source": "reddit/popular",
+   "weight": 10660
+  },
+  {
+   "text": "Petah? Whats the problem here?",
+   "source": "reddit/popular",
+   "weight": 10054
+  },
+  {
+   "text": "[Interesting Trope] A villain is accused of a villainous act they genuinely didn't commit",
+   "source": "reddit/popular",
+   "weight": 10069
+  },
+  {
+   "text": "The speed up after running constantly for 3700 meters \ud83e\udd2f",
+   "source": "reddit/popular",
+   "weight": 10776
+  },
+  {
+   "text": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
+   "source": "reddit/popular",
+   "weight": 9788
+  },
+  {
+   "text": "The latest Whiplash gta 6 pc port using 74 gb ram",
+   "source": "reddit/popular",
+   "weight": 9700
+  },
+  {
+   "text": "Peter?!",
+   "source": "reddit/popular",
+   "weight": 12176
+  },
+  {
+   "text": "Philosophy degree from the school of common sense\"",
+   "source": "reddit/popular",
+   "weight": 9670
+  },
+  {
+   "text": "Most Recent photo of Araki, age 66.",
+   "source": "reddit/popular",
+   "weight": 9509
+  },
+  {
+   "text": "He probably goes there for the free samples.",
+   "source": "reddit/popular",
+   "weight": 9934
+  },
+  {
+   "text": "I love the abuse goblin comics",
+   "source": "reddit/popular",
+   "weight": 9544
+  },
+  {
+   "text": "Average orange cat activities \ud83c\udf4a\ud83d\ude39",
+   "source": "reddit/popular",
+   "weight": 9245
+  },
+  {
+   "text": "You don't hate Socialism.",
+   "source": "reddit/popular",
+   "weight": 9364
+  },
+  {
+   "text": "Friend got tboned and the other driver lawyered up",
+   "source": "reddit/popular",
+   "weight": 9316
+  },
+  {
+   "text": "Awesome cop \u2764\ufe0f",
+   "source": "reddit/popular",
+   "weight": 11297
+  },
+  {
+   "text": "Why did he had this kind leverage ?",
+   "source": "reddit/popular",
+   "weight": 9276
+  },
+  {
+   "text": "\"Shepherd's Leap\", an old technique used to safely descend steep terrain",
+   "source": "reddit/popular",
+   "weight": 9139
+  },
+  {
+   "text": "Accidentally got Lucia's head blown shmooooove off raiding a biker bar and this is how these two respawn. Genuinely made me a bit emotional.",
+   "source": "reddit/popular",
+   "weight": 9633
+  }
+ ]
+}

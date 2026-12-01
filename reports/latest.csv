@@ -1,16 +1,7 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,stateelection.ai,available?,1.26,state election,breaking out,19.04,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,wikipedia",2026 Victorian state election
-2,burnhamsukeudeal.com,available?,0.36,burnham's uk eu deal,steady,1.0,low,generic phrase,11.81,11.81,bluesky,Burnham's UK-EU deal
-3,birdphotography.ai,available?,0.32,bird photography,steady,1.03,low,generic phrase,82.7,82.7,bluesky,Bird photography
-4,burnhamsukeudeal.ai,available?,0.28,burnham's uk eu deal,steady,1.0,low,generic phrase,82.7,82.7,bluesky,Burnham's UK-EU deal
-5,stateelection.com,taken,1.57,state election,breaking out,19.04,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,wikipedia",2026 Victorian state election
-6,civilwar.com,taken,1.14,civil war,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout
-7,stateelection.co,unknown (no RDAP for .co),1.02,state election,breaking out,19.04,medium,sometimes appears as a proper noun,2.37,31.2,"bluesky,wikipedia",2026 Victorian state election
-8,boxoffice.com,taken,0.97,box office,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",‘The Hunger Games’ dominates Thanksgiving box office while Disney’s ‘Hexed’ starts slow
-9,civilwar.ai,taken,0.91,civil war,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news",G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout
-10,boxoffice.ai,taken,0.78,box office,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news",‘The Hunger Games’ dominates Thanksgiving box office while Disney’s ‘Hexed’ starts slow
-11,civilwar.co,taken,0.74,civil war,new to tracker,1.0,medium,sometimes appears as a proper noun,2.37,31.2,"bluesky,google_news",G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout
-12,boxoffice.co,taken,0.63,box office,new to tracker,1.0,medium,sometimes appears as a proper noun,2.37,31.2,"bluesky,google_news",‘The Hunger Games’ dominates Thanksgiving box office while Disney’s ‘Hexed’ starts slow
-13,birdphotography.com,taken,0.4,bird photography,steady,1.03,low,generic phrase,11.81,11.81,bluesky,Bird photography
-14,birdphotography.co,unknown (no RDAP for .co),0.26,bird photography,steady,1.03,low,generic phrase,2.37,31.2,bluesky,Bird photography
-15,burnhamsukeudeal.co,unknown (no RDAP for .co),0.23,burnham's uk eu deal,steady,1.0,low,generic phrase,2.37,31.2,bluesky,Burnham's UK-EU deal
+1,birdphotography.ai,available?,0.27,bird photography,steady,0.94,low,generic phrase,82.7,82.7,bluesky,Bird photography
+2,cryptotoken.com,taken,0.96,crypto token,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news","As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
+3,cryptotoken.ai,taken,0.77,crypto token,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news","As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
+4,cryptotoken.co,taken,0.63,crypto token,new to tracker,1.0,medium,sometimes appears as a proper noun,2.37,31.2,"bluesky,google_news","As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
+5,birdphotography.com,taken,0.34,bird photography,steady,0.94,low,generic phrase,11.81,11.81,bluesky,Bird photography
+6,birdphotography.co,unknown (no RDAP for .co),0.22,bird photography,steady,0.94,low,generic phrase,2.37,31.2,bluesky,Bird photography

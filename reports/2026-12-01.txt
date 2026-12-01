@@ -1,0 +1,6 @@
+ 1. birdphotography.ai       available?   steady         risk=low    bird photography
+ 2. cryptotoken.com          taken        new to tracker risk=medium crypto token
+ 3. cryptotoken.ai           taken        new to tracker risk=medium crypto token
+ 4. cryptotoken.co           taken        new to tracker risk=medium crypto token
+ 5. birdphotography.com      taken        steady         risk=low    bird photography
+ 6. birdphotography.co       unknown (no RDAP for .co) steady         risk=low    bird photography
