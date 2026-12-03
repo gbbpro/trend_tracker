@@ -1,0 +1,13 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,stormfloods.ai,available?,1.27,storm floods,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Five-year-old boy drowns in Gaza as winter storm floods worsen
+2,birdphotography.ai,available?,0.26,bird photography,steady,0.91,low,generic phrase,82.7,82.7,bluesky,Bird photography
+3,postquantum.com,taken,1.83,post quantum,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,hackernews",NSA advises immediate transition to post-quantum cryptography
+4,winterstorm.com,taken,1.59,winter storm,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Five-year-old boy drowns in Gaza as winter storm floods worsen
+5,stormfloods.com,taken,1.59,storm floods,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Five-year-old boy drowns in Gaza as winter storm floods worsen
+6,postquantum.ai,taken,1.47,post quantum,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,hackernews",NSA advises immediate transition to post-quantum cryptography
+7,winterstorm.ai,taken,1.27,winter storm,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Five-year-old boy drowns in Gaza as winter storm floods worsen
+8,postquantum.co,taken,1.19,post quantum,new to tracker,1.0,medium,sometimes appears as a proper noun,2.37,31.2,"google_news,hackernews",NSA advises immediate transition to post-quantum cryptography
+9,winterstorm.co,taken,1.03,winter storm,new to tracker,1.0,low,generic phrase,2.37,31.2,"bluesky,google_news",Five-year-old boy drowns in Gaza as winter storm floods worsen
+10,stormfloods.co,unknown (no RDAP for .co),1.03,storm floods,new to tracker,1.0,low,generic phrase,2.37,31.2,"bluesky,google_news",Five-year-old boy drowns in Gaza as winter storm floods worsen
+11,birdphotography.com,taken,0.32,bird photography,steady,0.91,low,generic phrase,11.81,11.81,bluesky,Bird photography
+12,birdphotography.co,unknown (no RDAP for .co),0.21,bird photography,steady,0.91,low,generic phrase,2.37,31.2,bluesky,Bird photography

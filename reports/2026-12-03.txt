@@ -1,0 +1,12 @@
+ 1. stormfloods.ai           available?   new to tracker risk=low    storm floods
+ 2. birdphotography.ai       available?   steady         risk=low    bird photography
+ 3. postquantum.com          taken        new to tracker risk=medium post quantum
+ 4. winterstorm.com          taken        new to tracker risk=low    winter storm
+ 5. stormfloods.com          taken        new to tracker risk=low    storm floods
+ 6. postquantum.ai           taken        new to tracker risk=medium post quantum
+ 7. winterstorm.ai           taken        new to tracker risk=low    winter storm
+ 8. postquantum.co           taken        new to tracker risk=medium post quantum
+ 9. winterstorm.co           taken        new to tracker risk=low    winter storm
+10. stormfloods.co           unknown (no RDAP for .co) new to tracker risk=low    storm floods
+11. birdphotography.com      taken        steady         risk=low    bird photography
+12. birdphotography.co       unknown (no RDAP for .co) steady         risk=low    bird photography
