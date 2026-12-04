@@ -1,0 +1,6 @@
+ 1. hanukkahbegins.com       available?   new to tracker risk=low    hanukkah begins
+ 2. hanukkahbegins.ai        available?   new to tracker risk=low    hanukkah begins
+ 3. postquantum.com          taken        breaking out   risk=medium post quantum
+ 4. postquantum.ai           taken        breaking out   risk=medium post quantum
+ 5. postquantum.co           taken        breaking out   risk=medium post quantum
+ 6. hanukkahbegins.co        unknown (no RDAP for .co) new to tracker risk=low    hanukkah begins

@@ -1,0 +1,7 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,hanukkahbegins.com,available?,0.62,hanukkah begins,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Hanukkah begins
+2,hanukkahbegins.ai,available?,0.5,hanukkah begins,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Hanukkah begins
+3,postquantum.com,taken,1.91,post quantum,breaking out,17.7,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,wikipedia",Post-quantum cryptography
+4,postquantum.ai,taken,1.52,post quantum,breaking out,17.7,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,wikipedia",Post-quantum cryptography
+5,postquantum.co,taken,1.24,post quantum,breaking out,17.7,medium,sometimes appears as a proper noun,2.37,31.2,"bluesky,wikipedia",Post-quantum cryptography
+6,hanukkahbegins.co,unknown (no RDAP for .co),0.4,hanukkah begins,new to tracker,1.0,low,generic phrase,2.37,31.2,bluesky,Hanukkah begins
