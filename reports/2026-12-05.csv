@@ -1,0 +1,13 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,avengersdoomsday.ai,available?,0.49,avengers doomsday,rising,1.93,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,wikipedia",Avengers: Doomsday
+2,postquantum.com,taken,2.65,post quantum,breaking out,24.27,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,hackernews,wikipedia",Post-quantum cryptography
+3,postquantum.ai,taken,2.12,post quantum,breaking out,24.27,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,hackernews,wikipedia",Post-quantum cryptography
+4,postquantum.co,taken,1.72,post quantum,breaking out,24.27,medium,sometimes appears as a proper noun,2.37,31.2,"bluesky,hackernews,wikipedia",Post-quantum cryptography
+5,datacenter.com,taken,0.89,data center,steady,0.99,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,reddit/popular",Data center ballot measures
+6,datacenter.ai,taken,0.72,data center,steady,0.99,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,reddit/popular",Data center ballot measures
+7,collegefootball.com,taken,0.7,college football,steady,1.03,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news,google_trends",college football playoffs
+8,avengersdoomsday.com,taken,0.62,avengers doomsday,rising,1.93,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,wikipedia",Avengers: Doomsday
+9,datacenter.co,unknown (no RDAP for .co),0.58,data center,steady,0.99,medium,sometimes appears as a proper noun,2.37,31.2,"bluesky,reddit/popular",Data center ballot measures
+10,collegefootball.ai,taken,0.56,college football,steady,1.03,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news,google_trends",college football playoffs
+11,collegefootball.co,taken,0.46,college football,steady,1.03,medium,sometimes appears as a proper noun,2.37,31.2,"bluesky,google_news,google_trends",college football playoffs
+12,avengersdoomsday.co,unknown (no RDAP for .co),0.4,avengers doomsday,rising,1.93,medium,sometimes appears as a proper noun,2.37,31.2,"bluesky,wikipedia",Avengers: Doomsday

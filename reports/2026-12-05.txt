@@ -1,0 +1,12 @@
+ 1. avengersdoomsday.ai      available?   rising         risk=medium avengers doomsday
+ 2. postquantum.com          taken        breaking out   risk=medium post quantum
+ 3. postquantum.ai           taken        breaking out   risk=medium post quantum
+ 4. postquantum.co           taken        breaking out   risk=medium post quantum
+ 5. datacenter.com           taken        steady         risk=medium data center
+ 6. datacenter.ai            taken        steady         risk=medium data center
+ 7. collegefootball.com      taken        steady         risk=medium college football
+ 8. avengersdoomsday.com     taken        rising         risk=medium avengers doomsday
+ 9. datacenter.co            unknown (no RDAP for .co) steady         risk=medium data center
+10. collegefootball.ai       taken        steady         risk=medium college football
+11. collegefootball.co       taken        steady         risk=medium college football
+12. avengersdoomsday.co      unknown (no RDAP for .co) rising         risk=medium avengers doomsday
