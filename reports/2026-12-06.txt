@@ -1,0 +1,15 @@
+ 1. firingsquad.ai           available?   breaking out   risk=medium firing squad
+ 2. hyperthreading.ai        available?   new to tracker risk=low    hyper threading
+ 3. pollutionrules.com       available?   new to tracker risk=medium pollution rules
+ 4. pollutionrules.ai        available?   new to tracker risk=medium pollution rules
+ 5. firingsquad.com          taken        breaking out   risk=medium firing squad
+ 6. firingsquad.co           unknown (no RDAP for .co) breaking out   risk=medium firing squad
+ 7. friendlyfire.com         taken        new to tracker risk=low    friendly fire
+ 8. hyperthreading.com       taken        new to tracker risk=low    hyper threading
+ 9. friendlyfire.ai          taken        new to tracker risk=low    friendly fire
+10. socialmedia.com          taken        new to tracker risk=medium social media
+11. friendlyfire.co          taken        new to tracker risk=low    friendly fire
+12. socialmedia.ai           taken        new to tracker risk=medium social media
+13. hyperthreading.co        unknown (no RDAP for .co) new to tracker risk=low    hyper threading
+14. socialmedia.co           taken        new to tracker risk=medium social media
+15. pollutionrules.co        unknown (no RDAP for .co) new to tracker risk=medium pollution rules
