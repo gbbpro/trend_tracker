@@ -1,19 +1,4 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,firingsquad.ai,available?,1.59,firing squad,breaking out,18.43,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,wikipedia",Execution by firing squad
-2,hyperthreading.ai,available?,0.95,hyper threading,new to tracker,1.0,low,generic phrase,82.7,82.7,"google_news,hackernews",Intel confirms Hyper-Threading flaw in several CPUs
-3,pollutionrules.com,available?,0.58,pollution rules,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,hackernews",Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens
-4,pollutionrules.ai,available?,0.46,pollution rules,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,hackernews",Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens
-5,firingsquad.com,taken,1.99,firing squad,breaking out,18.43,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,wikipedia",Execution by firing squad
-6,firingsquad.co,unknown (no RDAP for .co),1.29,firing squad,breaking out,18.43,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,wikipedia",Execution by firing squad
-7,friendlyfire.com,taken,1.29,friendly fire,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",US military investigating if friendly fire downed F-16 near Iran
-8,hyperthreading.com,taken,1.19,hyper threading,new to tracker,1.0,low,generic phrase,11.81,11.81,"google_news,hackernews",Intel confirms Hyper-Threading flaw in several CPUs
-9,friendlyfire.ai,taken,1.03,friendly fire,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",US military investigating if friendly fire downed F-16 near Iran
-10,socialmedia.com,taken,0.98,social media,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",Pete Hegseth told some soldiers to film execution of Nidal Hasan for possible social media posts: report
-11,friendlyfire.co,taken,0.84,friendly fire,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news",US military investigating if friendly fire downed F-16 near Iran
-12,socialmedia.ai,taken,0.79,social media,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news",Pete Hegseth told some soldiers to film execution of Nidal Hasan for possible social media posts: report
-13,hyperthreading.co,unknown (no RDAP for .co),0.77,hyper threading,new to tracker,1.0,low,generic phrase,15.76,31.2,"google_news,hackernews",Intel confirms Hyper-Threading flaw in several CPUs
-14,socialmedia.co,taken,0.64,social media,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news",Pete Hegseth told some soldiers to film execution of Nidal Hasan for possible social media posts: report
-15,pollutionrules.co,unknown (no RDAP for .co),0.38,pollution rules,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,hackernews",Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens
-16,collegefootball.com,taken,0.37,college football,fading,0.68,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news","College Football Playoff bracket: Georgia, Utah, Notre Dame, Wake Forest earn byes with BYU home over Indiana"
-17,collegefootball.ai,taken,0.3,college football,fading,0.68,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news","College Football Playoff bracket: Georgia, Utah, Notre Dame, Wake Forest earn byes with BYU home over Indiana"
-18,collegefootball.co,taken,0.24,college football,fading,0.68,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news","College Football Playoff bracket: Georgia, Utah, Notre Dame, Wake Forest earn byes with BYU home over Indiana"
+1,birdphotography.ai,available?,0.26,bird photography,steady,0.92,low,generic phrase,82.7,82.7,bluesky,Bird photography
+2,birdphotography.com,taken,0.33,bird photography,steady,0.92,low,generic phrase,11.81,11.81,bluesky,Bird photography
+3,birdphotography.co,unknown (no RDAP for .co),0.21,bird photography,steady,0.92,low,generic phrase,15.76,31.2,bluesky,Bird photography

@@ -1,0 +1,4 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,birdphotography.ai,available?,0.26,bird photography,steady,0.92,low,generic phrase,82.7,82.7,bluesky,Bird photography
+2,birdphotography.com,taken,0.33,bird photography,steady,0.92,low,generic phrase,11.81,11.81,bluesky,Bird photography
+3,birdphotography.co,unknown (no RDAP for .co),0.21,bird photography,steady,0.92,low,generic phrase,15.76,31.2,bluesky,Bird photography
