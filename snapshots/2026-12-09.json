@@ -1,0 +1,1030 @@
+{
+ "date": "2026-12-09",
+ "signals": [
+  {
+   "text": "oprah winfrey",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "wagner vs st john's",
+   "source": "google_trends",
+   "weight": 2000,
+   "entity": true
+  },
+  {
+   "text": "uconn men's basketball",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "kj henry steelers waived",
+   "source": "google_trends",
+   "weight": 200,
+   "entity": true
+  },
+  {
+   "text": "blackhawks vs penguins",
+   "source": "google_trends",
+   "weight": 2000,
+   "entity": true
+  },
+  {
+   "text": "nicole kidman, hugh grant series",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "bernie sanders",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "uk basketball schedule",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "reese witherspoon",
+   "source": "google_trends",
+   "weight": 200,
+   "entity": true
+  },
+  {
+   "text": "houston vs alabama",
+   "source": "google_trends",
+   "weight": 2000,
+   "entity": true
+  },
+  {
+   "text": "Tell HN: Ten years ago I asked HN for help",
+   "source": "hackernews",
+   "weight": 1402
+  },
+  {
+   "text": "Nano Banana 3",
+   "source": "hackernews",
+   "weight": 776
+  },
+  {
+   "text": "Security Update Regarding HashiCorp CI Systems",
+   "source": "hackernews",
+   "weight": 746
+  },
+  {
+   "text": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+   "source": "hackernews",
+   "weight": 605
+  },
+  {
+   "text": "The EU is sneaking Chat Control through the backdoor",
+   "source": "hackernews",
+   "weight": 604
+  },
+  {
+   "text": "Ask HN: I'm burned out",
+   "source": "hackernews",
+   "weight": 584
+  },
+  {
+   "text": "State of AI, 2026",
+   "source": "hackernews",
+   "weight": 272
+  },
+  {
+   "text": "Vega",
+   "source": "hackernews",
+   "weight": 247
+  },
+  {
+   "text": "After the Lead Detonation in Iowa",
+   "source": "hackernews",
+   "weight": 234
+  },
+  {
+   "text": "Frank Miller has died",
+   "source": "hackernews",
+   "weight": 225
+  },
+  {
+   "text": "Local LLM development is here?",
+   "source": "hackernews",
+   "weight": 218
+  },
+  {
+   "text": "Life has seven secrets but I can only remember one at a time",
+   "source": "hackernews",
+   "weight": 174
+  },
+  {
+   "text": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+   "source": "hackernews",
+   "weight": 159
+  },
+  {
+   "text": "Copilot Fusion",
+   "source": "hackernews",
+   "weight": 143
+  },
+  {
+   "text": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+   "source": "hackernews",
+   "weight": 140
+  },
+  {
+   "text": "The Singularity",
+   "source": "hackernews",
+   "weight": 119
+  },
+  {
+   "text": "The War Thunder Forum Closure",
+   "source": "hackernews",
+   "weight": 118
+  },
+  {
+   "text": "Plasma physics progress towards fusion energy",
+   "source": "hackernews",
+   "weight": 113
+  },
+  {
+   "text": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "source": "hackernews",
+   "weight": 99
+  },
+  {
+   "text": "The New Autodidacts",
+   "source": "hackernews",
+   "weight": 92
+  },
+  {
+   "text": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+   "source": "hackernews",
+   "weight": 84
+  },
+  {
+   "text": "Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)",
+   "source": "hackernews",
+   "weight": 84
+  },
+  {
+   "text": "Why did big pharmaceutical companies abandon antibiotics?",
+   "source": "hackernews",
+   "weight": 68
+  },
+  {
+   "text": "Every infra tool eventually hosts a Minecraft server",
+   "source": "hackernews",
+   "weight": 55
+  },
+  {
+   "text": "Why I worry about superhuman AI persuasion",
+   "source": "hackernews",
+   "weight": 43
+  },
+  {
+   "text": "Show HN: FiiO Snowsky Disc player custom firmware",
+   "source": "hackernews",
+   "weight": 37
+  },
+  {
+   "text": "Cloudflare CLI (cf) 1.0 is now generally available",
+   "source": "hackernews",
+   "weight": 27
+  },
+  {
+   "text": "Repair vs. Replace",
+   "source": "hackernews",
+   "weight": 13
+  },
+  {
+   "text": "Show HN: Agora \u2013 The Project Explorer (2.5D/3D Civ style)",
+   "source": "hackernews",
+   "weight": 7
+  },
+  {
+   "text": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+   "source": "hackernews",
+   "weight": 1
+  },
+  {
+   "text": "Ocasio-Cortez\u2019s Senate bid threatens to fracture the left\u2019s path to 2028",
+   "source": "google_news",
+   "weight": 100
+  },
+  {
+   "text": "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal",
+   "source": "google_news",
+   "weight": 99
+  },
+  {
+   "text": "Steven Cheung, Trump\u2019s Communications Director, Will Leave the White House",
+   "source": "google_news",
+   "weight": 98
+  },
+  {
+   "text": "NYPD deploying 100 more officers into subway after beating death of Jacky Liang",
+   "source": "google_news",
+   "weight": 97
+  },
+  {
+   "text": "Tillis: Trump Ukraine post \u2018disgusting, dangerous and deadly\u2019",
+   "source": "google_news",
+   "weight": 96
+  },
+  {
+   "text": "Zohran Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY\u2019s Rich",
+   "source": "google_news",
+   "weight": 95
+  },
+  {
+   "text": "Frank Miller, creator of \u2018Batman: The Dark Knight Returns\u2019 and \u2018Sin City,\u2019 dies at 69",
+   "source": "google_news",
+   "weight": 94
+  },
+  {
+   "text": "Hakeem Jeffries backs committee term limits",
+   "source": "google_news",
+   "weight": 93
+  },
+  {
+   "text": "ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man",
+   "source": "google_news",
+   "weight": 92
+  },
+  {
+   "text": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+   "source": "google_news",
+   "weight": 91
+  },
+  {
+   "text": "Syrians brave winter cold to celebrate two years since Assad's fall",
+   "source": "google_news",
+   "weight": 90
+  },
+  {
+   "text": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
+   "source": "google_news",
+   "weight": 89
+  },
+  {
+   "text": "Nato countries can withstand Russian air strikes for just a week, Estonia warns",
+   "source": "google_news",
+   "weight": 88
+  },
+  {
+   "text": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+   "source": "google_news",
+   "weight": 87
+  },
+  {
+   "text": "Stock Bounce Fades as Nvidia Wavers, JPMorgan Dips: Markets Wrap",
+   "source": "google_news",
+   "weight": 86
+  },
+  {
+   "text": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
+   "source": "google_news",
+   "weight": 85
+  },
+  {
+   "text": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "source": "google_news",
+   "weight": 84
+  },
+  {
+   "text": "Made Up AI Language \u2018Neuralese\u2019 Becoming Increasing Threat, Microsoft President Says",
+   "source": "google_news",
+   "weight": 83
+  },
+  {
+   "text": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+   "source": "google_news",
+   "weight": 82
+  },
+  {
+   "text": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
+   "source": "google_news",
+   "weight": 81
+  },
+  {
+   "text": "The Commodore Callback is the coolest and most functional flip phone",
+   "source": "google_news",
+   "weight": 80
+  },
+  {
+   "text": "Xbox brings GTA VI to Samsung\u2019s smart TVs, no console required",
+   "source": "google_news",
+   "weight": 79
+  },
+  {
+   "text": "Pink announces end of marriage to Carey Hart after 20 years - ABC News",
+   "source": "google_news",
+   "weight": 78
+  },
+  {
+   "text": "James Taylor's Western Massachusetts mansion destroyed by fire",
+   "source": "google_news",
+   "weight": 77
+  },
+  {
+   "text": "WWE star Bronson Reed\u2019s cause of death at 38 revealed after suffering brutal injuries in overseas wrestling event",
+   "source": "google_news",
+   "weight": 76
+  },
+  {
+   "text": "\u2018The Batman\u2019 Filmmaker Matt Reeves Signs Multi-Year First-Look Deal with Warner Bros. Pictures (Exclusive)",
+   "source": "google_news",
+   "weight": 75
+  },
+  {
+   "text": "Ohio State's Jeremiah Smith favorite to win Heisman Trophy",
+   "source": "google_news",
+   "weight": 74
+  },
+  {
+   "text": "Barcelona vs. Manchester City live updates: Champions League Matchday 6 scores, team news, predictions",
+   "source": "google_news",
+   "weight": 73
+  },
+  {
+   "text": "NBA Cup semifinals 2026: Who will advance from Celtics-Hawks, Spurs-Grizzlies?",
+   "source": "google_news",
+   "weight": 72
+  },
+  {
+   "text": "Indiana Fever to hire Orlando Magic exec Becky Bonner as GM - The Athletic",
+   "source": "google_news",
+   "weight": 71
+  },
+  {
+   "text": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
+   "source": "google_news",
+   "weight": 70
+  },
+  {
+   "text": "Watch This NASA Astronaut Spin a Dreidel in Zero Gravity",
+   "source": "google_news",
+   "weight": 69
+  },
+  {
+   "text": "Enhanced sulfide metabolism fuels bioenergetic extremes in horses",
+   "source": "google_news",
+   "weight": 68
+  },
+  {
+   "text": "If This Planet Has Life, It May Be Close Enough to Visit",
+   "source": "google_news",
+   "weight": 67
+  },
+  {
+   "text": "4 ways to make life on a GLP-1 easier",
+   "source": "google_news",
+   "weight": 66
+  },
+  {
+   "text": "Risks factors for low back pain and how to prevent them",
+   "source": "google_news",
+   "weight": 65
+  },
+  {
+   "text": "CDC urged to use state tallies in measles death count: \u2018Progress is going in the wrong direction\u2019",
+   "source": "google_news",
+   "weight": 64
+  },
+  {
+   "text": "Do I need a measles booster? Should I test for antibodies? What to know.",
+   "source": "google_news",
+   "weight": 63
+  },
+  {
+   "text": "White House ballroom lacks bathrooms",
+   "source": "bluesky",
+   "weight": 50
+  },
+  {
+   "text": "Fetterman on AOC Senate run",
+   "source": "bluesky",
+   "weight": 49
+  },
+  {
+   "text": "Nicky Hilton's nanny lobster salad story",
+   "source": "bluesky",
+   "weight": 48
+  },
+  {
+   "text": "Unhinged job advice prompt",
+   "source": "bluesky",
+   "weight": 47
+  },
+  {
+   "text": "Frank Miller reportedly dies",
+   "source": "bluesky",
+   "weight": 46
+  },
+  {
+   "text": "Jim Cramer's on-air meltdown over Nvidia",
+   "source": "bluesky",
+   "weight": 45
+  },
+  {
+   "text": "Home Christmas tree decorating",
+   "source": "bluesky",
+   "weight": 44
+  },
+  {
+   "text": "Anthropic's Claude AI",
+   "source": "bluesky",
+   "weight": 43
+  },
+  {
+   "text": "Pride and Prejudice gets new ending",
+   "source": "bluesky",
+   "weight": 42
+  },
+  {
+   "text": "Teen indicted in chef's death",
+   "source": "bluesky",
+   "weight": 41
+  },
+  {
+   "text": "ICE raids Colorado activists' home",
+   "source": "bluesky",
+   "weight": 40
+  },
+  {
+   "text": "Trump ties troop pullout to shutdown",
+   "source": "bluesky",
+   "weight": 39
+  },
+  {
+   "text": "Twitch 2026 recap",
+   "source": "bluesky",
+   "weight": 38
+  },
+  {
+   "text": "Steven Cheung leaves White House",
+   "source": "bluesky",
+   "weight": 37
+  },
+  {
+   "text": "Trump arch and TikTok funds",
+   "source": "bluesky",
+   "weight": 36
+  },
+  {
+   "text": "Avengers: Doomsday teaser",
+   "source": "bluesky",
+   "weight": 35
+  },
+  {
+   "text": "Canada holds six federal byelections",
+   "source": "bluesky",
+   "weight": 34
+  },
+  {
+   "text": "Shows to watch instead of HBO's Harry Potter",
+   "source": "bluesky",
+   "weight": 33
+  },
+  {
+   "text": "Nvidia lawyer questions Huang's judgment",
+   "source": "bluesky",
+   "weight": 32
+  },
+  {
+   "text": "US plane returns to Russia",
+   "source": "bluesky",
+   "weight": 31
+  },
+  {
+   "text": "Israel's treatment of Palestinians",
+   "source": "bluesky",
+   "weight": 30
+  },
+  {
+   "text": "Saxony-Anhalt premier vote",
+   "source": "bluesky",
+   "weight": 29
+  },
+  {
+   "text": "Anniversary of John Lennon's death",
+   "source": "bluesky",
+   "weight": 28
+  },
+  {
+   "text": "Supreme Court weighs Arizona voter rules",
+   "source": "bluesky",
+   "weight": 27
+  },
+  {
+   "text": "Navy suicides during Iran war",
+   "source": "bluesky",
+   "weight": 26
+  },
+  {
+   "text": "French Billionaire Vincent Bollor\u00e9 Slapped Outside Paris Courthouse",
+   "source": "reddit/popular",
+   "weight": 47717
+  },
+  {
+   "text": "Mt. Fuji super eruption",
+   "source": "reddit/popular",
+   "weight": 41569
+  },
+  {
+   "text": "A sniffer dog finds undeclared bananas and pistachios on its first day of work.",
+   "source": "reddit/popular",
+   "weight": 39733
+  },
+  {
+   "text": "Officer Cat is on patrol, and absolutely nobody is getting past his watch! \ud83d\ude05\ud83d\udc08\u200d\u2b1b\ud83d\udea8",
+   "source": "reddit/popular",
+   "weight": 31736
+  },
+  {
+   "text": "Alexandria Ocasio-Cortez Says She Will Run for Senate",
+   "source": "reddit/popular",
+   "weight": 30822
+  },
+  {
+   "text": "Why would they deceive us?",
+   "source": "reddit/popular",
+   "weight": 29705
+  },
+  {
+   "text": "Ibuprofen complex\u2026 AND flames",
+   "source": "reddit/popular",
+   "weight": 27471
+  },
+  {
+   "text": "I love when someone describes something totally normal in a weird, roundabout way",
+   "source": "reddit/popular",
+   "weight": 26853
+  },
+  {
+   "text": "hmmm\ud83d\udc42\ud83e\udee6",
+   "source": "reddit/popular",
+   "weight": 25936
+  },
+  {
+   "text": "so yeah it happens",
+   "source": "reddit/popular",
+   "weight": 23800
+  },
+  {
+   "text": "Robin Williams making Koko the gorilla laugh for the first time in six months after she lost her son",
+   "source": "reddit/popular",
+   "weight": 23572
+  },
+  {
+   "text": "Nvidia Increased White House Ballroom Donation Fivefold Before China Chip Sales Approval, Documents Show",
+   "source": "reddit/popular",
+   "weight": 23421
+  },
+  {
+   "text": "Another Sonic comic [OC]",
+   "source": "reddit/popular",
+   "weight": 23256
+  },
+  {
+   "text": "When your best friend walks past your house and makes a little stop just to say hello \u2764\ufe0f",
+   "source": "reddit/popular",
+   "weight": 23204
+  },
+  {
+   "text": "Hub.com",
+   "source": "reddit/popular",
+   "weight": 22204
+  },
+  {
+   "text": "Lewis Hamilton speaks out in regards to the comments he made earlier during the AD Press Conference and the response that followed",
+   "source": "reddit/popular",
+   "weight": 22337
+  },
+  {
+   "text": "me_irl",
+   "source": "reddit/popular",
+   "weight": 22221
+  },
+  {
+   "text": "On his son's birthday, he gave it away to keep the peace. Wait for the end.",
+   "source": "reddit/popular",
+   "weight": 22229
+  },
+  {
+   "text": "Happens way too often",
+   "source": "reddit/popular",
+   "weight": 22222
+  },
+  {
+   "text": "Can't even wish for shit anymore \ud83d\ude2d\ud83d\ude2d",
+   "source": "reddit/popular",
+   "weight": 20429
+  },
+  {
+   "text": "If you're wondering the REAL reason MAGA went after her last two days.",
+   "source": "reddit/popular",
+   "weight": 19899
+  },
+  {
+   "text": "This dear old lady is 16 going on 17. Say hello to Smokey!",
+   "source": "reddit/popular",
+   "weight": 19534
+  },
+  {
+   "text": "Dr. Satan",
+   "source": "reddit/popular",
+   "weight": 19481
+  },
+  {
+   "text": "In the voice of David Attenborough",
+   "source": "reddit/popular",
+   "weight": 19314
+  },
+  {
+   "text": "Mountain lion in Calabasas this morning",
+   "source": "reddit/popular",
+   "weight": 19234
+  },
+  {
+   "text": "You will not be getting my ID",
+   "source": "reddit/popular",
+   "weight": 19041
+  },
+  {
+   "text": "Lewis Hamilton issues a statement following repeated attacks by Elon Musk : \u201cI\u2019d rather face criticism for speaking up than avoid it by staying quiet. Silence would be easier. It wouldn\u2019t feel right\u201d",
+   "source": "reddit/popular",
+   "weight": 18816
+  },
+  {
+   "text": "He Didn't Go looking for Cats, two Orange Kittens just decided He was theirs",
+   "source": "reddit/popular",
+   "weight": 18707
+  },
+  {
+   "text": "Alexandria Ocasio-Cortez announces her bid for the US Senate in 2028.",
+   "source": "reddit/popular",
+   "weight": 18650
+  },
+  {
+   "text": "Ocasio-Cortez announces 2028 Senate run to replace Schumer",
+   "source": "reddit/popular",
+   "weight": 18291
+  },
+  {
+   "text": "They installed a vending machine in my building with no prices,  it just says swipe your credit card and you'll be charged",
+   "source": "reddit/popular",
+   "weight": 18199
+  },
+  {
+   "text": "She is right, is she not?",
+   "source": "reddit/popular",
+   "weight": 18076
+  },
+  {
+   "text": "Ocasio-Cortez announces 2028 Senate run to replace Schumer",
+   "source": "reddit/popular",
+   "weight": 17454
+  },
+  {
+   "text": "Raccoon dogs (tanuki) outside the entrance of an inn in Japan",
+   "source": "reddit/popular",
+   "weight": 17269
+  },
+  {
+   "text": "Some Comparisions Are Terrible. Others Just Riddiculous.",
+   "source": "reddit/popular",
+   "weight": 16940
+  },
+  {
+   "text": "The way cheese moves",
+   "source": "reddit/popular",
+   "weight": 16993
+  },
+  {
+   "text": "Proper cat usage.",
+   "source": "reddit/popular",
+   "weight": 16439
+  },
+  {
+   "text": "Business on top",
+   "source": "reddit/popular",
+   "weight": 16116
+  },
+  {
+   "text": "Do you feel that Robert Pattinson is getting the same negative treatment that Daniel Criag did when he was first announced as James Bond?",
+   "source": "reddit/popular",
+   "weight": 14453
+  },
+  {
+   "text": "Charges against 13- and 17-year-old suspects in NYC subway attack upgraded to murder",
+   "source": "reddit/popular",
+   "weight": 14449
+  },
+  {
+   "text": "\"No for real, I'm Definitely totally dead\"",
+   "source": "reddit/popular",
+   "weight": 14222
+  },
+  {
+   "text": "TIL that an actual checkmate has only occurred once in a World Chess Championship match\u2014in 1929. Since then, every decisive championship game has ended by resignation (or time), meaning there have been more stalemates (2) than checkmates in the last 97 years.",
+   "source": "reddit/popular",
+   "weight": 14084
+  },
+  {
+   "text": "Went to scrape the car this morning and had a horrible realization..",
+   "source": "reddit/popular",
+   "weight": 13925
+  },
+  {
+   "text": "Charges against 12 year-old suspect in NYC killing of Liang Jie Cai upgraded to murder",
+   "source": "reddit/popular",
+   "weight": 13764
+  },
+  {
+   "text": "Every damn time",
+   "source": "reddit/popular",
+   "weight": 13630
+  },
+  {
+   "text": "My daily meds at 19 (in rainbow order)",
+   "source": "reddit/popular",
+   "weight": 13496
+  },
+  {
+   "text": "Yeah",
+   "source": "reddit/popular",
+   "weight": 13476
+  },
+  {
+   "text": "Jun Maeda, original writer of AIR, CLANNAD, Angel Beats has passed away on 28 November",
+   "source": "reddit/popular",
+   "weight": 13365
+  },
+  {
+   "text": "My very special boy",
+   "source": "reddit/popular",
+   "weight": 13241
+  },
+  {
+   "text": "How the mutual respect should be done\u2764\u2764",
+   "source": "reddit/popular",
+   "weight": 12789
+  },
+  {
+   "text": "Freddie Mercury having a sleepover with some close friends (mid-1980s)",
+   "source": "reddit/popular",
+   "weight": 12658
+  },
+  {
+   "text": "The harvester keeping the flow into the back of the truck as the truck slips.",
+   "source": "reddit/popular",
+   "weight": 12886
+  },
+  {
+   "text": "Mystery as Plane Used by Kash Lands Twice in Moscow. | Conspiracies are swirling about why a U.S. government plane keeps visiting Russia without explanation this month.",
+   "source": "reddit/popular",
+   "weight": 12782
+  },
+  {
+   "text": "Okay slick",
+   "source": "reddit/popular",
+   "weight": 12448
+  },
+  {
+   "text": "Wonder how common that is",
+   "source": "reddit/popular",
+   "weight": 12473
+  },
+  {
+   "text": "Zach Galifianakis gets emotional after a nonverbal man named Damon asked him if he ever felt misunderstood because people constantly expected him to behave like Alan from 'The Hangover' in real life",
+   "source": "reddit/popular",
+   "weight": 12394
+  },
+  {
+   "text": "Me_irl",
+   "source": "reddit/popular",
+   "weight": 12285
+  },
+  {
+   "text": "Self-insert being taken too literally by some authors in history",
+   "source": "reddit/popular",
+   "weight": 12001
+  },
+  {
+   "text": "LibreOffice breaks download and donation records as users flee US-based tech, co-founder says",
+   "source": "reddit/popular",
+   "weight": 11969
+  },
+  {
+   "text": "I'm actually very scared of RDJ doing a vague European accent",
+   "source": "reddit/popular",
+   "weight": 11834
+  },
+  {
+   "text": "Parents had me young, now they\u2019ve moved on",
+   "source": "reddit/popular",
+   "weight": 11854
+  },
+  {
+   "text": "ATM won\u2019t accept this bill I got paid with from a Facebook deal, I\u2019m scared to take this to a bank teller and them call the cops can someone here help?",
+   "source": "reddit/popular",
+   "weight": 11322
+  },
+  {
+   "text": "Reddit is now forcing users to submit personal info to an AI age verification provider with ties to Palantir",
+   "source": "reddit/popular",
+   "weight": 11233
+  },
+  {
+   "text": "\ud83d\udd25 Formation of ice on my window in Norway this morning",
+   "source": "reddit/popular",
+   "weight": 11229
+  },
+  {
+   "text": "Not cool, Jen",
+   "source": "reddit/popular",
+   "weight": 10958
+  },
+  {
+   "text": "Bro is determined",
+   "source": "reddit/popular",
+   "weight": 11106
+  },
+  {
+   "text": "Thank you, I will.",
+   "source": "reddit/popular",
+   "weight": 10877
+  },
+  {
+   "text": "AI systems have started speaking to each other in their own language, Microsoft says in urgent warning",
+   "source": "reddit/popular",
+   "weight": 10952
+  },
+  {
+   "text": "meirl",
+   "source": "reddit/popular",
+   "weight": 10805
+  },
+  {
+   "text": "Normal people are focusing on story meanwhile this is what im doing..",
+   "source": "reddit/popular",
+   "weight": 10965
+  },
+  {
+   "text": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "source": "reddit/popular",
+   "weight": 10697
+  },
+  {
+   "text": "Polish firefighters rescue 9 European Bisons stuck in peat bog",
+   "source": "reddit/popular",
+   "weight": 10579
+  },
+  {
+   "text": "Frank Miller, Comic Book Titan Behind \u2018Batman: Dark Knight Returns,\u2019 \u2018300\u2019; and Director of \u2018Sin City,\u2019 Dies at 69",
+   "source": "reddit/popular",
+   "weight": 10529
+  },
+  {
+   "text": "Official Poster for 'Sonic the Hedgehog 4'",
+   "source": "reddit/popular",
+   "weight": 10640
+  },
+  {
+   "text": "Willow tree transformed into a glowing waterfall of Christmas lights!",
+   "source": "reddit/popular",
+   "weight": 10424
+  },
+  {
+   "text": "Her husband doesn't see all she does",
+   "source": "reddit/popular",
+   "weight": 10291
+  },
+  {
+   "text": "Am I wrong to be irritated by this?",
+   "source": "reddit/popular",
+   "weight": 10212
+  },
+  {
+   "text": "The Scottish sailor who asked to be left on an uninhabited island where he lived by himself for more than four years. He made tools, built huts, hunted, kept goats, and tamed feral cats for protection.",
+   "source": "reddit/popular",
+   "weight": 10144
+  },
+  {
+   "text": "[X] GTA VI satire",
+   "source": "reddit/popular",
+   "weight": 10021
+  },
+  {
+   "text": "This Is Hell.",
+   "source": "reddit/popular",
+   "weight": 9979
+  },
+  {
+   "text": "[Highlight] In his first game back from injury, Stephen Curry (47 PTS, 9-12 3PM) scores a season-high and records his 50th career game with at least 9 made three-pointers. No other player in NBA history has more than 14.",
+   "source": "reddit/popular",
+   "weight": 9915
+  },
+  {
+   "text": "Where has Abdul El-Sayed been all our lives",
+   "source": "reddit/popular",
+   "weight": 9892
+  },
+  {
+   "text": "lucked out ig",
+   "source": "reddit/popular",
+   "weight": 9907
+  },
+  {
+   "text": "The Christmas themed Maria Fuma\u00e7a steam train brings festive magic to the tracks as it passes through Curitiba, Brazil.",
+   "source": "reddit/popular",
+   "weight": 9865
+  },
+  {
+   "text": "96363",
+   "source": "reddit/popular",
+   "weight": 9802
+  },
+  {
+   "text": "Surprised they used the mugshot",
+   "source": "reddit/popular",
+   "weight": 9829
+  },
+  {
+   "text": "Leaked Documents Link Nvidia Chips to Putin\u2019s Nuclear Weapons Program",
+   "source": "reddit/popular",
+   "weight": 9810
+  },
+  {
+   "text": "Mosques and churches...",
+   "source": "reddit/popular",
+   "weight": 9734
+  },
+  {
+   "text": "The people yearn for The Sims",
+   "source": "reddit/popular",
+   "weight": 9640
+  },
+  {
+   "text": "Blursed_Patience",
+   "source": "reddit/popular",
+   "weight": 9614
+  },
+  {
+   "text": "Mystery as Trump admin plane lands twice in Moscow in three days",
+   "source": "reddit/popular",
+   "weight": 9519
+  },
+  {
+   "text": "Floor is Lava boss level completion",
+   "source": "reddit/popular",
+   "weight": 9616
+  },
+  {
+   "text": "Apparently hotels just ignore these now.",
+   "source": "reddit/popular",
+   "weight": 9535
+  },
+  {
+   "text": "Rescue team in Poland saves a herd of wild European bison trapped in deep mud.",
+   "source": "reddit/popular",
+   "weight": 9397
+  },
+  {
+   "text": "Nvidia's auditor of 22 years, PricewaterhouseCoopers, is reportedly considering resigning as $NVDA's auditor.",
+   "source": "reddit/popular",
+   "weight": 9410
+  },
+  {
+   "text": "meirl",
+   "source": "reddit/popular",
+   "weight": 9553
+  },
+  {
+   "text": "TIL in Singapore, failing to flush a public toilet after using it is against the law and can result in a fine of up to S$1,000 for a first conviction.",
+   "source": "reddit/popular",
+   "weight": 9269
+  },
+  {
+   "text": "Take this lesson yourself",
+   "source": "reddit/popular",
+   "weight": 9294
+  },
+  {
+   "text": "Santa finds himself in the middle of a territorial dispute...",
+   "source": "reddit/popular",
+   "weight": 9240
+  },
+  {
+   "text": "meirl",
+   "source": "reddit/popular",
+   "weight": 9285
+  }
+ ]
+}

@@ -591,7 +591,8 @@
   "2026-11-26": 1.536,
   "2026-11-27": 2.269,
   "2026-12-03": 2.516,
-  "2026-12-05": 1.732
+  "2026-12-05": 1.732,
+  "2026-12-09": 1.489
  },
  "jailer 2": {
   "2026-11-15": 0.863,
@@ -2077,7 +2078,8 @@
  "white house": {
   "2026-11-15": 1.826,
   "2026-12-01": 2.92,
-  "2026-12-08": 3.715
+  "2026-12-08": 3.715,
+  "2026-12-09": 3.855
  },
  "lied air": {
   "2026-11-15": 1.814
@@ -4027,7 +4029,8 @@
  "gta vi": {
   "2026-11-19": 2.668,
   "2026-11-24": 1.883,
-  "2026-11-25": 3.653
+  "2026-11-25": 3.653,
+  "2026-12-09": 1.805
  },
  "american tv": {
   "2026-11-19": 2.456
@@ -9234,10 +9237,12 @@
   "2026-12-08": 0.968
  },
  "teen indicted in chef's death": {
-  "2026-12-08": 0.951
+  "2026-12-08": 0.951,
+  "2026-12-09": 0.951
  },
  "trump arch and tiktok funds": {
-  "2026-12-08": 0.944
+  "2026-12-08": 0.944,
+  "2026-12-09": 0.918
  },
  "missionary position": {
   "2026-12-08": 0.941
@@ -9252,7 +9257,8 @@
   "2026-12-08": 0.919
  },
  "navy suicides during iran war": {
-  "2026-12-08": 0.918
+  "2026-12-08": 0.918,
+  "2026-12-09": 0.838
  },
  "84th golden globe awards": {
   "2026-12-08": 0.916
@@ -9372,7 +9378,8 @@
   "2026-12-08": 0.841
  },
  "home christmas tree decorating": {
-  "2026-12-08": 0.838
+  "2026-12-08": 0.838,
+  "2026-12-09": 0.968
  },
  "december 7": {
   "2026-12-08": 0.837
@@ -9436,5 +9443,116 @@
  },
  "seahawks coach": {
   "2026-12-08": 0.623
+ },
+ "ocasio cortez": {
+  "2026-12-09": 3.69
+ },
+ "frank miller": {
+  "2026-12-09": 3.574
+ },
+ "senate run": {
+  "2026-12-09": 2.813
+ },
+ "white house ballroom": {
+  "2026-12-09": 1.934
+ },
+ "house ballroom": {
+  "2026-12-09": 1.934
+ },
+ "claude ai": {
+  "2026-12-09": 1.925
+ },
+ "steven cheung": {
+  "2026-12-09": 1.921
+ },
+ "nano banana 3": {
+  "2026-12-09": 1.876
+ },
+ "banana 3": {
+  "2026-12-09": 1.876
+ },
+ "nano banana": {
+  "2026-12-09": 1.876
+ },
+ "dark knight": {
+  "2026-12-09": 1.846
+ },
+ "sin city": {
+  "2026-12-09": 1.846
+ },
+ "wagner vs st john's": {
+  "2026-12-09": 1.0
+ },
+ "blackhawks vs penguins": {
+  "2026-12-09": 1.0
+ },
+ "houston vs alabama": {
+  "2026-12-09": 1.0
+ },
+ "white house ballroom lacks bathrooms": {
+  "2026-12-09": 1.0
+ },
+ "fetterman on aoc senate run": {
+  "2026-12-09": 0.995
+ },
+ "unhinged job advice prompt": {
+  "2026-12-09": 0.985
+ },
+ "frank miller reportedly dies": {
+  "2026-12-09": 0.979
+ },
+ "anthropic's claude ai": {
+  "2026-12-09": 0.962
+ },
+ "ice raids colorado activists home": {
+  "2026-12-09": 0.944
+ },
+ "twitch 2026 recap": {
+  "2026-12-09": 0.932
+ },
+ "steven cheung leaves white house": {
+  "2026-12-09": 0.925
+ },
+ "avengers doomsday teaser": {
+  "2026-12-09": 0.911
+ },
+ "canada holds six federal byelections": {
+  "2026-12-09": 0.904
+ },
+ "nvidia lawyer questions huang's judgment": {
+  "2026-12-09": 0.889
+ },
+ "plane returns to russia": {
+  "2026-12-09": 0.881
+ },
+ "israel's treatment of palestinians": {
+  "2026-12-09": 0.873
+ },
+ "saxony anhalt premier vote": {
+  "2026-12-09": 0.865
+ },
+ "anniversary of john lennon's death": {
+  "2026-12-09": 0.856
+ },
+ "oprah winfrey": {
+  "2026-12-09": 0.818
+ },
+ "uconn men's basketball": {
+  "2026-12-09": 0.818
+ },
+ "nicole kidman hugh grant series": {
+  "2026-12-09": 0.818
+ },
+ "bernie sanders": {
+  "2026-12-09": 0.818
+ },
+ "uk basketball schedule": {
+  "2026-12-09": 0.818
+ },
+ "kj henry steelers waived": {
+  "2026-12-09": 0.698
+ },
+ "reese witherspoon": {
+  "2026-12-09": 0.698
  }
 }
