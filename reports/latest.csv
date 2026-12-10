@@ -1,4 +1,10 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,twitch2026recap.com,available?,0.28,twitch 2026 recap,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Twitch 2026 recap
-2,twitch2026recap.ai,available?,0.22,twitch 2026 recap,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Twitch 2026 recap
-3,twitch2026recap.co,unknown (no RDAP for .co),0.18,twitch 2026 recap,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Twitch 2026 recap
+1,passesbill.com,available?,1.56,passes bill,new to tracker,1.0,low,generic phrase,11.81,11.81,"google_news,reddit/popular",House passes bill that would ban lawmakers from buying stocks
+2,passesbill.ai,available?,1.25,passes bill,new to tracker,1.0,low,generic phrase,82.7,82.7,"google_news,reddit/popular",House passes bill that would ban lawmakers from buying stocks
+3,stocktrading.com,taken,1.11,stock trading,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,reddit/popular",House stock trading ban vote
+4,passesbill.co,unknown (no RDAP for .co),1.01,passes bill,new to tracker,1.0,low,generic phrase,15.76,31.2,"google_news,reddit/popular",House passes bill that would ban lawmakers from buying stocks
+5,stocktrading.ai,taken,0.89,stock trading,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,reddit/popular",House stock trading ban vote
+6,stocktrading.co,taken,0.72,stock trading,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,reddit/popular",House stock trading ban vote
+7,interestrates.com,taken,0.7,interest rates,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,reddit/popular",Central banks raise interest rates
+8,interestrates.ai,taken,0.56,interest rates,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,reddit/popular",Central banks raise interest rates
+9,interestrates.co,taken,0.46,interest rates,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,reddit/popular",Central banks raise interest rates

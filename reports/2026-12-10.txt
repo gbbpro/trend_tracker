@@ -1,0 +1,9 @@
+ 1. passesbill.com           available?   new to tracker risk=low    passes bill
+ 2. passesbill.ai            available?   new to tracker risk=low    passes bill
+ 3. stocktrading.com         taken        new to tracker risk=low    stock trading
+ 4. passesbill.co            unknown (no RDAP for .co) new to tracker risk=low    passes bill
+ 5. stocktrading.ai          taken        new to tracker risk=low    stock trading
+ 6. stocktrading.co          taken        new to tracker risk=low    stock trading
+ 7. interestrates.com        taken        new to tracker risk=medium interest rates
+ 8. interestrates.ai         taken        new to tracker risk=medium interest rates
+ 9. interestrates.co         taken        new to tracker risk=medium interest rates

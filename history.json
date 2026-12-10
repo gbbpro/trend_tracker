@@ -2263,7 +2263,8 @@
   "2026-12-01": 0.865,
   "2026-12-03": 0.856,
   "2026-12-04": 0.889,
-  "2026-12-05": 0.881
+  "2026-12-05": 0.881,
+  "2026-12-10": 0.865
  },
  "thought of it": {
   "2026-11-15": 0.878
@@ -2420,7 +2421,8 @@
   "2026-11-15": 1.905,
   "2026-11-16": 0.752,
   "2026-12-02": 1.844,
-  "2026-12-03": 2.688
+  "2026-12-03": 2.688,
+  "2026-12-10": 1.703
  },
  "bird photography": {
   "2026-11-15": 0.957,
@@ -6749,7 +6751,8 @@
   "2026-11-27": 0.818
  },
  "boston college basketball": {
-  "2026-11-27": 0.818
+  "2026-11-27": 0.818,
+  "2026-12-10": 0.818
  },
  "lsu vs villanova": {
   "2026-11-27": 0.818
@@ -8127,7 +8130,8 @@
  },
  "dune part": {
   "2026-12-03": 1.553,
-  "2026-12-05": 1.849
+  "2026-12-05": 1.849,
+  "2026-12-10": 1.785
  },
  "scottie scheffler": {
   "2026-12-03": 1.0
@@ -9379,7 +9383,8 @@
  },
  "home christmas tree decorating": {
   "2026-12-08": 0.838,
-  "2026-12-09": 0.968
+  "2026-12-09": 0.968,
+  "2026-12-10": 0.974
  },
  "december 7": {
   "2026-12-08": 0.837
@@ -9526,7 +9531,8 @@
   "2026-12-09": 0.881
  },
  "israel's treatment of palestinians": {
-  "2026-12-09": 0.873
+  "2026-12-09": 0.873,
+  "2026-12-10": 0.995
  },
  "saxony anhalt premier vote": {
   "2026-12-09": 0.865
@@ -9553,6 +9559,160 @@
   "2026-12-09": 0.698
  },
  "reese witherspoon": {
-  "2026-12-09": 0.698
+  "2026-12-09": 0.698,
+  "2026-12-10": 0.698
+ },
+ "lobster salad": {
+  "2026-12-10": 2.814
+ },
+ "counts of sexual": {
+  "2026-12-10": 2.693
+ },
+ "sexual activity": {
+  "2026-12-10": 2.693
+ },
+ "andrew tate": {
+  "2026-12-10": 2.693
+ },
+ "accredit law schools": {
+  "2026-12-10": 1.878
+ },
+ "association stripped": {
+  "2026-12-10": 1.878
+ },
+ "bar association": {
+  "2026-12-10": 1.878
+ },
+ "law schools": {
+  "2026-12-10": 1.878
+ },
+ "accredit law": {
+  "2026-12-10": 1.878
+ },
+ "bar association stripped": {
+  "2026-12-10": 1.878
+ },
+ "american bar association": {
+  "2026-12-10": 1.878
+ },
+ "american bar": {
+  "2026-12-10": 1.878
+ },
+ "stripped of ability": {
+  "2026-12-10": 1.878
+ },
+ "ability to accredit": {
+  "2026-12-10": 1.878
+ },
+ "kash patel": {
+  "2026-12-10": 1.878
+ },
+ "house passes": {
+  "2026-12-10": 1.832
+ },
+ "house passes bill": {
+  "2026-12-10": 1.832
+ },
+ "passes bill": {
+  "2026-12-10": 1.832
+ },
+ "chinese chef": {
+  "2026-12-10": 1.825
+ },
+ "interest rates": {
+  "2026-12-10": 1.8
+ },
+ "nasa's mars": {
+  "2026-12-10": 1.747
+ },
+ "nasa's mars odyssey": {
+  "2026-12-10": 1.747
+ },
+ "mars odyssey": {
+  "2026-12-10": 1.747
+ },
+ "hot mic": {
+  "2026-12-10": 1.725
+ },
+ "phone number": {
+  "2026-12-10": 1.725
+ },
+ "stock trading": {
+  "2026-12-10": 1.71
+ },
+ "progressive": {
+  "2026-12-10": 1.0
+ },
+ "variant": {
+  "2026-12-10": 1.0
+ },
+ "education department strips aba accreditation": {
+  "2026-12-10": 1.0
+ },
+ "spaceballs the new one trailer": {
+  "2026-12-10": 0.985
+ },
+ "central banks raise interest rates": {
+  "2026-12-10": 0.968
+ },
+ "sports betting legalization chart": {
+  "2026-12-10": 0.962
+ },
+ "chatgpt and tumbler ridge shooting": {
+  "2026-12-10": 0.951
+ },
+ "ocasio cortez announces senate run": {
+  "2026-12-10": 0.944
+ },
+ "kash patel's visit to russia": {
+  "2026-12-10": 0.938
+ },
+ "rubio's venezuelan oil piggybank remark": {
+  "2026-12-10": 0.932
+ },
+ "netanyahu urges knesset rally": {
+  "2026-12-10": 0.925
+ },
+ "israel war with iran": {
+  "2026-12-10": 0.918
+ },
+ "rubio demands zelenskyy gratitude": {
+  "2026-12-10": 0.904
+ },
+ "canada's new climate plan": {
+  "2026-12-10": 0.897
+ },
+ "documents missing from epstein files": {
+  "2026-12-10": 0.881
+ },
+ "house stock trading ban vote": {
+  "2026-12-10": 0.873
+ },
+ "avengers doomsday spoiler plea": {
+  "2026-12-10": 0.856
+ },
+ "game awards reveals and rumors": {
+  "2026-12-10": 0.847
+ },
+ "dune part three reviews": {
+  "2026-12-10": 0.838
+ },
+ "gta vi game": {
+  "2026-12-10": 0.818
+ },
+ "normandale community college": {
+  "2026-12-10": 0.818
+ },
+ "barbara corcoran": {
+  "2026-12-10": 0.698
+ },
+ "katherine clark": {
+  "2026-12-10": 0.698
+ },
+ "james carville": {
+  "2026-12-10": 0.698
+ },
+ "tasa de inter": {
+  "2026-12-10": 0.698
  }
 }
