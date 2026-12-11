@@ -1,0 +1,7 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,birdphotography.ai,available?,0.31,bird photography,steady,1.03,low,generic phrase,82.7,82.7,bluesky,Bird photography
+2,primeminister.com,taken,1.5,prime minister,breaking out,18.18,medium,sometimes appears as a proper noun,11.81,11.81,"reddit/popular,wikipedia",Prime Minister of Israel
+3,primeminister.ai,taken,1.2,prime minister,breaking out,18.18,medium,sometimes appears as a proper noun,82.7,82.7,"reddit/popular,wikipedia",Prime Minister of Israel
+4,primeminister.co,taken,0.97,prime minister,breaking out,18.18,medium,sometimes appears as a proper noun,15.76,31.2,"reddit/popular,wikipedia",Prime Minister of Israel
+5,birdphotography.com,taken,0.39,bird photography,steady,1.03,low,generic phrase,11.81,11.81,bluesky,Bird photography
+6,birdphotography.co,unknown (no RDAP for .co),0.25,bird photography,steady,1.03,low,generic phrase,15.76,31.2,bluesky,Bird photography

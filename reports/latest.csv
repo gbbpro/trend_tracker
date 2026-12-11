@@ -1,10 +1,7 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,passesbill.com,available?,1.56,passes bill,new to tracker,1.0,low,generic phrase,11.81,11.81,"google_news,reddit/popular",House passes bill that would ban lawmakers from buying stocks
-2,passesbill.ai,available?,1.25,passes bill,new to tracker,1.0,low,generic phrase,82.7,82.7,"google_news,reddit/popular",House passes bill that would ban lawmakers from buying stocks
-3,stocktrading.com,taken,1.11,stock trading,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,reddit/popular",House stock trading ban vote
-4,passesbill.co,unknown (no RDAP for .co),1.01,passes bill,new to tracker,1.0,low,generic phrase,15.76,31.2,"google_news,reddit/popular",House passes bill that would ban lawmakers from buying stocks
-5,stocktrading.ai,taken,0.89,stock trading,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,reddit/popular",House stock trading ban vote
-6,stocktrading.co,taken,0.72,stock trading,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,reddit/popular",House stock trading ban vote
-7,interestrates.com,taken,0.7,interest rates,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,reddit/popular",Central banks raise interest rates
-8,interestrates.ai,taken,0.56,interest rates,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,reddit/popular",Central banks raise interest rates
-9,interestrates.co,taken,0.46,interest rates,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,reddit/popular",Central banks raise interest rates
+1,birdphotography.ai,available?,0.31,bird photography,steady,1.03,low,generic phrase,82.7,82.7,bluesky,Bird photography
+2,primeminister.com,taken,1.5,prime minister,breaking out,18.18,medium,sometimes appears as a proper noun,11.81,11.81,"reddit/popular,wikipedia",Prime Minister of Israel
+3,primeminister.ai,taken,1.2,prime minister,breaking out,18.18,medium,sometimes appears as a proper noun,82.7,82.7,"reddit/popular,wikipedia",Prime Minister of Israel
+4,primeminister.co,taken,0.97,prime minister,breaking out,18.18,medium,sometimes appears as a proper noun,15.76,31.2,"reddit/popular,wikipedia",Prime Minister of Israel
+5,birdphotography.com,taken,0.39,bird photography,steady,1.03,low,generic phrase,11.81,11.81,bluesky,Bird photography
+6,birdphotography.co,unknown (no RDAP for .co),0.25,bird photography,steady,1.03,low,generic phrase,15.76,31.2,bluesky,Bird photography

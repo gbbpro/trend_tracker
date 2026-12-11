@@ -1,0 +1,6 @@
+ 1. birdphotography.ai       available?   steady         risk=low    bird photography
+ 2. primeminister.com        taken        breaking out   risk=medium prime minister
+ 3. primeminister.ai         taken        breaking out   risk=medium prime minister
+ 4. primeminister.co         taken        breaking out   risk=medium prime minister
+ 5. birdphotography.com      taken        steady         risk=low    bird photography
+ 6. birdphotography.co       unknown (no RDAP for .co) steady         risk=low    bird photography
