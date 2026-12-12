@@ -1,7 +1,22 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,birdphotography.ai,available?,0.31,bird photography,steady,1.03,low,generic phrase,82.7,82.7,bluesky,Bird photography
-2,primeminister.com,taken,1.5,prime minister,breaking out,18.18,medium,sometimes appears as a proper noun,11.81,11.81,"reddit/popular,wikipedia",Prime Minister of Israel
-3,primeminister.ai,taken,1.2,prime minister,breaking out,18.18,medium,sometimes appears as a proper noun,82.7,82.7,"reddit/popular,wikipedia",Prime Minister of Israel
-4,primeminister.co,taken,0.97,prime minister,breaking out,18.18,medium,sometimes appears as a proper noun,15.76,31.2,"reddit/popular,wikipedia",Prime Minister of Israel
-5,birdphotography.com,taken,0.39,bird photography,steady,1.03,low,generic phrase,11.81,11.81,bluesky,Bird photography
-6,birdphotography.co,unknown (no RDAP for .co),0.25,bird photography,steady,1.03,low,generic phrase,15.76,31.2,bluesky,Bird photography
+1,statetodeclare.com,available?,1.2,state to declare,new to tracker,1.0,low,generic phrase,11.81,11.81,"google_news,reddit/popular",Maryland becomes first state to declare emergency over cyberattacks targeting government agencies
+2,statetodeclare.ai,available?,0.96,state to declare,new to tracker,1.0,low,generic phrase,82.7,82.7,"google_news,reddit/popular",Maryland becomes first state to declare emergency over cyberattacks targeting government agencies
+3,bandedible.com,available?,0.84,band edible,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Make a band edible
+4,marylandbecomes.com,available?,0.74,maryland becomes,new to tracker,1.0,low,generic phrase,11.81,11.81,"google_news,reddit/popular",Maryland becomes first state to declare emergency over cyberattacks targeting government agencies
+5,gpt63.ai,available?,0.68,gpt 6 3,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,hackernews",GPT-6.3 Astra
+6,bandedible.ai,available?,0.67,band edible,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Make a band edible
+7,declareemergency.ai,available?,0.59,declare emergency,new to tracker,1.0,low,generic phrase,82.7,82.7,"google_news,reddit/popular",Maryland becomes first state to declare emergency over cyberattacks targeting government agencies
+8,marylandbecomes.ai,available?,0.59,maryland becomes,new to tracker,1.0,low,generic phrase,82.7,82.7,"google_news,reddit/popular",Maryland becomes first state to declare emergency over cyberattacks targeting government agencies
+9,viralmonkey.com,taken,0.94,viral monkey,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,reddit/popular","What Was the Cause of Death for Punch, the Beloved Viral Monkey?"
+10,gpt6.com,taken,0.85,gpt 6,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,hackernews",GPT-6.3 Astra
+11,gpt63.com,taken,0.85,gpt 6 3,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,hackernews",GPT-6.3 Astra
+12,statetodeclare.co,unknown (no RDAP for .co),0.78,state to declare,new to tracker,1.0,low,generic phrase,15.76,31.2,"google_news,reddit/popular",Maryland becomes first state to declare emergency over cyberattacks targeting government agencies
+13,viralmonkey.ai,taken,0.75,viral monkey,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,reddit/popular","What Was the Cause of Death for Punch, the Beloved Viral Monkey?"
+14,declareemergency.com,taken,0.74,declare emergency,new to tracker,1.0,low,generic phrase,11.81,11.81,"google_news,reddit/popular",Maryland becomes first state to declare emergency over cyberattacks targeting government agencies
+15,gpt6.ai,taken,0.68,gpt 6,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,hackernews",GPT-6.3 Astra
+16,viralmonkey.co,unknown (no RDAP for .co),0.61,viral monkey,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,reddit/popular","What Was the Cause of Death for Punch, the Beloved Viral Monkey?"
+17,gpt6.co,taken,0.55,gpt 6,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,hackernews",GPT-6.3 Astra
+18,gpt63.co,unknown (no RDAP for .co),0.55,gpt 6 3,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,hackernews",GPT-6.3 Astra
+19,bandedible.co,unknown (no RDAP for .co),0.55,band edible,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Make a band edible
+20,declareemergency.co,unknown (no RDAP for .co),0.48,declare emergency,new to tracker,1.0,low,generic phrase,15.76,31.2,"google_news,reddit/popular",Maryland becomes first state to declare emergency over cyberattacks targeting government agencies
+21,marylandbecomes.co,unknown (no RDAP for .co),0.48,maryland becomes,new to tracker,1.0,low,generic phrase,15.76,31.2,"google_news,reddit/popular",Maryland becomes first state to declare emergency over cyberattacks targeting government agencies

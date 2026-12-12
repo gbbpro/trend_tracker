@@ -1,0 +1,15 @@
+ 1. statetodeclare.com       available?   new to tracker risk=low    state to declare
+ 2. statetodeclare.ai        available?   new to tracker risk=low    state to declare
+ 3. bandedible.com           available?   new to tracker risk=low    band edible
+ 4. marylandbecomes.com      available?   new to tracker risk=low    maryland becomes
+ 5. gpt63.ai                 available?   new to tracker risk=medium gpt 6 3
+ 6. bandedible.ai            available?   new to tracker risk=low    band edible
+ 7. declareemergency.ai      available?   new to tracker risk=low    declare emergency
+ 8. marylandbecomes.ai       available?   new to tracker risk=low    maryland becomes
+ 9. viralmonkey.com          taken        new to tracker risk=medium viral monkey
+10. gpt6.com                 taken        new to tracker risk=medium gpt 6
+11. gpt63.com                taken        new to tracker risk=medium gpt 6 3
+12. statetodeclare.co        unknown (no RDAP for .co) new to tracker risk=low    state to declare
+13. viralmonkey.ai           taken        new to tracker risk=medium viral monkey
+14. declareemergency.com     taken        new to tracker risk=low    declare emergency
+15. gpt6.ai                  taken        new to tracker risk=medium gpt 6
