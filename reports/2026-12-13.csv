@@ -1,0 +1,13 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,mosqueshooting.com,available?,0.61,mosque shooting,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Mosque shooting
+2,exodusgamedemo.com,available?,0.58,exodus game demo,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Exodus game demo
+3,avengersdoomsday.ai,available?,0.5,avengers doomsday,rising,2.02,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,wikipedia",Avengers: Doomsday
+4,mosqueshooting.ai,available?,0.48,mosque shooting,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Mosque shooting
+5,exodusgamedemo.ai,available?,0.47,exodus game demo,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Exodus game demo
+6,birdphotography.ai,available?,0.26,bird photography,steady,0.92,low,generic phrase,82.7,82.7,bluesky,Bird photography
+7,avengersdoomsday.com,taken,0.63,avengers doomsday,rising,2.02,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,wikipedia",Avengers: Doomsday
+8,avengersdoomsday.co,unknown (no RDAP for .co),0.41,avengers doomsday,rising,2.02,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,wikipedia",Avengers: Doomsday
+9,mosqueshooting.co,unknown (no RDAP for .co),0.39,mosque shooting,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Mosque shooting
+10,exodusgamedemo.co,unknown (no RDAP for .co),0.38,exodus game demo,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Exodus game demo
+11,birdphotography.com,taken,0.32,bird photography,steady,0.92,low,generic phrase,11.81,11.81,bluesky,Bird photography
+12,birdphotography.co,unknown (no RDAP for .co),0.21,bird photography,steady,0.92,low,generic phrase,15.76,31.2,bluesky,Bird photography

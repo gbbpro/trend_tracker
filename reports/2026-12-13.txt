@@ -1,0 +1,12 @@
+ 1. mosqueshooting.com       available?   new to tracker risk=low    mosque shooting
+ 2. exodusgamedemo.com       available?   new to tracker risk=low    exodus game demo
+ 3. avengersdoomsday.ai      available?   rising         risk=medium avengers doomsday
+ 4. mosqueshooting.ai        available?   new to tracker risk=low    mosque shooting
+ 5. exodusgamedemo.ai        available?   new to tracker risk=low    exodus game demo
+ 6. birdphotography.ai       available?   steady         risk=low    bird photography
+ 7. avengersdoomsday.com     taken        rising         risk=medium avengers doomsday
+ 8. avengersdoomsday.co      unknown (no RDAP for .co) rising         risk=medium avengers doomsday
+ 9. mosqueshooting.co        unknown (no RDAP for .co) new to tracker risk=low    mosque shooting
+10. exodusgamedemo.co        unknown (no RDAP for .co) new to tracker risk=low    exodus game demo
+11. birdphotography.com      taken        steady         risk=low    bird photography
+12. birdphotography.co       unknown (no RDAP for .co) steady         risk=low    bird photography
