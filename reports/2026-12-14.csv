@@ -1,0 +1,22 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,extremeheat.ai,available?,1.2,extreme heat,new to tracker,1.0,low,generic phrase,82.7,82.7,"hackernews,reddit/popular",Engineered fabric cools skin by up to 12°C in extreme heat
+2,punchthemonkey.ai,available?,1.17,punch the monkey,breaking out,17.73,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,wikipedia",Punch the Monkey
+3,aimadecontent.com,available?,1.14,ai made content,new to tracker,1.0,low,generic phrase,11.81,11.81,"hackernews,reddit/popular",Young viewers are losing interest in AI-made content
+4,interestinai.com,available?,1.14,interest in ai,new to tracker,1.0,low,generic phrase,11.81,11.81,"hackernews,reddit/popular",Young viewers are losing interest in AI-made content
+5,aimadecontent.ai,available?,0.91,ai made content,new to tracker,1.0,low,generic phrase,82.7,82.7,"hackernews,reddit/popular",Young viewers are losing interest in AI-made content
+6,interestinai.ai,available?,0.91,interest in ai,new to tracker,1.0,low,generic phrase,82.7,82.7,"hackernews,reddit/popular",Young viewers are losing interest in AI-made content
+7,losinginterest.ai,available?,0.91,losing interest,new to tracker,1.0,low,generic phrase,82.7,82.7,"hackernews,reddit/popular",Young viewers are losing interest in AI-made content
+8,viralbucket.ai,available?,0.68,viral bucket,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Viral bucket meme
+9,extremeheat.com,taken,1.5,extreme heat,new to tracker,1.0,low,generic phrase,11.81,11.81,"hackernews,reddit/popular",Engineered fabric cools skin by up to 12°C in extreme heat
+10,punchthemonkey.com,taken,1.46,punch the monkey,breaking out,17.73,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,wikipedia",Punch the Monkey
+11,losinginterest.com,taken,1.14,losing interest,new to tracker,1.0,low,generic phrase,11.81,11.81,"hackernews,reddit/popular",Young viewers are losing interest in AI-made content
+12,extremeheat.co,taken,0.98,extreme heat,new to tracker,1.0,low,generic phrase,15.76,31.2,"hackernews,reddit/popular",Engineered fabric cools skin by up to 12°C in extreme heat
+13,punchthemonkey.co,taken,0.95,punch the monkey,breaking out,17.73,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,wikipedia",Punch the Monkey
+14,viralbucket.com,taken,0.85,viral bucket,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Viral bucket meme
+15,aimadecontent.co,unknown (no RDAP for .co),0.74,ai made content,new to tracker,1.0,low,generic phrase,15.76,31.2,"hackernews,reddit/popular",Young viewers are losing interest in AI-made content
+16,interestinai.co,unknown (no RDAP for .co),0.74,interest in ai,new to tracker,1.0,low,generic phrase,15.76,31.2,"hackernews,reddit/popular",Young viewers are losing interest in AI-made content
+17,losinginterest.co,unknown (no RDAP for .co),0.74,losing interest,new to tracker,1.0,low,generic phrase,15.76,31.2,"hackernews,reddit/popular",Young viewers are losing interest in AI-made content
+18,gta6.com,taken,0.56,gta 6,fading,0.47,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,reddit/popular",The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)
+19,viralbucket.co,unknown (no RDAP for .co),0.55,viral bucket,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Viral bucket meme
+20,gta6.ai,taken,0.45,gta 6,fading,0.47,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,reddit/popular",The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)
+21,gta6.co,taken,0.37,gta 6,fading,0.47,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,reddit/popular",The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)

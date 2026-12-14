@@ -1,0 +1,15 @@
+ 1. extremeheat.ai           available?   new to tracker risk=low    extreme heat
+ 2. punchthemonkey.ai        available?   breaking out   risk=medium punch the monkey
+ 3. aimadecontent.com        available?   new to tracker risk=low    ai made content
+ 4. interestinai.com         available?   new to tracker risk=low    interest in ai
+ 5. aimadecontent.ai         available?   new to tracker risk=low    ai made content
+ 6. interestinai.ai          available?   new to tracker risk=low    interest in ai
+ 7. losinginterest.ai        available?   new to tracker risk=low    losing interest
+ 8. viralbucket.ai           available?   new to tracker risk=low    viral bucket
+ 9. extremeheat.com          taken        new to tracker risk=low    extreme heat
+10. punchthemonkey.com       taken        breaking out   risk=medium punch the monkey
+11. losinginterest.com       taken        new to tracker risk=low    losing interest
+12. extremeheat.co           taken        new to tracker risk=low    extreme heat
+13. punchthemonkey.co        taken        breaking out   risk=medium punch the monkey
+14. viralbucket.com          taken        new to tracker risk=low    viral bucket
+15. aimadecontent.co         unknown (no RDAP for .co) new to tracker risk=low    ai made content
