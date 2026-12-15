@@ -1,0 +1,4 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,worldleaders.com,taken,1.14,world leaders,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news,reddit/popular","Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic"
+2,worldleaders.ai,taken,0.92,world leaders,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news,reddit/popular","Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic"
+3,worldleaders.co,taken,0.74,world leaders,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news,reddit/popular","Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic"
