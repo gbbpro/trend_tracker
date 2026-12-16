@@ -2,61 +2,61 @@
  "date": "2026-12-16",
  "signals": [
   {
-   "text": "donovan clingan",
+   "text": "michael jackson estate response paris",
    "source": "google_trends",
    "weight": 200,
    "entity": true
   },
   {
-   "text": "nathan smith",
-   "source": "google_trends",
-   "weight": 500,
-   "entity": true
-  },
-  {
-   "text": "insurance",
-   "source": "google_trends",
-   "weight": 2000,
-   "entity": true
-  },
-  {
-   "text": "arby's",
+   "text": "michael fassbender",
    "source": "google_trends",
    "weight": 200,
    "entity": true
   },
   {
-   "text": "eileen gu",
+   "text": "landman season 3",
    "source": "google_trends",
-   "weight": 200,
+   "weight": 1000,
    "entity": true
   },
   {
-   "text": "amber alert",
+   "text": "robert downey jr indio appearance",
    "source": "google_trends",
    "weight": 5000,
    "entity": true
   },
   {
-   "text": "busy philipps",
+   "text": "henry cuellar house ethics",
    "source": "google_trends",
    "weight": 500,
    "entity": true
   },
   {
-   "text": "amber alert near philadelphia, pa",
+   "text": "missouri valley conference",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "erin andrews",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "beyonce",
    "source": "google_trends",
    "weight": 200,
    "entity": true
   },
   {
-   "text": "tracy morgan",
+   "text": "white christmas snow forecast map",
    "source": "google_trends",
-   "weight": 200,
+   "weight": 1000,
    "entity": true
   },
   {
-   "text": "portos",
+   "text": "charlie woods",
    "source": "google_trends",
    "weight": 200,
    "entity": true
@@ -1413,969 +1413,969 @@
    "entity": true
   },
   {
-   "text": "Researcher releases iOS zero-day after no response from Apple",
+   "text": "The end of Anna's Archive",
    "source": "hackernews",
-   "weight": 2020
+   "weight": 1383
   },
   {
-   "text": "OpenPilot 1.0",
+   "text": "Gemini Titanium",
    "source": "hackernews",
-   "weight": 748
+   "weight": 572
   },
   {
-   "text": "We call upon Congress to protect open source and open-weight A.I.",
+   "text": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "source": "hackernews",
-   "weight": 637
+   "weight": 488
   },
   {
-   "text": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "text": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
    "source": "hackernews",
-   "weight": 484
+   "weight": 418
   },
   {
-   "text": "Go Contributions in the LLM Era",
+   "text": "Micron and Apple expand partnership with American-made memory",
    "source": "hackernews",
-   "weight": 390
+   "weight": 368
   },
   {
-   "text": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+   "text": "Allstate has been attacked almost continuously by AI tools",
    "source": "hackernews",
-   "weight": 362
+   "weight": 340
   },
   {
-   "text": "Gemini Decision 2",
+   "text": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
    "source": "hackernews",
    "weight": 339
   },
   {
-   "text": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "text": "Own Your Phone Initiative",
    "source": "hackernews",
-   "weight": 306
+   "weight": 272
   },
   {
-   "text": "ZRuby: A Ruby Implementation in Zig",
+   "text": "AI undermines decades of research on effective problem solving",
    "source": "hackernews",
-   "weight": 235
+   "weight": 260
   },
   {
-   "text": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "text": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
    "source": "hackernews",
-   "weight": 196
+   "weight": 255
   },
   {
-   "text": "AI was cheap until we couldn't work without it",
+   "text": "Decoupling the Unix Dynamic Linker from the C Library",
    "source": "hackernews",
-   "weight": 171
+   "weight": 194
   },
   {
-   "text": "Owl attacks persist outside Boston, despite capture of top suspect",
+   "text": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
    "source": "hackernews",
-   "weight": 166
+   "weight": 173
   },
   {
-   "text": "Fibmalloc, the new fastest general-purpose memory allocator",
+   "text": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
    "source": "hackernews",
-   "weight": 166
+   "weight": 139
   },
   {
-   "text": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+   "text": "Gemini Live 1 and Gemini Live Duplex 1",
    "source": "hackernews",
-   "weight": 149
+   "weight": 119
   },
   {
-   "text": "Sprites 2",
+   "text": "Missouri governor declares state of emergency over escalating cyber threats",
    "source": "hackernews",
-   "weight": 131
+   "weight": 97
   },
   {
-   "text": "AI attack tools are making margin calls on tech debt",
+   "text": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
    "source": "hackernews",
-   "weight": 117
+   "weight": 77
   },
   {
-   "text": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
+   "text": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
    "source": "hackernews",
-   "weight": 116
+   "weight": 77
   },
   {
-   "text": "Why scientists can't recreate the sound of Stradivarius violins",
+   "text": "SDR32 \u2013 A Modern RTL-SDR Alternative",
    "source": "hackernews",
-   "weight": 99
+   "weight": 76
   },
   {
-   "text": "Way faster lossless compression with LLMs",
+   "text": "LoomNano: Three tiny transformers you can train from scratch",
    "source": "hackernews",
-   "weight": 96
+   "weight": 59
   },
   {
-   "text": "Lyria 4: Evolving music generation into co-production",
+   "text": "Some final thoughts for the students in my grad programming languages class",
    "source": "hackernews",
-   "weight": 95
+   "weight": 56
   },
   {
-   "text": "Statement on Blacklight Findings",
+   "text": "Xorg-Server 26.1.0",
    "source": "hackernews",
-   "weight": 93
+   "weight": 53
   },
   {
-   "text": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+   "text": "Show HN: A relief map you can pour water on",
    "source": "hackernews",
-   "weight": 90
+   "weight": 39
   },
   {
-   "text": "I found a bird in Gaussian primes",
-   "source": "hackernews",
-   "weight": 81
-  },
-  {
-   "text": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
-   "source": "hackernews",
-   "weight": 66
-  },
-  {
-   "text": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+   "text": "Muse Ember 1.1",
    "source": "hackernews",
    "weight": 32
   },
   {
-   "text": "Reverse Engineering an USB mouse (2024)",
+   "text": "How Redis Stays Fast with a Single-Threaded Event Loop",
    "source": "hackernews",
-   "weight": 28
+   "weight": 23
   },
   {
-   "text": "The 'magical' Shell history: Atuin",
-   "source": "hackernews",
-   "weight": 26
-  },
-  {
-   "text": "Show HN: Undertone \u2013 Offline encrypted messaging using near-ultrasonic sound",
-   "source": "hackernews",
-   "weight": 20
-  },
-  {
-   "text": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+   "text": "What's using all my System Data on iOS?",
    "source": "hackernews",
    "weight": 19
   },
   {
-   "text": "ByteDance runs Seedance 2.6 video inference on $30 retired search chips",
+   "text": "They're Made Out of Meat",
    "source": "hackernews",
-   "weight": 3
+   "weight": 12
   },
   {
-   "text": "Border Patrol agent charged with murder in death of Alex Pretti in Minneapolis",
+   "text": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+   "source": "hackernews",
+   "weight": 11
+  },
+  {
+   "text": "OpenCode \u2013 Degraded Performance",
+   "source": "hackernews",
+   "weight": 9
+  },
+  {
+   "text": "Zap Maintaining stable context size through forgetting",
+   "source": "hackernews",
+   "weight": 7
+  },
+  {
+   "text": "Statular (YC S23) Is Hiring a Founding Engineer",
+   "source": "hackernews",
+   "weight": 1
+  },
+  {
+   "text": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
    "source": "google_news",
    "weight": 100
   },
   {
-   "text": "Off-duty CBP officer feared for his and daughter's life before fatally shooting educator in San Francisco, police say",
+   "text": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
    "source": "google_news",
    "weight": 99
   },
   {
-   "text": "Divisions over Ukraine overshadow Trump's G20 summit",
+   "text": "China says Trump pledged chips, slammed Taiwan during Xi dinner",
    "source": "google_news",
    "weight": 98
   },
   {
-   "text": "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war",
+   "text": "China got Nvidia chips. From Lutnick, senators want to know how it happened.",
    "source": "google_news",
    "weight": 97
   },
   {
-   "text": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+   "text": "Los Altos murder-suicide leaves 26-year-old daughter to bury her parents, sister",
    "source": "google_news",
    "weight": 96
   },
   {
-   "text": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+   "text": "Trump envoys oversee war\u2019s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
    "source": "google_news",
    "weight": 95
   },
   {
-   "text": "Pennsylvania Gov. Shapiro opts state into Trump\u2019s scholarship plan",
+   "text": "Victim of road rage shooting \u2018struggled\u2019 with \u2018psychological challenges,\u2019 family says",
    "source": "google_news",
    "weight": 94
   },
   {
-   "text": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War",
+   "text": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "source": "google_news",
    "weight": 93
   },
   {
-   "text": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal",
+   "text": "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders",
    "source": "google_news",
    "weight": 92
   },
   {
-   "text": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+   "text": "\u2018Trump\u2019s new battleship? Are you kidding me?\u2019: Dems ready attack as defense bill falls",
    "source": "google_news",
    "weight": 91
   },
   {
-   "text": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+   "text": "Israeli fire kills at least four UN peacekeepers in southern Syria",
    "source": "google_news",
    "weight": 90
   },
   {
-   "text": "Putin in, Zelenskyy out: Is Russia\u2019s isolation ending at the G20?",
+   "text": "5 dead after eating hippo meat contaminated with anthrax in Kenya",
    "source": "google_news",
    "weight": 89
   },
   {
-   "text": "On Trump\u2019s Own Turf, Canada, Mexico and Brazil Seek to Reduce Reliance on U.S.",
+   "text": "At Trump\u2019s G-20, Putin got a platform and Zelensky got the blame",
    "source": "google_news",
    "weight": 88
   },
   {
-   "text": "Russia and Ukraine exchange more than 3,400 prisoners of war",
+   "text": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
    "source": "google_news",
    "weight": 87
   },
   {
-   "text": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
+   "text": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
    "source": "google_news",
    "weight": 86
   },
   {
-   "text": "Asian stocks struggle as worries over AI trade, US rate hikes weigh",
+   "text": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027",
    "source": "google_news",
    "weight": 85
   },
   {
-   "text": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+   "text": "Google to let schools turn off AI search results in $1B FTC settlement",
    "source": "google_news",
    "weight": 84
   },
   {
-   "text": "Sheehy: \u2018Big Weed and Big Alcohol\u2019 pushed hemp ban to eliminate competition",
+   "text": "Justice Department Hit In Massive AI-Powered Cyberattack Wave",
    "source": "google_news",
    "weight": 83
   },
   {
-   "text": "OpenAI Skydive further upends digital attention economy",
+   "text": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset\u2019s Future",
    "source": "google_news",
    "weight": 82
   },
   {
-   "text": "iOS 27.3 gives Apple Notes a powerful new advantage",
+   "text": "OpenAI\u2019s Skydive hailed as new breakthrough in consumer AI",
    "source": "google_news",
    "weight": 81
   },
   {
-   "text": "Gemini's Mac Computer Use Feature is Now Free",
+   "text": "Playdate is getting a $30 price cut",
    "source": "google_news",
    "weight": 80
   },
   {
-   "text": "Sky blue is the future of LG\u2019s RGB LED TVs",
+   "text": "Discord users, today is the day to check on those scary new privacy settings",
    "source": "google_news",
    "weight": 79
   },
   {
-   "text": "Avengers: Doomsday review: 'Lazy' Marvel superhero mega-blockbuster gives 'fans just what they want' \u2605\u2605\u2605\u2606\u2606",
+   "text": "\u2018Avengers: Doomsday\u2019 A \u201cMisfire\u201d That May \u201cFurther Diminish The Marvel Brand,\u201d Wall Street Analyst Warns",
    "source": "google_news",
    "weight": 78
   },
   {
-   "text": "Timothy Busfield Faces Renewed Charges in Child Sex Abuse Case",
+   "text": "Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut",
    "source": "google_news",
    "weight": 77
   },
   {
-   "text": "Justin Timberlake Remembers Britney Spears\u2019s Abortion Differently",
+   "text": "Trans Rights Protesters Crash \u2018Harry Potter\u2019s Colossal World Premiere",
    "source": "google_news",
    "weight": 76
   },
   {
-   "text": "\u2018The Voice\u2019: Riley Green Shares His Advice for Joe Henley\u2019s Next Steps After Season 30 Win",
+   "text": "Kaia Gerber quietly splits from Lewis Pullman, finds new love with NHL star: report",
    "source": "google_news",
    "weight": 75
   },
   {
-   "text": "What will happen in the latest Texas Tech-NCAA eligibility fight?",
+   "text": "Buccaneers not ruling out Bucky Irving for Week 15 despite RB\u2019s posts hinting at retirement - The Athletic",
    "source": "google_news",
    "weight": 74
   },
   {
-   "text": "Deion Sanders fires back at critics after Shedeur\u2019s 2026 success",
+   "text": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
    "source": "google_news",
    "weight": 73
   },
   {
-   "text": "Seven NFL teams can clinch a playoff berth in Week 15: Here are all 17 possible scenarios",
+   "text": "Predicting full 14-team NFL playoff field heading into Week 15: Bills earn AFC's top seed, Bears win NFC North",
    "source": "google_news",
    "weight": 72
   },
   {
-   "text": "Patriots WR A.J. Brown to miss the rest of the regular season after TreVeyon Henderson's surprising return to practice",
+   "text": "NBA reportedly expected to award Las Vegas franchise for $13 billion, Seattle franchise for $8 billion",
    "source": "google_news",
    "weight": 71
   },
   {
-   "text": "First new land mammal from the US in eight decades discovered in Colorado's mountains",
+   "text": "Shrews you can use: First new land mammal discovered in U.S. in decades",
    "source": "google_news",
    "weight": 70
   },
   {
-   "text": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
+   "text": "One of The World's Weirdest Creatures Just Got Even Weirder",
    "source": "google_news",
    "weight": 69
   },
   {
-   "text": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
+   "text": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
    "source": "google_news",
    "weight": 68
   },
   {
-   "text": "Bennu sample reveals life's phosphorus chemistry, answering a question pursued for nearly 30 years",
+   "text": "NASA Has Looked at Earth From Millions of Miles Away to See What an Alien Astronomer Might See",
    "source": "google_news",
    "weight": 67
   },
   {
-   "text": "Ohio Teen Dies of Measles Complications as State Governor Warns \u2018No One Is Safe Now\u2019",
+   "text": "CDC points to past failures on vaccines. Data shows it's not improving",
    "source": "google_news",
    "weight": 66
   },
   {
-   "text": "Depression: Can different types of meat impact risk?",
+   "text": "Wisconsin eclipses Pennsylvania with most measles cases in US",
    "source": "google_news",
    "weight": 65
   },
   {
-   "text": "Georgia flu deaths, hospitalizations surge amid nationwide increases",
+   "text": "NC child dies from flu complications as respiratory illnesses rise",
    "source": "google_news",
    "weight": 64
   },
   {
-   "text": "30 cases of whooping cough reported in one Delaware County school district",
+   "text": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer\u2019s field",
    "source": "google_news",
    "weight": 63
   },
   {
-   "text": "Jensen Huang discloses more affairs",
+   "text": "Altman pitches AI basic income",
    "source": "bluesky",
    "weight": 50
   },
   {
-   "text": "Arrest warrant for Border Patrol agent",
+   "text": "Anna's Archive announces likely shutdown",
    "source": "bluesky",
    "weight": 49
   },
   {
-   "text": "Steam Replay 2026 recaps",
+   "text": "Trump says Putin wants deal",
    "source": "bluesky",
    "weight": 48
   },
   {
-   "text": "BBC funding debate",
+   "text": "Trump bans visas for trans rights supporters",
    "source": "bluesky",
    "weight": 47
   },
   {
-   "text": "Trump says he dislikes some world leaders",
+   "text": "Supreme Court weighs Carroll defamation appeal",
    "source": "bluesky",
    "weight": 46
   },
   {
-   "text": "Avengers: Doomsday critic reviews",
+   "text": "Google FTC AI mode case",
    "source": "bluesky",
    "weight": 45
   },
   {
-   "text": "Trump calls Kaitlan Collins corrupt",
+   "text": "Media blackout of Trump's naps",
    "source": "bluesky",
    "weight": 44
   },
   {
-   "text": "Scott gives Feeding America $1B",
+   "text": "Temperatures plunge after record warmth",
    "source": "bluesky",
    "weight": 43
   },
   {
-   "text": "Doomsday post-credits scene exclusivity",
+   "text": "Home Christmas tree decorating",
    "source": "bluesky",
    "weight": 42
   },
   {
-   "text": "Bluesky launches post editing beta",
+   "text": "Jensen Huang congressional hearing testimony",
    "source": "bluesky",
    "weight": 41
   },
   {
-   "text": "Cynthia Lummis farewell speech",
+   "text": "Kushner dodges Ukraine invasion question",
    "source": "bluesky",
    "weight": 40
   },
   {
-   "text": "Rubio and Vance party with Lavrov",
+   "text": "Senate Democrats name committee chairs",
    "source": "bluesky",
    "weight": 39
   },
   {
-   "text": "Abuse claims in Doug Wilson's church",
+   "text": "Mitch McConnell's Senate legacy",
    "source": "bluesky",
    "weight": 38
   },
   {
-   "text": "The Last Jedi turns nine",
+   "text": "Arrest warrant for Border Patrol agent",
    "source": "bluesky",
    "weight": 37
   },
   {
-   "text": "Rick Scott criticizes Canadian healthcare",
+   "text": "Calls for Medicare for All",
    "source": "bluesky",
    "weight": 36
   },
   {
-   "text": "Putin sets terms for Ukraine peace",
+   "text": "Trump approval poll results",
    "source": "bluesky",
    "weight": 35
   },
   {
-   "text": "Trump's trade deficit remarks in Miami",
+   "text": "ICE immigration detentions",
    "source": "bluesky",
    "weight": 34
   },
   {
-   "text": "Shapiro opts Pennsylvania into vouchers",
+   "text": "Trump delays signing second Epstein bill",
    "source": "bluesky",
    "weight": 33
   },
   {
-   "text": "Trump to sit for BBC deposition",
+   "text": "Israeli artillery hits UN outpost",
    "source": "bluesky",
    "weight": 32
   },
   {
-   "text": "Justice Department defends Trump's arch",
+   "text": "Trump offers Xi more chip exports",
    "source": "bluesky",
    "weight": 31
   },
   {
-   "text": "Burnham and Johnson clash over Ukraine",
+   "text": "Senate vote on Bill C-39",
    "source": "bluesky",
    "weight": 30
   },
   {
-   "text": "Trump says US doesn't need Canada",
+   "text": "Howard Lutnick faces Senate scrutiny",
    "source": "bluesky",
    "weight": 29
   },
   {
-   "text": "FEMA halts disaster aid to Minnesota",
+   "text": "OpenAI's GPT-6.3 Astra capabilities",
    "source": "bluesky",
    "weight": 28
   },
   {
-   "text": "Trump muses on canceling elections",
+   "text": "BBC bias and licence fee",
    "source": "bluesky",
    "weight": 27
   },
   {
-   "text": "Borowitz satire on Doral reviews",
+   "text": "Tommy Robinson harassment case",
    "source": "bluesky",
    "weight": 26
   },
   {
-   "text": "meirl",
+   "text": "Cat and tortoise are friends",
    "source": "reddit/popular",
-   "weight": 63266
+   "weight": 43855
   },
   {
-   "text": "Soulmates in this life, and the next",
+   "text": "Mod Theft Auto 6",
    "source": "reddit/popular",
-   "weight": 56487
+   "weight": 38197
   },
   {
-   "text": "infiniteLoopAsAService",
+   "text": "A rare Cerberus puppy spotted at the vet.",
    "source": "reddit/popular",
-   "weight": 42398
+   "weight": 38099
   },
   {
-   "text": "His ex sued for more than $40,000 a month and the judge slashed it to $6,700.",
+   "text": "My friend's cat has been scratching the same chair leg for 10 years.",
    "source": "reddit/popular",
-   "weight": 40121
-  },
-  {
-   "text": "My sibling is a first responder, and met the hospital\u2019s intake AI.",
-   "source": "reddit/popular",
-   "weight": 37499
-  },
-  {
-   "text": "My daughter inherited my \u201clucky eyelash\u201d",
-   "source": "reddit/popular",
-   "weight": 36913
-  },
-  {
-   "text": "A massive 12-foot python shattered its glass enclosure and made a terrifying escape just seconds after its keeper warned that the agitated snake was capable of destroying the cage.",
-   "source": "reddit/popular",
-   "weight": 35306
+   "weight": 40867
   },
   {
    "text": "me_irl",
    "source": "reddit/popular",
-   "weight": 32389
-  },
-  {
-   "text": "My 11yo daughter gifted to me :)",
-   "source": "reddit/popular",
-   "weight": 30995
+   "weight": 33682
   },
   {
    "text": "Meirl",
    "source": "reddit/popular",
-   "weight": 29912
-  },
-  {
-   "text": "New York becomes second US city to ban personalized pricing",
-   "source": "reddit/popular",
-   "weight": 29920
-  },
-  {
-   "text": "How PlayStation used to advertise in the 2000s",
-   "source": "reddit/popular",
-   "weight": 29040
-  },
-  {
-   "text": "Fool me once.",
-   "source": "reddit/popular",
-   "weight": 27724
-  },
-  {
-   "text": "Threat",
-   "source": "reddit/popular",
-   "weight": 26838
-  },
-  {
-   "text": "Using a fan to vent the grill",
-   "source": "reddit/popular",
-   "weight": 26815
-  },
-  {
-   "text": "Cat and tortoise are friends",
-   "source": "reddit/popular",
-   "weight": 26800
-  },
-  {
-   "text": "me_irl",
-   "source": "reddit/popular",
-   "weight": 25293
-  },
-  {
-   "text": "10% cat And 90% baby",
-   "source": "reddit/popular",
-   "weight": 25045
-  },
-  {
-   "text": "Most Democratic voters say Kamala Harris shouldn\u2019t run in 2028, poll finds.",
-   "source": "reddit/popular",
-   "weight": 24429
-  },
-  {
-   "text": "These Close-up Snowflakes Shots are Stunning",
-   "source": "reddit/popular",
-   "weight": 23338
-  },
-  {
-   "text": "Modernized Shuffle Icons",
-   "source": "reddit/popular",
-   "weight": 23066
-  },
-  {
-   "text": "Having cops not attack or arrest hostile NPCs is such a buzzkill when playing the game",
-   "source": "reddit/popular",
-   "weight": 22565
-  },
-  {
-   "text": "Ted Lieu: \"We need the President of the United States to stop sleeping at the G20. It is embarrassing. It is weak. It is disrespectful.\"",
-   "source": "reddit/popular",
-   "weight": 22101
-  },
-  {
-   "text": "De-grayification of 1880s home",
-   "source": "reddit/popular",
-   "weight": 20762
-  },
-  {
-   "text": "FUUUUUUUUUUCK MY AUTISM STIM HAS BEEN RUINED!!!!!!!!!!!!!!!",
-   "source": "reddit/popular",
-   "weight": 21072
-  },
-  {
-   "text": "YouTube forced to pay back millions to Premium users after raising prices without permission",
-   "source": "reddit/popular",
-   "weight": 20355
-  },
-  {
-   "text": "False Light, 4 colors",
-   "source": "reddit/popular",
-   "weight": 19828
-  },
-  {
-   "text": "TIL that in the 1970s, two patients contracted fatal Creutzfeldt-Jakob disease from contaminated brain electrodes. Despite further sterilization attempts and two years in storage, the same electrodes subsequently transmitted the disease to a chimpanzee.",
-   "source": "reddit/popular",
-   "weight": 19815
-  },
-  {
-   "text": "How animals react when you pretend fainting",
-   "source": "reddit/popular",
-   "weight": 19582
-  },
-  {
-   "text": "\u2018This Is Theft\u2019: Court Documents Reveal Meta\u2019s Scheme to Scan and Destroy Millions of Books to Train AI",
-   "source": "reddit/popular",
-   "weight": 19065
-  },
-  {
-   "text": "Ocasio-Cortez on Trump\u2019s refusal to sign Epstein bill: \u2018This guy\u2019s all over the Epstein files\u2019",
-   "source": "reddit/popular",
-   "weight": 19122
-  },
-  {
-   "text": "GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just 20 Minutes",
-   "source": "reddit/popular",
-   "weight": 19181
+   "weight": 31984
   },
   {
    "text": "Shredded documents can now be reconstructed using nothing more than an overhead scan of the fragments with GPT-6.3 Astra",
    "source": "reddit/popular",
-   "weight": 19670
-  },
-  {
-   "text": "freshly made swiss rolls",
-   "source": "reddit/popular",
-   "weight": 18548
-  },
-  {
-   "text": "How different animals react when a person pretends to faint",
-   "source": "reddit/popular",
-   "weight": 18698
-  },
-  {
-   "text": "Trump Cuts Off All Disaster Aid to Blue State in Vile Act of Revenge",
-   "source": "reddit/popular",
-   "weight": 17805
-  },
-  {
-   "text": "Meirl",
-   "source": "reddit/popular",
-   "weight": 17291
-  },
-  {
-   "text": "Someone figured out a way to kill people in a GTA 6 nightclub by attaching sticky bombs to dead deer carcasses \ud83d\ude2d",
-   "source": "reddit/popular",
-   "weight": 17414
-  },
-  {
-   "text": "Stand Together!",
-   "source": "reddit/popular",
-   "weight": 16497
-  },
-  {
-   "text": "This might not be the worst item in my childhood closet. . .[OC]",
-   "source": "reddit/popular",
-   "weight": 15829
-  },
-  {
-   "text": "i love pantspants comics!!",
-   "source": "reddit/popular",
-   "weight": 15716
+   "weight": 30477
   },
   {
    "text": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
    "source": "reddit/popular",
-   "weight": 16722
+   "weight": 29962
   },
   {
-   "text": "Simu Liu with his wife Allison Hsu at the Avengers: Doomsday premiere",
+   "text": "Bro think he's the sphinx",
    "source": "reddit/popular",
-   "weight": 14914
+   "weight": 29144
   },
   {
-   "text": "The Simpsons doesn\u2019t predict anything\u2026",
+   "text": "Jensen Huang admits to at least two more extramarital affairs with foreign nationals",
    "source": "reddit/popular",
-   "weight": 15260
-  },
-  {
-   "text": "Secret document reveals Trump amassing plainclothes force as insider sounds alarm",
-   "source": "reddit/popular",
-   "weight": 14714
-  },
-  {
-   "text": "What the hell is that ladder doing at 33,000 ft?!",
-   "source": "reddit/popular",
-   "weight": 14382
-  },
-  {
-   "text": "Busted: LG TV knows when it's being tested, only fixes stuttery motion for Rtings' test",
-   "source": "reddit/popular",
-   "weight": 13879
-  },
-  {
-   "text": "Meirl",
-   "source": "reddit/popular",
-   "weight": 13680
-  },
-  {
-   "text": "of a dog",
-   "source": "reddit/popular",
-   "weight": 13886
-  },
-  {
-   "text": "Nobody is ready for this conversation",
-   "source": "reddit/popular",
-   "weight": 13342
-  },
-  {
-   "text": "Idiot, fool and dumb used to be legitimate medical terms",
-   "source": "reddit/popular",
-   "weight": 13265
+   "weight": 27624
   },
   {
    "text": "Road markings on snow using LED projection.",
    "source": "reddit/popular",
-   "weight": 14073
+   "weight": 25305
   },
   {
-   "text": "lowercase L and uppercase i",
+   "text": "Found this on instagram",
    "source": "reddit/popular",
-   "weight": 13244
+   "weight": 25201
   },
   {
-   "text": "found out yesterday",
+   "text": "Kamala Harris Threatens to Run Again",
    "source": "reddit/popular",
-   "weight": 13066
+   "weight": 22609
   },
   {
-   "text": "MAGA would have deported Jesus, Mary and Joseph.",
+   "text": "I was tempted to buy but didn't. Did you buy?.",
    "source": "reddit/popular",
-   "weight": 12839
+   "weight": 21679
   },
   {
-   "text": "\u2728\ufe0fPersonal space \u2728\ufe0f",
+   "text": "The unique marching style of the Spanish Legion",
    "source": "reddit/popular",
-   "weight": 12893
+   "weight": 23079
   },
   {
-   "text": "Your metal tools will break after 5 uses and you will like it!",
+   "text": "Dad reassures puppy",
    "source": "reddit/popular",
-   "weight": 12795
-  },
-  {
-   "text": "Lula: \"It's important to say that after 18 years, this is the first G20 that ignores the climate change issue. This is counter-reality\"",
-   "source": "reddit/popular",
-   "weight": 12697
-  },
-  {
-   "text": "I made a snowy owl bear cub \ud83e\udd89\ud83d\udc3b",
-   "source": "reddit/popular",
-   "weight": 12298
-  },
-  {
-   "text": "Yeah, he would that, stupid fuck",
-   "source": "reddit/popular",
-   "weight": 12207
-  },
-  {
-   "text": "Time to move countries",
-   "source": "reddit/popular",
-   "weight": 11853
-  },
-  {
-   "text": "Earth Loading Screens",
-   "source": "reddit/popular",
-   "weight": 11831
-  },
-  {
-   "text": "This is Fred Durst of Limp Bizkit currently.",
-   "source": "reddit/popular",
-   "weight": 11725
-  },
-  {
-   "text": "Pregnancy tests after hysterectomy",
-   "source": "reddit/popular",
-   "weight": 11586
-  },
-  {
-   "text": "The original post has since been taken down.",
-   "source": "reddit/popular",
-   "weight": 11466
-  },
-  {
-   "text": "Coaxed into animals looking at trail cameras",
-   "source": "reddit/popular",
-   "weight": 11434
-  },
-  {
-   "text": "It was not a bug, it was a feature",
-   "source": "reddit/popular",
-   "weight": 11401
-  },
-  {
-   "text": "Possibly the most British outside Christmas light display. I present to you, the Sowerby Bridge Colin the Caterpillar Bush.",
-   "source": "reddit/popular",
-   "weight": 11374
-  },
-  {
-   "text": "Found my husband's Hinge profile",
-   "source": "reddit/popular",
-   "weight": 11429
-  },
-  {
-   "text": "Brazil, Canada, Mexico to Form Group to Curb Trump Influence",
-   "source": "reddit/popular",
-   "weight": 11226
-  },
-  {
-   "text": "Ok, that was fast",
-   "source": "reddit/popular",
-   "weight": 11137
-  },
-  {
-   "text": "This giant chunk of Funyun in my bag of Funyuns",
-   "source": "reddit/popular",
-   "weight": 11618
-  },
-  {
-   "text": "He walked in my house one day and now he\u2019s\u2026 stupid \ud83d\ude2d",
-   "source": "reddit/popular",
-   "weight": 10943
-  },
-  {
-   "text": "\ud83d\udd25Just a giant moose enjoying a sprinkler",
-   "source": "reddit/popular",
-   "weight": 10886
-  },
-  {
-   "text": "Making a multi-color wax seal",
-   "source": "reddit/popular",
-   "weight": 11082
-  },
-  {
-   "text": "Nine years of friendship ended when I said no",
-   "source": "reddit/popular",
-   "weight": 11050
-  },
-  {
-   "text": "My cat tried eating my popcorn through my glass bowl",
-   "source": "reddit/popular",
-   "weight": 10705
-  },
-  {
-   "text": "TIL Muhammad Ali is the only person with a star on the Hollywood Walk Of Fame that's on the wall instead of on the ground.",
-   "source": "reddit/popular",
-   "weight": 10561
-  },
-  {
-   "text": "994387",
-   "source": "reddit/popular",
-   "weight": 10455
-  },
-  {
-   "text": "Queen Behavior \ud83d\udc51",
-   "source": "reddit/popular",
-   "weight": 10401
-  },
-  {
-   "text": "This goes on for 60 years now",
-   "source": "reddit/popular",
-   "weight": 10392
-  },
-  {
-   "text": "Love her!",
-   "source": "reddit/popular",
-   "weight": 10277
-  },
-  {
-   "text": "Someone's getting some upside down pizza",
-   "source": "reddit/popular",
-   "weight": 10543
-  },
-  {
-   "text": "A mushroom found in China can make people see miniature humans climbing furniture, dancing and marching around their homes.",
-   "source": "reddit/popular",
-   "weight": 10242
-  },
-  {
-   "text": "Cheating while your gf is in the same room",
-   "source": "reddit/popular",
-   "weight": 10522
-  },
-  {
-   "text": "Meirl",
-   "source": "reddit/popular",
-   "weight": 12047
-  },
-  {
-   "text": "Santa's baby",
-   "source": "reddit/popular",
-   "weight": 10163
-  },
-  {
-   "text": "i love how RDJ ended the kai cenat stream",
-   "source": "reddit/popular",
-   "weight": 10003
-  },
-  {
-   "text": "Draw a circle with legs",
-   "source": "reddit/popular",
-   "weight": 10067
-  },
-  {
-   "text": "Is tuna okay feed cats in an emergency?",
-   "source": "reddit/popular",
-   "weight": 10024
-  },
-  {
-   "text": "DOJ Says There Will Be \u201cHarm and Death\u201d if Trump Doesn\u2019t Get His Arch | The latest filing in the case read as if Donald Trump himself had a hand in writing it.",
-   "source": "reddit/popular",
-   "weight": 9816
-  },
-  {
-   "text": "Literally a bot reply to this was being poor is your own fault",
-   "source": "reddit/popular",
-   "weight": 9784
+   "weight": 20398
   },
   {
    "text": "I, the unofficial baker for all office parties, resigned. My farewell party was combined with the holiday party. My one last cake for the office:",
    "source": "reddit/popular",
-   "weight": 10295
+   "weight": 19779
   },
   {
-   "text": "Absolutely incredible and heartwarming moment ! \ud83d\ude40\u2764\ufe0f",
+   "text": "This giant chunk of Funyun in my bag of Funyuns",
    "source": "reddit/popular",
-   "weight": 9745
+   "weight": 19731
   },
   {
-   "text": "Forced monopoly",
+   "text": "It is over",
    "source": "reddit/popular",
-   "weight": 9453
+   "weight": 19499
   },
   {
-   "text": "Genie error",
+   "text": "Paul Rudd says movies have too many famous actors and that stories are more believable when the audience doesn\u2019t recognize the cast: \u201cI didn\u2019t want to know any people. You could buy the story and everything so much more if you don\u2019t know these people\u201d",
    "source": "reddit/popular",
-   "weight": 9659
+   "weight": 19087
   },
   {
-   "text": "Single Dad Takes His Son With Cerebral Palsy to Over 1,200 Heavy Metal Concerts After Discovering The Music Calms Him.",
+   "text": "\ud83d\udd25\ud83d\udd25 Bro really moved before even turning back to look",
    "source": "reddit/popular",
-   "weight": 9413
+   "weight": 18563
   },
   {
-   "text": "What is this and how do I fix it without my Dad finding out?",
+   "text": "Neighbor keeps trying to pair with my TV\u2026 sixth time this has popped up in 4 minutes",
    "source": "reddit/popular",
-   "weight": 9227
+   "weight": 18199
   },
   {
-   "text": "Favorite trans coded character, either intentionally or unintentionally",
+   "text": "Dog just wants to play, but the little Rodent has work to do",
    "source": "reddit/popular",
-   "weight": 9021
+   "weight": 18333
   },
   {
-   "text": "Using a Hedgehog as a Chin Scratcher",
+   "text": "This cop appears intoxicated while his buddies try to defend him.",
    "source": "reddit/popular",
-   "weight": 8958
+   "weight": 19191
+  },
+  {
+   "text": "Nine years of friendship ended when I said no",
+   "source": "reddit/popular",
+   "weight": 17668
+  },
+  {
+   "text": "This is damn cool",
+   "source": "reddit/popular",
+   "weight": 18045
+  },
+  {
+   "text": "An oldie but a goldie",
+   "source": "reddit/popular",
+   "weight": 17052
+  },
+  {
+   "text": "Pretty much \ud83d\ude02",
+   "source": "reddit/popular",
+   "weight": 16830
+  },
+  {
+   "text": "I am WASHED",
+   "source": "reddit/popular",
+   "weight": 16674
+  },
+  {
+   "text": "Taxing Billionaires: Not Just Celebrities",
+   "source": "reddit/popular",
+   "weight": 16011
+  },
+  {
+   "text": "Avengers: Doomsday review \u2013 This is the worst film in Marvel history. 1 Star out of 5 ( Independent )",
+   "source": "reddit/popular",
+   "weight": 15560
+  },
+  {
+   "text": "W mom",
+   "source": "reddit/popular",
+   "weight": 15687
+  },
+  {
+   "text": "Almost nobody eats enough fruit, and it is the biggest diet-related cause of lost healthy years worldwide, ahead of too much salt and too few whole grains, finds a study of 204 countries. Fewer than 1% of adults eat the 345 g a day linked to lowest risk, versus a global average of about 100 g.",
+   "source": "reddit/popular",
+   "weight": 15328
+  },
+  {
+   "text": "meirl",
+   "source": "reddit/popular",
+   "weight": 15461
+  },
+  {
+   "text": "A stray cat catches a fish while casually strolling by the beach",
+   "source": "reddit/popular",
+   "weight": 14607
+  },
+  {
+   "text": "Wait for it\u2026",
+   "source": "reddit/popular",
+   "weight": 13481
+  },
+  {
+   "text": "This is funny as hell",
+   "source": "reddit/popular",
+   "weight": 13573
+  },
+  {
+   "text": "Jensen admitted to more affair with foreign women",
+   "source": "reddit/popular",
+   "weight": 13590
+  },
+  {
+   "text": "Rudolph",
+   "source": "reddit/popular",
+   "weight": 13842
+  },
+  {
+   "text": "Possibly the greatest single male athletic performance of all time.",
+   "source": "reddit/popular",
+   "weight": 13581
+  },
+  {
+   "text": "Thousands of recalled VWs and Audis parked in near-perfect rows in a car graveyard in the California desert after the Dieselgate emissions scandal",
+   "source": "reddit/popular",
+   "weight": 12504
+  },
+  {
+   "text": "Stole my kids birthday money...",
+   "source": "reddit/popular",
+   "weight": 12273
+  },
+  {
+   "text": "I miss the world pre AI Slop",
+   "source": "reddit/popular",
+   "weight": 12199
+  },
+  {
+   "text": "Sometimes it be your own people",
+   "source": "reddit/popular",
+   "weight": 12781
+  },
+  {
+   "text": "Cat [OC]",
+   "source": "reddit/popular",
+   "weight": 13499
+  },
+  {
+   "text": "Meirl",
+   "source": "reddit/popular",
+   "weight": 11509
+  },
+  {
+   "text": "The world's largest bee, about four times the size of a honeybee, was lost to science for 38 years, until a team found one in an Indonesian termite nest",
+   "source": "reddit/popular",
+   "weight": 11332
+  },
+  {
+   "text": "Imagine estar t\u00e3o saud\u00e1vel assim aos 101 anos de idade",
+   "source": "reddit/popular",
+   "weight": 11145
+  },
+  {
+   "text": "peter, I don't know this",
+   "source": "reddit/popular",
+   "weight": 11206
+  },
+  {
+   "text": "[oc] ADHD&amp;D",
+   "source": "reddit/popular",
+   "weight": 11084
+  },
+  {
+   "text": "Probably hot outside",
+   "source": "reddit/popular",
+   "weight": 12390
+  },
+  {
+   "text": "Do you know the Muffin Man?",
+   "source": "reddit/popular",
+   "weight": 10797
+  },
+  {
+   "text": "Best response to \"hear me out\" till date.",
+   "source": "reddit/popular",
+   "weight": 11071
+  },
+  {
+   "text": "No lunch for the lawmakers who voted against yours",
+   "source": "reddit/popular",
+   "weight": 10700
+  },
+  {
+   "text": "My sister-in-law starves me out on Christmas Eve every year (aka no soup for you)",
+   "source": "reddit/popular",
+   "weight": 10685
+  },
+  {
+   "text": "TIL that in 2015, after passing Ryan's Law, Ontario became the first province in Canada to require schools to let students carry their inhalers. The law was named after 12-year-old Ryan Gibbons, who died after suffering an asthma attack at recess while his inhaler was locked in the office.",
+   "source": "reddit/popular",
+   "weight": 10455
+  },
+  {
+   "text": "MacKenzie Scott has donated $1 billion to Feeding America",
+   "source": "reddit/popular",
+   "weight": 10380
+  },
+  {
+   "text": "\u201cToday his heart stopped beating\u201d: PewDiePie and Marzia share the sad news of Edgar\u2019s death",
+   "source": "reddit/popular",
+   "weight": 11451
+  },
+  {
+   "text": "the noita eye puzzle was solved after like 7+ years but oh my god it just had to be ai didnt it",
+   "source": "reddit/popular",
+   "weight": 10574
+  },
+  {
+   "text": "30$ to unlock fight sequence..",
+   "source": "reddit/popular",
+   "weight": 10711
+  },
+  {
+   "text": "Emperor Horhito, the last one standing.",
+   "source": "reddit/popular",
+   "weight": 10121
+  },
+  {
+   "text": "my manager ran me through ai",
+   "source": "reddit/popular",
+   "weight": 10036
+  },
+  {
+   "text": "Nikola Jokic swings his foot backwards at Ja Morant's groin",
+   "source": "reddit/popular",
+   "weight": 10029
+  },
+  {
+   "text": "Most embarrassing death in GTA history",
+   "source": "reddit/popular",
+   "weight": 9999
+  },
+  {
+   "text": "Rest In Peace Edgar",
+   "source": "reddit/popular",
+   "weight": 9766
+  },
+  {
+   "text": "Petah....halp \ud83e\udee3",
+   "source": "reddit/popular",
+   "weight": 9777
+  },
+  {
+   "text": "Instant joy when discovering it's Viola",
+   "source": "reddit/popular",
+   "weight": 10545
+  },
+  {
+   "text": "'Avengers: Doomsday' is now the lowest rated Avengers film.",
+   "source": "reddit/popular",
+   "weight": 9237
+  },
+  {
+   "text": "Absolutely mind-blowing! Some things are so incredible, words just aren\u2019t enough!",
+   "source": "reddit/popular",
+   "weight": 9218
+  },
+  {
+   "text": "People hating on Boobie or Donny But this B*tch Is the most hateable",
+   "source": "reddit/popular",
+   "weight": 9680
+  },
+  {
+   "text": "Abbott blames Democrats, Texas blames Abbott",
+   "source": "reddit/popular",
+   "weight": 9229
+  },
+  {
+   "text": "I finally cleaned my depression cave",
+   "source": "reddit/popular",
+   "weight": 9190
+  },
+  {
+   "text": "The age of superhero movies might geniuely be over tbh",
+   "source": "reddit/popular",
+   "weight": 9262
+  },
+  {
+   "text": "a handful of cat",
+   "source": "reddit/popular",
+   "weight": 9142
+  },
+  {
+   "text": "Sign on a game store in Japan",
+   "source": "reddit/popular",
+   "weight": 9337
+  },
+  {
+   "text": "RIP Edgar.",
+   "source": "reddit/popular",
+   "weight": 9374
+  },
+  {
+   "text": "Forever wish.",
+   "source": "reddit/popular",
+   "weight": 10013
+  },
+  {
+   "text": "Picked on the wrong kid",
+   "source": "reddit/popular",
+   "weight": 9193
+  },
+  {
+   "text": "Just finished this Devil Ned stained glass piece",
+   "source": "reddit/popular",
+   "weight": 9309
+  },
+  {
+   "text": "Well I guess the trash takes itself out?",
+   "source": "reddit/popular",
+   "weight": 8645
+  },
+  {
+   "text": "Suspect is not a latina female",
+   "source": "reddit/popular",
+   "weight": 8594
+  },
+  {
+   "text": "Nobody else?",
+   "source": "reddit/popular",
+   "weight": 8426
+  },
+  {
+   "text": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+   "source": "reddit/popular",
+   "weight": 8306
+  },
+  {
+   "text": "TIL the film Lady Bird, when released in 2017, broke the record on Rotten Tomatoes for the most professional reviews to remain at 100% with 164, surpassing Toy Story 3 at 163. It lost that rating when reviewer Cole Smithey intentionally designed a negative rating so the film's score would be lower.",
+   "source": "reddit/popular",
+   "weight": 10213
+  },
+  {
+   "text": "Everyone staying in the left lane, even with no one in the right",
+   "source": "reddit/popular",
+   "weight": 8405
+  },
+  {
+   "text": "I don't understand the appeal of spicy food all they do is hurt",
+   "source": "reddit/popular",
+   "weight": 8269
+  },
+  {
+   "text": "(Cute Trope) Characters do or mention something small that makes their relationship cuter/more endearing",
+   "source": "reddit/popular",
+   "weight": 8116
+  },
+  {
+   "text": "Billie Eilish reveals new haircut via her Instagram story",
+   "source": "reddit/popular",
+   "weight": 8218
+  },
+  {
+   "text": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
+   "source": "reddit/popular",
+   "weight": 8335
+  },
+  {
+   "text": "\"You're my present this year\" - Folgers Christmas Commercial, 2009",
+   "source": "reddit/popular",
+   "weight": 8410
+  },
+  {
+   "text": "TIL that in 1980, Apple's first CEO, Michael Scott, banned the purchase and leasing of typewriters, writing in an internal memo, \u201cWe believe the typewriter is obsolete. Let's prove it inside before we try and convince our customers.\u201d",
+   "source": "reddit/popular",
+   "weight": 8556
+  },
+  {
+   "text": "Mackenzie Scott donates over $1 Billion to Feeding America",
+   "source": "reddit/popular",
+   "weight": 8003
+  },
+  {
+   "text": "i don\u2019t want to care for my disabled brother",
+   "source": "reddit/popular",
+   "weight": 8030
+  },
+  {
+   "text": "2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash",
+   "source": "reddit/popular",
+   "weight": 7835
+  },
+  {
+   "text": "A lady and her dawg",
+   "source": "reddit/popular",
+   "weight": 7942
+  },
+  {
+   "text": "umIdeRatherNot",
+   "source": "reddit/popular",
+   "weight": 7650
+  },
+  {
+   "text": "\u2018Avengers: Doomsday\u2019 debuts at 49% on Rotten Tomatoes, making it the third-lowest-rated MCU film behind \u2018Eternals\u2019 and \u2018Ant-Man and the Wasp: Quantumania\u2019.",
+   "source": "reddit/popular",
+   "weight": 7499
+  },
+  {
+   "text": "Whisker Fatigue",
+   "source": "reddit/popular",
+   "weight": 7823
+  },
+  {
+   "text": "Babysitting sounds masculine",
+   "source": "reddit/popular",
+   "weight": 7412
+  },
+  {
+   "text": "Tamara Joseph, mistress of Ethan Klein, releases 33 page statement about their affair",
+   "source": "reddit/popular",
+   "weight": 7805
   }
  ]
 }

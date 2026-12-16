@@ -1,3 +1,12 @@
- 1. disasteraid.ai           available?   new to tracker risk=medium disaster aid
- 2. disasteraid.com          taken        new to tracker risk=medium disaster aid
- 3. disasteraid.co           unknown (no RDAP for .co) new to tracker risk=medium disaster aid
+ 1. defensebill.ai           available?   new to tracker risk=low    defense bill
+ 2. letschools.ai            available?   new to tracker risk=low    let schools
+ 3. transrights.ai           available?   new to tracker risk=medium trans rights
+ 4. gettransrights.com       available?   new to tracker risk=medium trans rights
+ 5. aimode.com               taken        new to tracker risk=low    ai mode
+ 6. defensebill.com          taken        new to tracker risk=low    defense bill
+ 7. letschools.com           taken        new to tracker risk=low    let schools
+ 8. aimode.ai                taken        new to tracker risk=low    ai mode
+ 9. aimode.co                taken        new to tracker risk=low    ai mode
+10. defensebill.co           unknown (no RDAP for .co) new to tracker risk=low    defense bill
+11. letschools.co            unknown (no RDAP for .co) new to tracker risk=low    let schools
+12. transrights.com          taken        new to tracker risk=medium trans rights

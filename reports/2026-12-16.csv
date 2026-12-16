@@ -1,4 +1,13 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,disasteraid.ai,available?,0.71,disaster aid,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,reddit/popular",FEMA halts disaster aid to Minnesota
-2,disasteraid.com,taken,0.89,disaster aid,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,reddit/popular",FEMA halts disaster aid to Minnesota
-3,disasteraid.co,unknown (no RDAP for .co),0.58,disaster aid,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,reddit/popular",FEMA halts disaster aid to Minnesota
+1,defensebill.ai,available?,1.24,defense bill,new to tracker,1.0,low,generic phrase,82.7,82.7,"google_news,reddit/popular",‘Trump’s new battleship? Are you kidding me?’: Dems ready attack as defense bill falls
+2,letschools.ai,available?,1.24,let schools,new to tracker,1.0,low,generic phrase,82.7,82.7,"google_news,hackernews","Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+3,transrights.ai,available?,0.55,trans rights,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news",Trans Rights Protesters Crash ‘Harry Potter’s Colossal World Premiere
+4,gettransrights.com,available?,0.45,trans rights,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",Trans Rights Protesters Crash ‘Harry Potter’s Colossal World Premiere
+5,aimode.com,taken,1.83,ai mode,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,hackernews","Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+6,defensebill.com,taken,1.55,defense bill,new to tracker,1.0,low,generic phrase,11.81,11.81,"google_news,reddit/popular",‘Trump’s new battleship? Are you kidding me?’: Dems ready attack as defense bill falls
+7,letschools.com,taken,1.55,let schools,new to tracker,1.0,low,generic phrase,11.81,11.81,"google_news,hackernews","Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+8,aimode.ai,taken,1.46,ai mode,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,hackernews","Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+9,aimode.co,taken,1.19,ai mode,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,hackernews","Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+10,defensebill.co,unknown (no RDAP for .co),1.01,defense bill,new to tracker,1.0,low,generic phrase,15.76,31.2,"google_news,reddit/popular",‘Trump’s new battleship? Are you kidding me?’: Dems ready attack as defense bill falls
+11,letschools.co,unknown (no RDAP for .co),1.0,let schools,new to tracker,1.0,low,generic phrase,15.76,31.2,"google_news,hackernews","Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+12,transrights.com,taken,0.69,trans rights,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",Trans Rights Protesters Crash ‘Harry Potter’s Colossal World Premiere
