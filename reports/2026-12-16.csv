@@ -1,0 +1,4 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,disasteraid.ai,available?,0.71,disaster aid,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,reddit/popular",FEMA halts disaster aid to Minnesota
+2,disasteraid.com,taken,0.89,disaster aid,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,reddit/popular",FEMA halts disaster aid to Minnesota
+3,disasteraid.co,unknown (no RDAP for .co),0.58,disaster aid,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,reddit/popular",FEMA halts disaster aid to Minnesota
