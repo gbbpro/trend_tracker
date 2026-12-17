@@ -1,0 +1,6 @@
+ 1. populationgrowth.ai      available?   new to tracker risk=low    population growth
+ 2. populationgrowth.com     taken        new to tracker risk=low    population growth
+ 3. addictivedesign.com      taken        new to tracker risk=medium addictive design
+ 4. addictivedesign.ai       taken        new to tracker risk=medium addictive design
+ 5. populationgrowth.co      unknown (no RDAP for .co) new to tracker risk=low    population growth
+ 6. addictivedesign.co       unknown (no RDAP for .co) new to tracker risk=medium addictive design

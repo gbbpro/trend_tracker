@@ -1,0 +1,7 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,populationgrowth.ai,available?,0.63,population growth,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news","U.S. population growth slows sharply as 17 states and Washington, D.C. see declines"
+2,populationgrowth.com,taken,0.79,population growth,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news","U.S. population growth slows sharply as 17 states and Washington, D.C. see declines"
+3,addictivedesign.com,taken,0.65,addictive design,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news,reddit/popular",TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’
+4,addictivedesign.ai,taken,0.52,addictive design,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news,reddit/popular",TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’
+5,populationgrowth.co,unknown (no RDAP for .co),0.51,population growth,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news","U.S. population growth slows sharply as 17 states and Washington, D.C. see declines"
+6,addictivedesign.co,unknown (no RDAP for .co),0.42,addictive design,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news,reddit/popular",TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’
