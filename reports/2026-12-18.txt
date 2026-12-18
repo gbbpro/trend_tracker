@@ -1,0 +1,9 @@
+ 1. farmbill.ai              available?   new to tracker risk=low    farm bill
+ 2. avengersdoomsday.ai      available?   breaking out   risk=medium avengers doomsday
+ 3. 2026yearinreview.ai      available?   new to tracker risk=low    2026 year in review
+ 4. farmbill.com             taken        new to tracker risk=low    farm bill
+ 5. farmbill.co              unknown (no RDAP for .co) new to tracker risk=low    farm bill
+ 6. avengersdoomsday.com     taken        breaking out   risk=medium avengers doomsday
+ 7. avengersdoomsday.co      unknown (no RDAP for .co) breaking out   risk=medium avengers doomsday
+ 8. 2026yearinreview.com     taken        new to tracker risk=low    2026 year in review
+ 9. 2026yearinreview.co      unknown (no RDAP for .co) new to tracker risk=low    2026 year in review

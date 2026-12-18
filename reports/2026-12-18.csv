@@ -1,0 +1,10 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,farmbill.ai,available?,1.58,farm bill,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news","Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts"
+2,avengersdoomsday.ai,available?,1.01,avengers doomsday,breaking out,3.27,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news,wikipedia",Avengers: Doomsday
+3,2026yearinreview.ai,available?,0.24,2026 year in review,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,2026 year in review
+4,farmbill.com,taken,1.98,farm bill,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news","Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts"
+5,farmbill.co,unknown (no RDAP for .co),1.29,farm bill,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news","Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts"
+6,avengersdoomsday.com,taken,1.27,avengers doomsday,breaking out,3.27,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news,wikipedia",Avengers: Doomsday
+7,avengersdoomsday.co,unknown (no RDAP for .co),0.82,avengers doomsday,breaking out,3.27,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news,wikipedia",Avengers: Doomsday
+8,2026yearinreview.com,taken,0.3,2026 year in review,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,2026 year in review
+9,2026yearinreview.co,unknown (no RDAP for .co),0.19,2026 year in review,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,2026 year in review
