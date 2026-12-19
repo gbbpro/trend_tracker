@@ -1,0 +1,7 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,5billion.ai,available?,0.6,5 billion,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,reddit/popular",Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits
+2,2026yearinreview.ai,available?,0.23,2026 year in review,steady,0.96,low,generic phrase,82.7,82.7,bluesky,2026 year in review
+3,5billion.com,taken,0.75,5 billion,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,reddit/popular",Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits
+4,5billion.co,unknown (no RDAP for .co),0.49,5 billion,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,reddit/popular",Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits
+5,2026yearinreview.com,taken,0.28,2026 year in review,steady,0.96,low,generic phrase,11.81,11.81,bluesky,2026 year in review
+6,2026yearinreview.co,unknown (no RDAP for .co),0.18,2026 year in review,steady,0.96,low,generic phrase,15.76,31.2,bluesky,2026 year in review

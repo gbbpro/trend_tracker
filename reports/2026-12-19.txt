@@ -1,0 +1,6 @@
+ 1. 5billion.ai              available?   new to tracker risk=medium 5 billion
+ 2. 2026yearinreview.ai      available?   steady         risk=low    2026 year in review
+ 3. 5billion.com             taken        new to tracker risk=medium 5 billion
+ 4. 5billion.co              unknown (no RDAP for .co) new to tracker risk=medium 5 billion
+ 5. 2026yearinreview.com     taken        steady         risk=low    2026 year in review
+ 6. 2026yearinreview.co      unknown (no RDAP for .co) steady         risk=low    2026 year in review
