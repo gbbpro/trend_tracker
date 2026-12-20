@@ -1,7 +1,10 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,5billion.ai,available?,0.6,5 billion,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,reddit/popular",Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits
-2,2026yearinreview.ai,available?,0.23,2026 year in review,steady,0.96,low,generic phrase,82.7,82.7,bluesky,2026 year in review
-3,5billion.com,taken,0.75,5 billion,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,reddit/popular",Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits
-4,5billion.co,unknown (no RDAP for .co),0.49,5 billion,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,reddit/popular",Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits
-5,2026yearinreview.com,taken,0.28,2026 year in review,steady,0.96,low,generic phrase,11.81,11.81,bluesky,2026 year in review
-6,2026yearinreview.co,unknown (no RDAP for .co),0.18,2026 year in review,steady,0.96,low,generic phrase,15.76,31.2,bluesky,2026 year in review
+1,avengersdoomsday.ai,available?,1.39,avengers doomsday,breaking out,3.98,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news,google_trends,wikipedia",marvel multiverse after avengers doomsday
+2,2026yearinreview.ai,available?,0.19,2026 year in review,steady,0.89,low,generic phrase,82.7,82.7,bluesky,2026 year in review
+3,avengersdoomsday.com,taken,1.73,avengers doomsday,breaking out,3.98,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news,google_trends,wikipedia",marvel multiverse after avengers doomsday
+4,aiguardrails.com,taken,1.23,ai guardrails,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Timothée Chalamet calls for AI guardrails while hosting ‘SNL’
+5,avengersdoomsday.co,unknown (no RDAP for .co),1.13,avengers doomsday,breaking out,3.98,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news,google_trends,wikipedia",marvel multiverse after avengers doomsday
+6,aiguardrails.ai,taken,0.99,ai guardrails,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Timothée Chalamet calls for AI guardrails while hosting ‘SNL’
+7,aiguardrails.co,taken,0.8,ai guardrails,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news",Timothée Chalamet calls for AI guardrails while hosting ‘SNL’
+8,2026yearinreview.com,taken,0.24,2026 year in review,steady,0.89,low,generic phrase,11.81,11.81,bluesky,2026 year in review
+9,2026yearinreview.co,unknown (no RDAP for .co),0.16,2026 year in review,steady,0.89,low,generic phrase,15.76,31.2,bluesky,2026 year in review

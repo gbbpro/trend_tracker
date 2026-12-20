@@ -1,0 +1,9 @@
+ 1. avengersdoomsday.ai      available?   breaking out   risk=medium avengers doomsday
+ 2. 2026yearinreview.ai      available?   steady         risk=low    2026 year in review
+ 3. avengersdoomsday.com     taken        breaking out   risk=medium avengers doomsday
+ 4. aiguardrails.com         taken        new to tracker risk=low    ai guardrails
+ 5. avengersdoomsday.co      unknown (no RDAP for .co) breaking out   risk=medium avengers doomsday
+ 6. aiguardrails.ai          taken        new to tracker risk=low    ai guardrails
+ 7. aiguardrails.co          taken        new to tracker risk=low    ai guardrails
+ 8. 2026yearinreview.com     taken        steady         risk=low    2026 year in review
+ 9. 2026yearinreview.co      unknown (no RDAP for .co) steady         risk=low    2026 year in review
