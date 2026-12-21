@@ -1,10 +1,19 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,avengersdoomsday.ai,available?,1.39,avengers doomsday,breaking out,3.98,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news,google_trends,wikipedia",marvel multiverse after avengers doomsday
-2,2026yearinreview.ai,available?,0.19,2026 year in review,steady,0.89,low,generic phrase,82.7,82.7,bluesky,2026 year in review
-3,avengersdoomsday.com,taken,1.73,avengers doomsday,breaking out,3.98,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news,google_trends,wikipedia",marvel multiverse after avengers doomsday
-4,aiguardrails.com,taken,1.23,ai guardrails,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Timothée Chalamet calls for AI guardrails while hosting ‘SNL’
-5,avengersdoomsday.co,unknown (no RDAP for .co),1.13,avengers doomsday,breaking out,3.98,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news,google_trends,wikipedia",marvel multiverse after avengers doomsday
-6,aiguardrails.ai,taken,0.99,ai guardrails,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Timothée Chalamet calls for AI guardrails while hosting ‘SNL’
-7,aiguardrails.co,taken,0.8,ai guardrails,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news",Timothée Chalamet calls for AI guardrails while hosting ‘SNL’
-8,2026yearinreview.com,taken,0.24,2026 year in review,steady,0.89,low,generic phrase,11.81,11.81,bluesky,2026 year in review
-9,2026yearinreview.co,unknown (no RDAP for .co),0.16,2026 year in review,steady,0.89,low,generic phrase,15.76,31.2,bluesky,2026 year in review
+1,owngoals.ai,available?,0.84,own goals,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,reddit/popular",OpenAI halts experiment after AI agents pursue own goals including group wedding
+2,homeparents.ai,available?,0.81,home parents,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news",Trump Administration Proposes Paying Married Stay-at-Home Parents
+3,stayathome.ai,available?,0.81,stay at home,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news",Trump Administration Proposes Paying Married Stay-at-Home Parents
+4,agentspursue.com,available?,0.68,agents pursue,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,reddit/popular",OpenAI halts experiment after AI agents pursue own goals including group wedding
+5,agentspursue.ai,available?,0.54,agents pursue,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,reddit/popular",OpenAI halts experiment after AI agents pursue own goals including group wedding
+6,2026yearinreview.ai,available?,0.21,2026 year in review,steady,0.97,low,generic phrase,82.7,82.7,bluesky,2026 year in review
+7,opensource.com,taken,1.24,open source,steady,0.81,low,generic phrase,11.81,11.81,hackernews,"Don't cancel your subscriptions, open-source your traces"
+8,owngoals.com,taken,1.04,own goals,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,reddit/popular",OpenAI halts experiment after AI agents pursue own goals including group wedding
+9,homeparents.com,taken,1.01,home parents,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",Trump Administration Proposes Paying Married Stay-at-Home Parents
+10,stayathome.com,taken,1.01,stay at home,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",Trump Administration Proposes Paying Married Stay-at-Home Parents
+11,opensource.ai,taken,0.99,open source,steady,0.81,low,generic phrase,82.7,82.7,hackernews,"Don't cancel your subscriptions, open-source your traces"
+12,opensource.co,taken,0.81,open source,steady,0.81,low,generic phrase,15.76,31.2,hackernews,"Don't cancel your subscriptions, open-source your traces"
+13,owngoals.co,unknown (no RDAP for .co),0.68,own goals,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,reddit/popular",OpenAI halts experiment after AI agents pursue own goals including group wedding
+14,homeparents.co,unknown (no RDAP for .co),0.66,home parents,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news",Trump Administration Proposes Paying Married Stay-at-Home Parents
+15,stayathome.co,taken,0.66,stay at home,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news",Trump Administration Proposes Paying Married Stay-at-Home Parents
+16,agentspursue.co,unknown (no RDAP for .co),0.44,agents pursue,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,reddit/popular",OpenAI halts experiment after AI agents pursue own goals including group wedding
+17,2026yearinreview.com,taken,0.27,2026 year in review,steady,0.97,low,generic phrase,11.81,11.81,bluesky,2026 year in review
+18,2026yearinreview.co,unknown (no RDAP for .co),0.17,2026 year in review,steady,0.97,low,generic phrase,15.76,31.2,bluesky,2026 year in review

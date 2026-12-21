@@ -1,0 +1,15 @@
+ 1. owngoals.ai              available?   new to tracker risk=medium own goals
+ 2. homeparents.ai           available?   new to tracker risk=medium home parents
+ 3. stayathome.ai            available?   new to tracker risk=medium stay at home
+ 4. agentspursue.com         available?   new to tracker risk=medium agents pursue
+ 5. agentspursue.ai          available?   new to tracker risk=medium agents pursue
+ 6. 2026yearinreview.ai      available?   steady         risk=low    2026 year in review
+ 7. opensource.com           taken        steady         risk=low    open source
+ 8. owngoals.com             taken        new to tracker risk=medium own goals
+ 9. homeparents.com          taken        new to tracker risk=medium home parents
+10. stayathome.com           taken        new to tracker risk=medium stay at home
+11. opensource.ai            taken        steady         risk=low    open source
+12. opensource.co            taken        steady         risk=low    open source
+13. owngoals.co              unknown (no RDAP for .co) new to tracker risk=medium own goals
+14. homeparents.co           unknown (no RDAP for .co) new to tracker risk=medium home parents
+15. stayathome.co            taken        new to tracker risk=medium stay at home
