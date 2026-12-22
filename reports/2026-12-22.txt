@@ -1,0 +1,12 @@
+ 1. stormsthreaten.com       available?   new to tracker risk=low    storms threaten
+ 2. stormsthreaten.ai        available?   new to tracker risk=low    storms threaten
+ 3. winterstorms.ai          available?   new to tracker risk=low    winter storms
+ 4. hegsethsummoned.com      available?   new to tracker risk=medium hegseth summoned
+ 5. hegsethsummoned.ai       available?   new to tracker risk=medium hegseth summoned
+ 6. filmsof2026lists.com     available?   new to tracker risk=low    films of 2026 lists
+ 7. filmsof2026lists.ai      available?   new to tracker risk=low    films of 2026 lists
+ 8. winterstorms.com         taken        new to tracker risk=low    winter storms
+ 9. stormsthreaten.co        unknown (no RDAP for .co) new to tracker risk=low    storms threaten
+10. winterstorms.co          unknown (no RDAP for .co) new to tracker risk=low    winter storms
+11. hegsethsummoned.co       unknown (no RDAP for .co) new to tracker risk=medium hegseth summoned
+12. filmsof2026lists.co      unknown (no RDAP for .co) new to tracker risk=low    films of 2026 lists
