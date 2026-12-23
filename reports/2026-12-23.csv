@@ -1,0 +1,13 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,chipbill.ai,available?,0.9,chip bill,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news",Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill
+2,russobrothers.ai,available?,0.82,russo brothers,rising,2.28,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_trends",russo brothers avengers: secret wars
+3,holidaytravel.com,taken,1.28,holiday travel,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Snow and heavy rains are making a mess of Christmas holiday travel
+4,chipbill.com,taken,1.12,chip bill,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill
+5,russobrothers.com,taken,1.02,russo brothers,rising,2.28,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_trends",russo brothers avengers: secret wars
+6,holidaytravel.ai,taken,1.02,holiday travel,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Snow and heavy rains are making a mess of Christmas holiday travel
+7,festivus.com,taken,0.85,festivus,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Festivus
+8,holidaytravel.co,taken,0.83,holiday travel,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news",Snow and heavy rains are making a mess of Christmas holiday travel
+9,chipbill.co,unknown (no RDAP for .co),0.73,chip bill,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news",Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill
+10,festivus.ai,taken,0.68,festivus,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Festivus
+11,russobrothers.co,unknown (no RDAP for .co),0.67,russo brothers,rising,2.28,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_trends",russo brothers avengers: secret wars
+12,festivus.co,taken,0.55,festivus,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Festivus

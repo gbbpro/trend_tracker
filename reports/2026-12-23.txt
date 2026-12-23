@@ -1,0 +1,12 @@
+ 1. chipbill.ai              available?   new to tracker risk=medium chip bill
+ 2. russobrothers.ai         available?   rising         risk=medium russo brothers
+ 3. holidaytravel.com        taken        new to tracker risk=low    holiday travel
+ 4. chipbill.com             taken        new to tracker risk=medium chip bill
+ 5. russobrothers.com        taken        rising         risk=medium russo brothers
+ 6. holidaytravel.ai         taken        new to tracker risk=low    holiday travel
+ 7. festivus.com             taken        new to tracker risk=low    festivus
+ 8. holidaytravel.co         taken        new to tracker risk=low    holiday travel
+ 9. chipbill.co              unknown (no RDAP for .co) new to tracker risk=medium chip bill
+10. festivus.ai              taken        new to tracker risk=low    festivus
+11. russobrothers.co         unknown (no RDAP for .co) rising         risk=medium russo brothers
+12. festivus.co              taken        new to tracker risk=low    festivus

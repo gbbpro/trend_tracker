@@ -1,13 +1,13 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,stormsthreaten.com,available?,1.27,storms threaten,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Tens of thousands without power as winter storms threaten year’s busiest travel day
-2,stormsthreaten.ai,available?,1.02,storms threaten,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Tens of thousands without power as winter storms threaten year’s busiest travel day
-3,winterstorms.ai,available?,1.02,winter storms,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Tens of thousands without power as winter storms threaten year’s busiest travel day
-4,hegsethsummoned.com,available?,0.48,hegseth summoned,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",Hegseth Summoned to Testify Before Senate Panel in January
-5,hegsethsummoned.ai,available?,0.38,hegseth summoned,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news",Hegseth Summoned to Testify Before Senate Panel in January
-6,filmsof2026lists.com,available?,0.2,films of 2026 lists,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Best films of 2026 lists
-7,filmsof2026lists.ai,available?,0.16,films of 2026 lists,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Best films of 2026 lists
-8,winterstorms.com,taken,1.27,winter storms,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Tens of thousands without power as winter storms threaten year’s busiest travel day
-9,stormsthreaten.co,unknown (no RDAP for .co),0.83,storms threaten,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news",Tens of thousands without power as winter storms threaten year’s busiest travel day
-10,winterstorms.co,unknown (no RDAP for .co),0.83,winter storms,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news",Tens of thousands without power as winter storms threaten year’s busiest travel day
-11,hegsethsummoned.co,unknown (no RDAP for .co),0.31,hegseth summoned,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news",Hegseth Summoned to Testify Before Senate Panel in January
-12,filmsof2026lists.co,unknown (no RDAP for .co),0.13,films of 2026 lists,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Best films of 2026 lists
+1,chipbill.ai,available?,0.9,chip bill,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news",Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill
+2,russobrothers.ai,available?,0.82,russo brothers,rising,2.28,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_trends",russo brothers avengers: secret wars
+3,holidaytravel.com,taken,1.28,holiday travel,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Snow and heavy rains are making a mess of Christmas holiday travel
+4,chipbill.com,taken,1.12,chip bill,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill
+5,russobrothers.com,taken,1.02,russo brothers,rising,2.28,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_trends",russo brothers avengers: secret wars
+6,holidaytravel.ai,taken,1.02,holiday travel,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Snow and heavy rains are making a mess of Christmas holiday travel
+7,festivus.com,taken,0.85,festivus,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Festivus
+8,holidaytravel.co,taken,0.83,holiday travel,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news",Snow and heavy rains are making a mess of Christmas holiday travel
+9,chipbill.co,unknown (no RDAP for .co),0.73,chip bill,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news",Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill
+10,festivus.ai,taken,0.68,festivus,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Festivus
+11,russobrothers.co,unknown (no RDAP for .co),0.67,russo brothers,rising,2.28,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_trends",russo brothers avengers: secret wars
+12,festivus.co,taken,0.55,festivus,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Festivus
