@@ -1,0 +1,15 @@
+ 1. avengersdoomsday.ai      available?   rising         risk=medium avengers doomsday
+ 2. holidaybaking.ai         available?   new to tracker risk=low    holiday baking
+ 3. end2026roundups.com      available?   new to tracker risk=low    end 2026 roundups
+ 4. end2026roundups.ai       available?   new to tracker risk=low    end 2026 roundups
+ 5. smartglasses.com         taken        new to tracker risk=low    smart glasses
+ 6. avengersdoomsday.com     taken        rising         risk=medium avengers doomsday
+ 7. smartglasses.ai          taken        new to tracker risk=low    smart glasses
+ 8. smartglasses.co          taken        new to tracker risk=low    smart glasses
+ 9. avengersdoomsday.co      unknown (no RDAP for .co) rising         risk=medium avengers doomsday
+10. voyager1.com             taken        fading         risk=medium voyager 1
+11. holidaybaking.com        taken        new to tracker risk=low    holiday baking
+12. voyager1.ai              taken        fading         risk=medium voyager 1
+13. voyager1.co              unknown (no RDAP for .co) fading         risk=medium voyager 1
+14. holidaybaking.co         unknown (no RDAP for .co) new to tracker risk=low    holiday baking
+15. end2026roundups.co       unknown (no RDAP for .co) new to tracker risk=low    end 2026 roundups

@@ -1,13 +1,16 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,chipbill.ai,available?,0.9,chip bill,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news",Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill
-2,russobrothers.ai,available?,0.82,russo brothers,rising,2.28,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_trends",russo brothers avengers: secret wars
-3,holidaytravel.com,taken,1.28,holiday travel,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Snow and heavy rains are making a mess of Christmas holiday travel
-4,chipbill.com,taken,1.12,chip bill,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news",Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill
-5,russobrothers.com,taken,1.02,russo brothers,rising,2.28,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_trends",russo brothers avengers: secret wars
-6,holidaytravel.ai,taken,1.02,holiday travel,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Snow and heavy rains are making a mess of Christmas holiday travel
-7,festivus.com,taken,0.85,festivus,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Festivus
-8,holidaytravel.co,taken,0.83,holiday travel,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news",Snow and heavy rains are making a mess of Christmas holiday travel
-9,chipbill.co,unknown (no RDAP for .co),0.73,chip bill,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news",Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill
-10,festivus.ai,taken,0.68,festivus,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Festivus
-11,russobrothers.co,unknown (no RDAP for .co),0.67,russo brothers,rising,2.28,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_trends",russo brothers avengers: secret wars
-12,festivus.co,taken,0.55,festivus,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Festivus
+1,avengersdoomsday.ai,available?,0.89,avengers doomsday,rising,2.79,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news,wikipedia",Avengers: Doomsday
+2,holidaybaking.ai,available?,0.49,holiday baking,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Holiday baking
+3,end2026roundups.com,available?,0.28,end 2026 roundups,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Year-end 2026 roundups
+4,end2026roundups.ai,available?,0.22,end 2026 roundups,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,Year-end 2026 roundups
+5,smartglasses.com,taken,1.18,smart glasses,new to tracker,1.0,low,generic phrase,11.81,11.81,"google_news,hackernews",Dutch court orders Meta to halt sales of smart glasses in the Netherlands
+6,avengersdoomsday.com,taken,1.12,avengers doomsday,rising,2.79,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news,wikipedia",Avengers: Doomsday
+7,smartglasses.ai,taken,0.94,smart glasses,new to tracker,1.0,low,generic phrase,82.7,82.7,"google_news,hackernews",Dutch court orders Meta to halt sales of smart glasses in the Netherlands
+8,smartglasses.co,taken,0.76,smart glasses,new to tracker,1.0,low,generic phrase,15.76,31.2,"google_news,hackernews",Dutch court orders Meta to halt sales of smart glasses in the Netherlands
+9,avengersdoomsday.co,unknown (no RDAP for .co),0.73,avengers doomsday,rising,2.79,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news,wikipedia",Avengers: Doomsday
+10,voyager1.com,taken,0.71,voyager 1,fading,0.79,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,reddit/popular",The Voyager 1 Spacecraft Returns Science Data Again
+11,holidaybaking.com,taken,0.61,holiday baking,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,Holiday baking
+12,voyager1.ai,taken,0.57,voyager 1,fading,0.79,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,reddit/popular",The Voyager 1 Spacecraft Returns Science Data Again
+13,voyager1.co,unknown (no RDAP for .co),0.46,voyager 1,fading,0.79,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,reddit/popular",The Voyager 1 Spacecraft Returns Science Data Again
+14,holidaybaking.co,unknown (no RDAP for .co),0.4,holiday baking,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Holiday baking
+15,end2026roundups.co,unknown (no RDAP for .co),0.18,end 2026 roundups,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,Year-end 2026 roundups
