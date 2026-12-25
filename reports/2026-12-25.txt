@@ -1,0 +1,15 @@
+ 1. cruisemissile.ai         available?   new to tracker risk=medium cruise missile
+ 2. holidaybaking.ai         available?   steady         risk=low    holiday baking
+ 3. end2026roundups.com      available?   steady         risk=low    end 2026 roundups
+ 4. end2026roundups.ai       available?   steady         risk=low    end 2026 roundups
+ 5. aichip.com               taken        new to tracker risk=low    ai chip
+ 6. spacestation.com         taken        breaking out   risk=medium space station
+ 7. aichip.ai                taken        new to tracker risk=low    ai chip
+ 8. spacestation.ai          taken        breaking out   risk=medium space station
+ 9. aichip.co                taken        new to tracker risk=low    ai chip
+10. spacestation.co          unknown (no RDAP for .co) breaking out   risk=medium space station
+11. languagemodels.com       taken        new to tracker risk=low    language models
+12. cruisemissile.com        taken        new to tracker risk=medium cruise missile
+13. holidaybaking.com        taken        steady         risk=low    holiday baking
+14. languagemodels.ai        taken        new to tracker risk=low    language models
+15. languagemodels.co        unknown (no RDAP for .co) new to tracker risk=low    language models

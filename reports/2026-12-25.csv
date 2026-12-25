@@ -1,0 +1,19 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,cruisemissile.ai,available?,0.59,cruise missile,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,reddit/popular",Finland says object it shot down was likely to have been a Russian cruise missile
+2,holidaybaking.ai,available?,0.52,holiday baking,steady,1.04,low,generic phrase,82.7,82.7,bluesky,Holiday baking
+3,end2026roundups.com,available?,0.29,end 2026 roundups,steady,1.02,low,generic phrase,11.81,11.81,bluesky,Year-end 2026 roundups
+4,end2026roundups.ai,available?,0.23,end 2026 roundups,steady,1.02,low,generic phrase,82.7,82.7,bluesky,Year-end 2026 roundups
+5,aichip.com,taken,1.82,ai chip,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Trump set to sign bill seeking AI chip curbs on China: What we know
+6,spacestation.com,taken,1.53,space station,breaking out,18.58,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,wikipedia",International Space Station
+7,aichip.ai,taken,1.46,ai chip,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Trump set to sign bill seeking AI chip curbs on China: What we know
+8,spacestation.ai,taken,1.23,space station,breaking out,18.58,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,wikipedia",International Space Station
+9,aichip.co,taken,1.19,ai chip,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news",Trump set to sign bill seeking AI chip curbs on China: What we know
+10,spacestation.co,unknown (no RDAP for .co),1.0,space station,breaking out,18.58,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,wikipedia",International Space Station
+11,languagemodels.com,taken,0.78,language models,new to tracker,1.0,low,generic phrase,11.81,11.81,"google_news,hackernews",Show HN: Rogue edits open-weight language models without using a refusal vector
+12,cruisemissile.com,taken,0.74,cruise missile,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,reddit/popular",Finland says object it shot down was likely to have been a Russian cruise missile
+13,holidaybaking.com,taken,0.65,holiday baking,steady,1.04,low,generic phrase,11.81,11.81,bluesky,Holiday baking
+14,languagemodels.ai,taken,0.62,language models,new to tracker,1.0,low,generic phrase,82.7,82.7,"google_news,hackernews",Show HN: Rogue edits open-weight language models without using a refusal vector
+15,languagemodels.co,unknown (no RDAP for .co),0.51,language models,new to tracker,1.0,low,generic phrase,15.76,31.2,"google_news,hackernews",Show HN: Rogue edits open-weight language models without using a refusal vector
+16,cruisemissile.co,unknown (no RDAP for .co),0.48,cruise missile,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,reddit/popular",Finland says object it shot down was likely to have been a Russian cruise missile
+17,holidaybaking.co,unknown (no RDAP for .co),0.42,holiday baking,steady,1.04,low,generic phrase,15.76,31.2,bluesky,Holiday baking
+18,end2026roundups.co,unknown (no RDAP for .co),0.19,end 2026 roundups,steady,1.02,low,generic phrase,15.76,31.2,bluesky,Year-end 2026 roundups
