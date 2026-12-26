@@ -1,0 +1,9 @@
+ 1. avengersdoomsday.ai      available?   rising         risk=medium avengers doomsday
+ 2. end2026roundups.com      available?   steady         risk=low    end 2026 roundups
+ 3. end2026roundups.ai       available?   steady         risk=low    end 2026 roundups
+ 4. spacestation.com         taken        breaking out   risk=medium space station
+ 5. spacestation.ai          taken        breaking out   risk=medium space station
+ 6. spacestation.co          unknown (no RDAP for .co) breaking out   risk=medium space station
+ 7. avengersdoomsday.com     taken        rising         risk=medium avengers doomsday
+ 8. avengersdoomsday.co      unknown (no RDAP for .co) rising         risk=medium avengers doomsday
+ 9. end2026roundups.co       unknown (no RDAP for .co) steady         risk=low    end 2026 roundups

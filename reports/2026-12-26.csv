@@ -1,0 +1,10 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,avengersdoomsday.ai,available?,0.49,avengers doomsday,rising,1.74,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,wikipedia",Avengers: Doomsday
+2,end2026roundups.com,available?,0.3,end 2026 roundups,steady,1.04,low,generic phrase,11.81,11.81,bluesky,Year-end 2026 roundups
+3,end2026roundups.ai,available?,0.24,end 2026 roundups,steady,1.04,low,generic phrase,82.7,82.7,bluesky,Year-end 2026 roundups
+4,spacestation.com,taken,1.5,space station,breaking out,18.17,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,wikipedia",International Space Station
+5,spacestation.ai,taken,1.2,space station,breaking out,18.17,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,wikipedia",International Space Station
+6,spacestation.co,unknown (no RDAP for .co),0.97,space station,breaking out,18.17,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,wikipedia",International Space Station
+7,avengersdoomsday.com,taken,0.61,avengers doomsday,rising,1.74,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,wikipedia",Avengers: Doomsday
+8,avengersdoomsday.co,unknown (no RDAP for .co),0.4,avengers doomsday,rising,1.74,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,wikipedia",Avengers: Doomsday
+9,end2026roundups.co,unknown (no RDAP for .co),0.2,end 2026 roundups,steady,1.04,low,generic phrase,15.76,31.2,bluesky,Year-end 2026 roundups
