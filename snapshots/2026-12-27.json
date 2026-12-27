@@ -1,0 +1,2402 @@
+{
+ "date": "2026-12-27",
+ "signals": [
+  {
+   "text": "palace vs arsenal",
+   "source": "google_trends",
+   "weight": 5000,
+   "entity": true
+  },
+  {
+   "text": "jacoby brissett",
+   "source": "google_trends",
+   "weight": 2000,
+   "entity": true
+  },
+  {
+   "text": "lamar jackson",
+   "source": "google_trends",
+   "weight": 2000,
+   "entity": true
+  },
+  {
+   "text": "emeka egbuka",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "patriots game today",
+   "source": "google_trends",
+   "weight": 2000,
+   "entity": true
+  },
+  {
+   "text": "drew allar",
+   "source": "google_trends",
+   "weight": 500,
+   "entity": true
+  },
+  {
+   "text": "david bailey",
+   "source": "google_trends",
+   "weight": 5000,
+   "entity": true
+  },
+  {
+   "text": "calais campbell",
+   "source": "google_trends",
+   "weight": 200,
+   "entity": true
+  },
+  {
+   "text": "silvio rodr\u00edguez",
+   "source": "google_trends",
+   "weight": 200,
+   "entity": true
+  },
+  {
+   "text": "jaycee horn",
+   "source": "google_trends",
+   "weight": 200,
+   "entity": true
+  },
+  {
+   "text": "King (2026 film)",
+   "source": "wikipedia",
+   "weight": 539928,
+   "prior_weight": 36297,
+   "entity": true
+  },
+  {
+   "text": "Harry Potter (TV series)",
+   "source": "wikipedia",
+   "weight": 534810,
+   "prior_weight": 21357,
+   "entity": true
+  },
+  {
+   "text": ".xxx",
+   "source": "wikipedia",
+   "weight": 449336,
+   "prior_weight": 172127,
+   "entity": true
+  },
+  {
+   "text": "Avengers: Doomsday",
+   "source": "wikipedia",
+   "weight": 438750,
+   "prior_weight": 1142950,
+   "entity": true
+  },
+  {
+   "text": "Werwulf",
+   "source": "wikipedia",
+   "weight": 423713,
+   "prior_weight": 30969,
+   "entity": true
+  },
+  {
+   "text": "Clint Eastwood",
+   "source": "wikipedia",
+   "weight": 258215,
+   "prior_weight": 10953,
+   "entity": true
+  },
+  {
+   "text": "The Further Mis-Adventures of Cliff Booth",
+   "source": "wikipedia",
+   "weight": 186628,
+   "prior_weight": 11851,
+   "entity": true
+  },
+  {
+   "text": "Bel Powley",
+   "source": "wikipedia",
+   "weight": 164862,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Dune: Part Three",
+   "source": "wikipedia",
+   "weight": 160919,
+   "prior_weight": 329988,
+   "entity": true
+  },
+  {
+   "text": "Boxing Day",
+   "source": "wikipedia",
+   "weight": 159207,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Deaths in 2026",
+   "source": "wikipedia",
+   "weight": 140747,
+   "prior_weight": 131531,
+   "entity": true
+  },
+  {
+   "text": "Aakasamlo Oka Tara",
+   "source": "wikipedia",
+   "weight": 139537,
+   "prior_weight": 9811,
+   "entity": true
+  },
+  {
+   "text": "Arabella Stanton",
+   "source": "wikipedia",
+   "weight": 137024,
+   "prior_weight": 8603,
+   "entity": true
+  },
+  {
+   "text": "John Lithgow",
+   "source": "wikipedia",
+   "weight": 124475,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "XXX: Return of Xander Cage",
+   "source": "wikipedia",
+   "weight": 124297,
+   "prior_weight": 12077,
+   "entity": true
+  },
+  {
+   "text": "Zakk Wylde",
+   "source": "wikipedia",
+   "weight": 123245,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Ah Meng",
+   "source": "wikipedia",
+   "weight": 121993,
+   "prior_weight": 66106,
+   "entity": true
+  },
+  {
+   "text": "Dominic McLaughlin",
+   "source": "wikipedia",
+   "weight": 118825,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "National Payments Corporation of India",
+   "source": "wikipedia",
+   "weight": 117303,
+   "prior_weight": 10260,
+   "entity": true
+  },
+  {
+   "text": "Irandu Vaanam",
+   "source": "wikipedia",
+   "weight": 116525,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Janet McTeer",
+   "source": "wikipedia",
+   "weight": 114112,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Nick Frost",
+   "source": "wikipedia",
+   "weight": 112525,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Paapa Essiedu",
+   "source": "wikipedia",
+   "weight": 111913,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Jumanji: Open World",
+   "source": "wikipedia",
+   "weight": 102155,
+   "prior_weight": 18420,
+   "entity": true
+  },
+  {
+   "text": "USS Hershel \"Woody\" Williams",
+   "source": "wikipedia",
+   "weight": 101469,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "XXX: State of the Union",
+   "source": "wikipedia",
+   "weight": 97808,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Ansel Adams",
+   "source": "wikipedia",
+   "weight": 95834,
+   "prior_weight": 106699,
+   "entity": true
+  },
+  {
+   "text": "George Michael",
+   "source": "wikipedia",
+   "weight": 95304,
+   "prior_weight": 33134,
+   "entity": true
+  },
+  {
+   "text": "XNXX",
+   "source": "wikipedia",
+   "weight": 93905,
+   "prior_weight": 38537,
+   "entity": true
+  },
+  {
+   "text": "Elizabeth Debicki",
+   "source": "wikipedia",
+   "weight": 93380,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Lox Pratt",
+   "source": "wikipedia",
+   "weight": 92744,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Saturday night special",
+   "source": "wikipedia",
+   "weight": 90461,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": ".xyz",
+   "source": "wikipedia",
+   "weight": 88506,
+   "prior_weight": 34088,
+   "entity": true
+  },
+  {
+   "text": "Macaulay Culkin",
+   "source": "wikipedia",
+   "weight": 88069,
+   "prior_weight": 40178,
+   "entity": true
+  },
+  {
+   "text": "Killing of JonBen\u00e9t Ramsey",
+   "source": "wikipedia",
+   "weight": 81908,
+   "prior_weight": 172326,
+   "entity": true
+  },
+  {
+   "text": "Daniel Rigby",
+   "source": "wikipedia",
+   "weight": 78440,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Robert Eggers",
+   "source": "wikipedia",
+   "weight": 77914,
+   "prior_weight": 12084,
+   "entity": true
+  },
+  {
+   "text": "2026 Chandigarh Municipal Corporation election",
+   "source": "wikipedia",
+   "weight": 77265,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Nick Cannon",
+   "source": "wikipedia",
+   "weight": 76698,
+   "prior_weight": 93551,
+   "entity": true
+  },
+  {
+   "text": "Avengers: Secret Wars",
+   "source": "wikipedia",
+   "weight": 70358,
+   "prior_weight": 215420,
+   "entity": true
+  },
+  {
+   "text": "J. K. Rowling",
+   "source": "wikipedia",
+   "weight": 69486,
+   "prior_weight": 9488,
+   "entity": true
+  },
+  {
+   "text": "It's a Wonderful Life",
+   "source": "wikipedia",
+   "weight": 67581,
+   "prior_weight": 19330,
+   "entity": true
+  },
+  {
+   "text": "Ray Gunn",
+   "source": "wikipedia",
+   "weight": 65356,
+   "prior_weight": 91332,
+   "entity": true
+  },
+  {
+   "text": "Johnny Flynn",
+   "source": "wikipedia",
+   "weight": 63907,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Clint Eastwood filmography",
+   "source": "wikipedia",
+   "weight": 63624,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "John Tuggle",
+   "source": "wikipedia",
+   "weight": 63233,
+   "prior_weight": 21846,
+   "entity": true
+  },
+  {
+   "text": "Katherine Parkinson",
+   "source": "wikipedia",
+   "weight": 63167,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Lily Collins",
+   "source": "wikipedia",
+   "weight": 60822,
+   "prior_weight": 16183,
+   "entity": true
+  },
+  {
+   "text": "Akane Araki",
+   "source": "wikipedia",
+   "weight": 58829,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "James Stewart",
+   "source": "wikipedia",
+   "weight": 58808,
+   "prior_weight": 15495,
+   "entity": true
+  },
+  {
+   "text": "List of Marvel Cinematic Universe films",
+   "source": "wikipedia",
+   "weight": 58575,
+   "prior_weight": 99711,
+   "entity": true
+  },
+  {
+   "text": "Emma Watson",
+   "source": "wikipedia",
+   "weight": 57954,
+   "prior_weight": 9207,
+   "entity": true
+  },
+  {
+   "text": "Hail Mary (2026 film)",
+   "source": "wikipedia",
+   "weight": 57258,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Dune (2021 film)",
+   "source": "wikipedia",
+   "weight": 56672,
+   "prior_weight": 87598,
+   "entity": true
+  },
+  {
+   "text": "Jaxon Smith-Njigba",
+   "source": "wikipedia",
+   "weight": 56309,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Mariah Carey",
+   "source": "wikipedia",
+   "weight": 56075,
+   "prior_weight": 60036,
+   "entity": true
+  },
+  {
+   "text": "Alan Rickman",
+   "source": "wikipedia",
+   "weight": 55181,
+   "prior_weight": 23586,
+   "entity": true
+  },
+  {
+   "text": "Home Alone",
+   "source": "wikipedia",
+   "weight": 54467,
+   "prior_weight": 24588,
+   "entity": true
+  },
+  {
+   "text": "Catherine O'Hara",
+   "source": "wikipedia",
+   "weight": 54156,
+   "prior_weight": 22271,
+   "entity": true
+  },
+  {
+   "text": "Julie Andrews",
+   "source": "wikipedia",
+   "weight": 53418,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Sylvester Stallone",
+   "source": "wikipedia",
+   "weight": 53278,
+   "prior_weight": 74586,
+   "entity": true
+  },
+  {
+   "text": "XXX (2002 film)",
+   "source": "wikipedia",
+   "weight": 53258,
+   "prior_weight": 31540,
+   "entity": true
+  },
+  {
+   "text": "Ramayana (2026 film)",
+   "source": "wikipedia",
+   "weight": 53058,
+   "prior_weight": 83540,
+   "entity": true
+  },
+  {
+   "text": "Bruce Willis",
+   "source": "wikipedia",
+   "weight": 51729,
+   "prior_weight": 19024,
+   "entity": true
+  },
+  {
+   "text": "C\u00e9dric Doumb\u00e9",
+   "source": "wikipedia",
+   "weight": 50870,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Zaire Franklin",
+   "source": "wikipedia",
+   "weight": 50479,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Scott Eastwood",
+   "source": "wikipedia",
+   "weight": 50285,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Anya Taylor-Joy",
+   "source": "wikipedia",
+   "weight": 50052,
+   "prior_weight": 66755,
+   "entity": true
+  },
+  {
+   "text": "That's Not Me (The Beach Boys song)",
+   "source": "wikipedia",
+   "weight": 47845,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Dune: Part Two",
+   "source": "wikipedia",
+   "weight": 47793,
+   "prior_weight": 73452,
+   "entity": true
+  },
+  {
+   "text": "Aaron Taylor-Johnson",
+   "source": "wikipedia",
+   "weight": 47570,
+   "prior_weight": 13667,
+   "entity": true
+  },
+  {
+   "text": "Zendaya",
+   "source": "wikipedia",
+   "weight": 46914,
+   "prior_weight": 47889,
+   "entity": true
+  },
+  {
+   "text": "LeBron James",
+   "source": "wikipedia",
+   "weight": 46266,
+   "prior_weight": 8143,
+   "entity": true
+  },
+  {
+   "text": "Anna's Archive",
+   "source": "wikipedia",
+   "weight": 45662,
+   "prior_weight": 72987,
+   "entity": true
+  },
+  {
+   "text": "List of highest-grossing films",
+   "source": "wikipedia",
+   "weight": 45557,
+   "prior_weight": 36636,
+   "entity": true
+  },
+  {
+   "text": "Kwanzaa",
+   "source": "wikipedia",
+   "weight": 45538,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "The Sound of Music (film)",
+   "source": "wikipedia",
+   "weight": 45461,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Harry Potter (film series)",
+   "source": "wikipedia",
+   "weight": 44921,
+   "prior_weight": 8328,
+   "entity": true
+  },
+  {
+   "text": "Harry Potter",
+   "source": "wikipedia",
+   "weight": 44784,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Scott Caan",
+   "source": "wikipedia",
+   "weight": 44702,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Verity (film)",
+   "source": "wikipedia",
+   "weight": 44696,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Nosferatu (2024 film)",
+   "source": "wikipedia",
+   "weight": 44577,
+   "prior_weight": 8680,
+   "entity": true
+  },
+  {
+   "text": "The Odyssey (2026 film)",
+   "source": "wikipedia",
+   "weight": 44497,
+   "prior_weight": 30574,
+   "entity": true
+  },
+  {
+   "text": "Florence Pugh",
+   "source": "wikipedia",
+   "weight": 44429,
+   "prior_weight": 63804,
+   "entity": true
+  },
+  {
+   "text": "Emily in Paris",
+   "source": "wikipedia",
+   "weight": 43543,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "XXXX (beer)",
+   "source": "wikipedia",
+   "weight": 43451,
+   "prior_weight": 109111,
+   "entity": true
+  },
+  {
+   "text": "Sondra Locke",
+   "source": "wikipedia",
+   "weight": 43272,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Josh Allen",
+   "source": "wikipedia",
+   "weight": 41997,
+   "prior_weight": 7611,
+   "entity": true
+  },
+  {
+   "text": "Warwick Davis",
+   "source": "wikipedia",
+   "weight": 41976,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "2026 in film",
+   "source": "wikipedia",
+   "weight": 41174,
+   "prior_weight": 25260,
+   "entity": true
+  },
+  {
+   "text": "Luke Thallon",
+   "source": "wikipedia",
+   "weight": 41010,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "A Christmas Story",
+   "source": "wikipedia",
+   "weight": 40634,
+   "prior_weight": 9626,
+   "entity": true
+  },
+  {
+   "text": "Brad Pitt",
+   "source": "wikipedia",
+   "weight": 40143,
+   "prior_weight": 15133,
+   "entity": true
+  },
+  {
+   "text": "Spider-Man: Brand New Day",
+   "source": "wikipedia",
+   "weight": 39680,
+   "prior_weight": 49827,
+   "entity": true
+  },
+  {
+   "text": "Elizabeth Holmes",
+   "source": "wikipedia",
+   "weight": 39666,
+   "prior_weight": 47823,
+   "entity": true
+  },
+  {
+   "text": "Once Upon a Time in Hollywood",
+   "source": "wikipedia",
+   "weight": 39162,
+   "prior_weight": 8855,
+   "entity": true
+  },
+  {
+   "text": "Lily-Rose Depp",
+   "source": "wikipedia",
+   "weight": 38864,
+   "prior_weight": 10232,
+   "entity": true
+  },
+  {
+   "text": "Hailee Steinfeld",
+   "source": "wikipedia",
+   "weight": 38206,
+   "prior_weight": 21115,
+   "entity": true
+  },
+  {
+   "text": "Patrick Stewart",
+   "source": "wikipedia",
+   "weight": 37636,
+   "prior_weight": 45358,
+   "entity": true
+  },
+  {
+   "text": "YouTube",
+   "source": "wikipedia",
+   "weight": 37441,
+   "prior_weight": 34321,
+   "entity": true
+  },
+  {
+   "text": "Hilary Swank",
+   "source": "wikipedia",
+   "weight": 37366,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Mr. Irrelevant (film)",
+   "source": "wikipedia",
+   "weight": 37145,
+   "prior_weight": 14362,
+   "entity": true
+  },
+  {
+   "text": "Timoth\u00e9e Chalamet",
+   "source": "wikipedia",
+   "weight": 37064,
+   "prior_weight": 45891,
+   "entity": true
+  },
+  {
+   "text": "Love Actually",
+   "source": "wikipedia",
+   "weight": 36980,
+   "prior_weight": 23282,
+   "entity": true
+  },
+  {
+   "text": "Vera-Ellen",
+   "source": "wikipedia",
+   "weight": 36887,
+   "prior_weight": 13237,
+   "entity": true
+  },
+  {
+   "text": "XHamster",
+   "source": "wikipedia",
+   "weight": 36461,
+   "prior_weight": 32685,
+   "entity": true
+  },
+  {
+   "text": "Vrushakarma",
+   "source": "wikipedia",
+   "weight": 35877,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Donna Reed",
+   "source": "wikipedia",
+   "weight": 35774,
+   "prior_weight": 8495,
+   "entity": true
+  },
+  {
+   "text": "Christopher Plummer",
+   "source": "wikipedia",
+   "weight": 35559,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Michael Jackson",
+   "source": "wikipedia",
+   "weight": 35286,
+   "prior_weight": 16187,
+   "entity": true
+  },
+  {
+   "text": "Die Hard",
+   "source": "wikipedia",
+   "weight": 35233,
+   "prior_weight": 18149,
+   "entity": true
+  },
+  {
+   "text": "Bing Crosby",
+   "source": "wikipedia",
+   "weight": 34878,
+   "prior_weight": 18328,
+   "entity": true
+  },
+  {
+   "text": "Harry Potter and the Philosopher's Stone (film)",
+   "source": "wikipedia",
+   "weight": 34717,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Daniel Radcliffe",
+   "source": "wikipedia",
+   "weight": 34560,
+   "prior_weight": 10609,
+   "entity": true
+  },
+  {
+   "text": "Joe Pesci",
+   "source": "wikipedia",
+   "weight": 34448,
+   "prior_weight": 13063,
+   "entity": true
+  },
+  {
+   "text": "Home Alone 2: Lost in New York",
+   "source": "wikipedia",
+   "weight": 34272,
+   "prior_weight": 13655,
+   "entity": true
+  },
+  {
+   "text": "Dolly Parton",
+   "source": "wikipedia",
+   "weight": 34050,
+   "prior_weight": 9036,
+   "entity": true
+  },
+  {
+   "text": "List of highest-grossing Indian films",
+   "source": "wikipedia",
+   "weight": 34036,
+   "prior_weight": 40316,
+   "entity": true
+  },
+  {
+   "text": "Chevy Chase",
+   "source": "wikipedia",
+   "weight": 33517,
+   "prior_weight": 12998,
+   "entity": true
+  },
+  {
+   "text": "You Can See Everything",
+   "source": "wikipedia",
+   "weight": 33428,
+   "prior_weight": 34465,
+   "entity": true
+  },
+  {
+   "text": "Bronny James",
+   "source": "wikipedia",
+   "weight": 33062,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Scarlett Johansson",
+   "source": "wikipedia",
+   "weight": 32748,
+   "prior_weight": 25762,
+   "entity": true
+  },
+  {
+   "text": "Anton Lesser",
+   "source": "wikipedia",
+   "weight": 32274,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Vanessa Kirby",
+   "source": "wikipedia",
+   "weight": 32262,
+   "prior_weight": 51327,
+   "entity": true
+  },
+  {
+   "text": "Cameron Diaz",
+   "source": "wikipedia",
+   "weight": 32248,
+   "prior_weight": 25374,
+   "entity": true
+  },
+  {
+   "text": "John Heard (actor)",
+   "source": "wikipedia",
+   "weight": 32072,
+   "prior_weight": 13601,
+   "entity": true
+  },
+  {
+   "text": "Jake Paul",
+   "source": "wikipedia",
+   "weight": 32060,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Heart of the Beast",
+   "source": "wikipedia",
+   "weight": 31931,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Eetha",
+   "source": "wikipedia",
+   "weight": 31613,
+   "prior_weight": 40352,
+   "entity": true
+  },
+  {
+   "text": "Signal for Help",
+   "source": "wikipedia",
+   "weight": 31611,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Alan Ritchson",
+   "source": "wikipedia",
+   "weight": 31561,
+   "prior_weight": 25430,
+   "entity": true
+  },
+  {
+   "text": "Call the Midwife: Sisters in Arms",
+   "source": "wikipedia",
+   "weight": 31379,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "The Witch (2015 film)",
+   "source": "wikipedia",
+   "weight": 31296,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Personal life of Clint Eastwood",
+   "source": "wikipedia",
+   "weight": 31285,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Athimanoharam",
+   "source": "wikipedia",
+   "weight": 31160,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Cunning folk",
+   "source": "wikipedia",
+   "weight": 31142,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Robert Downey Jr.",
+   "source": "wikipedia",
+   "weight": 31117,
+   "prior_weight": 56185,
+   "entity": true
+  },
+  {
+   "text": "Ashley Park (actress)",
+   "source": "wikipedia",
+   "weight": 31104,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Z-Library",
+   "source": "wikipedia",
+   "weight": 31018,
+   "prior_weight": 42297,
+   "entity": true
+  },
+  {
+   "text": "Carla Gugino",
+   "source": "wikipedia",
+   "weight": 30438,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Michael Caine",
+   "source": "wikipedia",
+   "weight": 30416,
+   "prior_weight": 26719,
+   "entity": true
+  },
+  {
+   "text": "Arnold Schwarzenegger",
+   "source": "wikipedia",
+   "weight": 30349,
+   "prior_weight": 27333,
+   "entity": true
+  },
+  {
+   "text": "Sone Aluko",
+   "source": "wikipedia",
+   "weight": 30241,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Kieran Culkin",
+   "source": "wikipedia",
+   "weight": 30093,
+   "prior_weight": 15253,
+   "entity": true
+  },
+  {
+   "text": "Frances Fisher",
+   "source": "wikipedia",
+   "weight": 29939,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Bo Nix",
+   "source": "wikipedia",
+   "weight": 29927,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Matthew Stafford",
+   "source": "wikipedia",
+   "weight": 29432,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "XVideos",
+   "source": "wikipedia",
+   "weight": 29412,
+   "prior_weight": 22009,
+   "entity": true
+  },
+  {
+   "text": "Robert Pattinson",
+   "source": "wikipedia",
+   "weight": 29368,
+   "prior_weight": 26929,
+   "entity": true
+  },
+  {
+   "text": "The Debut (2026 film)",
+   "source": "wikipedia",
+   "weight": 29285,
+   "prior_weight": 8374,
+   "entity": true
+  },
+  {
+   "text": "Give Me Some Sugah",
+   "source": "wikipedia",
+   "weight": 28731,
+   "prior_weight": 37517,
+   "entity": true
+  },
+  {
+   "text": "Dwayne Johnson",
+   "source": "wikipedia",
+   "weight": 28648,
+   "prior_weight": 23235,
+   "entity": true
+  },
+  {
+   "text": "Karen Gillan",
+   "source": "wikipedia",
+   "weight": 28474,
+   "prior_weight": 11192,
+   "entity": true
+  },
+  {
+   "text": "Francesca Eastwood",
+   "source": "wikipedia",
+   "weight": 28445,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Goliath (TV series)",
+   "source": "wikipedia",
+   "weight": 28389,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "XXXXX (album)",
+   "source": "wikipedia",
+   "weight": 28178,
+   "prior_weight": 36738,
+   "entity": true
+  },
+  {
+   "text": "Dune (novel)",
+   "source": "wikipedia",
+   "weight": 28061,
+   "prior_weight": 39246,
+   "entity": true
+  },
+  {
+   "text": "Lewis Cope",
+   "source": "wikipedia",
+   "weight": 27988,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Chris Hemsworth",
+   "source": "wikipedia",
+   "weight": 27962,
+   "prior_weight": 38683,
+   "entity": true
+  },
+  {
+   "text": "Cuba",
+   "source": "wikipedia",
+   "weight": 27846,
+   "prior_weight": 8858,
+   "entity": true
+  },
+  {
+   "text": "Siddharth Anand",
+   "source": "wikipedia",
+   "weight": 27825,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Robbie Coltrane",
+   "source": "wikipedia",
+   "weight": 27784,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Abhay Verma",
+   "source": "wikipedia",
+   "weight": 27750,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Daniel Stern (actor)",
+   "source": "wikipedia",
+   "weight": 27742,
+   "prior_weight": 11307,
+   "entity": true
+  },
+  {
+   "text": "Suhana Khan",
+   "source": "wikipedia",
+   "weight": 27623,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "National Lampoon's Christmas Vacation",
+   "source": "wikipedia",
+   "weight": 27427,
+   "prior_weight": 13501,
+   "entity": true
+  },
+  {
+   "text": "Ian McKellen",
+   "source": "wikipedia",
+   "weight": 27395,
+   "prior_weight": 38628,
+   "entity": true
+  },
+  {
+   "text": "Paul Whitehouse",
+   "source": "wikipedia",
+   "weight": 27364,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "The Holiday",
+   "source": "wikipedia",
+   "weight": 27274,
+   "prior_weight": 12064,
+   "entity": true
+  },
+  {
+   "text": "Tom Holland",
+   "source": "wikipedia",
+   "weight": 27153,
+   "prior_weight": 25885,
+   "entity": true
+  },
+  {
+   "text": "Rosemary Clooney",
+   "source": "wikipedia",
+   "weight": 27147,
+   "prior_weight": 10702,
+   "entity": true
+  },
+  {
+   "text": "Eli Wallach",
+   "source": "wikipedia",
+   "weight": 27112,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "White Christmas (film)",
+   "source": "wikipedia",
+   "weight": 26964,
+   "prior_weight": 10888,
+   "entity": true
+  },
+  {
+   "text": "Charmian Carr",
+   "source": "wikipedia",
+   "weight": 26951,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Peter Billingsley",
+   "source": "wikipedia",
+   "weight": 26831,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Jude Law",
+   "source": "wikipedia",
+   "weight": 26830,
+   "prior_weight": 12076,
+   "entity": true
+  },
+  {
+   "text": "James Caan",
+   "source": "wikipedia",
+   "weight": 26681,
+   "prior_weight": 14836,
+   "entity": true
+  },
+  {
+   "text": "Jumanji (film)",
+   "source": "wikipedia",
+   "weight": 26620,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Emma Corrin",
+   "source": "wikipedia",
+   "weight": 26620,
+   "prior_weight": 17363,
+   "entity": true
+  },
+  {
+   "text": "Grand Theft Auto VI",
+   "source": "wikipedia",
+   "weight": 26448,
+   "prior_weight": 29704,
+   "entity": true
+  },
+  {
+   "text": "Charlie McDowell",
+   "source": "wikipedia",
+   "weight": 26210,
+   "prior_weight": 7704,
+   "entity": true
+  },
+  {
+   "text": "Shah Rukh Khan",
+   "source": "wikipedia",
+   "weight": 26189,
+   "prior_weight": 9001,
+   "entity": true
+  },
+  {
+   "text": "Richard Harris",
+   "source": "wikipedia",
+   "weight": 26116,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "How the Grinch Stole Christmas (2000 film)",
+   "source": "wikipedia",
+   "weight": 26107,
+   "prior_weight": 13123,
+   "entity": true
+  },
+  {
+   "text": "Rebecca Ferguson",
+   "source": "wikipedia",
+   "weight": 26000,
+   "prior_weight": 21567,
+   "entity": true
+  },
+  {
+   "text": "Aadhaar",
+   "source": "wikipedia",
+   "weight": 25945,
+   "prior_weight": 24646,
+   "entity": true
+  },
+  {
+   "text": "Dada (2026 film)",
+   "source": "wikipedia",
+   "weight": 25921,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Anthony Richardson",
+   "source": "wikipedia",
+   "weight": 25856,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Dune (franchise)",
+   "source": "wikipedia",
+   "weight": 25732,
+   "prior_weight": 41185,
+   "entity": true
+  },
+  {
+   "text": "Mamitha Baiju",
+   "source": "wikipedia",
+   "weight": 25540,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Callum Turner",
+   "source": "wikipedia",
+   "weight": 25460,
+   "prior_weight": 16274,
+   "entity": true
+  },
+  {
+   "text": "Dune Messiah",
+   "source": "wikipedia",
+   "weight": 25411,
+   "prior_weight": 51995,
+   "entity": true
+  },
+  {
+   "text": "Maldives",
+   "source": "wikipedia",
+   "weight": 25385,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Patsy Ramsey",
+   "source": "wikipedia",
+   "weight": 25343,
+   "prior_weight": 52861,
+   "entity": true
+  },
+  {
+   "text": "2027 PDC World Darts Championship",
+   "source": "wikipedia",
+   "weight": 25316,
+   "prior_weight": 75472,
+   "entity": true
+  },
+  {
+   "text": "Castle",
+   "source": "wikipedia",
+   "weight": 25295,
+   "prior_weight": 0,
+   "entity": true
+  },
+  {
+   "text": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "source": "hackernews",
+   "weight": 505
+  },
+  {
+   "text": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+   "source": "hackernews",
+   "weight": 403
+  },
+  {
+   "text": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "source": "hackernews",
+   "weight": 387
+  },
+  {
+   "text": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "source": "hackernews",
+   "weight": 358
+  },
+  {
+   "text": "Asahi Linux Progress Linux 7.4",
+   "source": "hackernews",
+   "weight": 329
+  },
+  {
+   "text": "I spent 4 days trying to fake a human mouse",
+   "source": "hackernews",
+   "weight": 237
+  },
+  {
+   "text": "Dav1d 1.6.0 Concorde",
+   "source": "hackernews",
+   "weight": 233
+  },
+  {
+   "text": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+   "source": "hackernews",
+   "weight": 209
+  },
+  {
+   "text": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "source": "hackernews",
+   "weight": 205
+  },
+  {
+   "text": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "source": "hackernews",
+   "weight": 185
+  },
+  {
+   "text": "He was one of the World's most wanted men. So he bought a west African country",
+   "source": "hackernews",
+   "weight": 184
+  },
+  {
+   "text": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+   "source": "hackernews",
+   "weight": 180
+  },
+  {
+   "text": "Pulling Up the Ladder, Locking Down the Future",
+   "source": "hackernews",
+   "weight": 169
+  },
+  {
+   "text": "Dither is a programming language for creative coding",
+   "source": "hackernews",
+   "weight": 164
+  },
+  {
+   "text": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "source": "hackernews",
+   "weight": 135
+  },
+  {
+   "text": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "source": "hackernews",
+   "weight": 118
+  },
+  {
+   "text": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "source": "hackernews",
+   "weight": 118
+  },
+  {
+   "text": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+   "source": "hackernews",
+   "weight": 97
+  },
+  {
+   "text": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "source": "hackernews",
+   "weight": 94
+  },
+  {
+   "text": "Model_Citizens: 40th Chaos Communication Congress",
+   "source": "hackernews",
+   "weight": 89
+  },
+  {
+   "text": "Full Birch and Swinnerton-Dyer Conjecture",
+   "source": "hackernews",
+   "weight": 76
+  },
+  {
+   "text": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+   "source": "hackernews",
+   "weight": 65
+  },
+  {
+   "text": "Verified optimization for Doppio, a Lean proof checker",
+   "source": "hackernews",
+   "weight": 29
+  },
+  {
+   "text": "Neural nets, fluids and splats on a 1988 console [video]",
+   "source": "hackernews",
+   "weight": 25
+  },
+  {
+   "text": "Unraveling the Iridescence of Bird Feathers",
+   "source": "hackernews",
+   "weight": 25
+  },
+  {
+   "text": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+   "source": "hackernews",
+   "weight": 15
+  },
+  {
+   "text": "How Does the P-85 EPiano2 Bark?",
+   "source": "hackernews",
+   "weight": 14
+  },
+  {
+   "text": "Windows 3.1 source code leaked",
+   "source": "hackernews",
+   "weight": 14
+  },
+  {
+   "text": "Predictive store forwarding on Zen 3",
+   "source": "hackernews",
+   "weight": 6
+  },
+  {
+   "text": "A geometric investigation of lunar orientation",
+   "source": "hackernews",
+   "weight": 5
+  },
+  {
+   "text": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
+   "source": "google_news",
+   "weight": 100
+  },
+  {
+   "text": "Israel kills Hezbollah military chief in major attack in Lebanon",
+   "source": "google_news",
+   "weight": 99
+  },
+  {
+   "text": "Super El Ni\u00f1o-fueled nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
+   "source": "google_news",
+   "weight": 98
+  },
+  {
+   "text": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "source": "google_news",
+   "weight": 97
+  },
+  {
+   "text": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
+   "source": "google_news",
+   "weight": 96
+  },
+  {
+   "text": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+   "source": "google_news",
+   "weight": 95
+  },
+  {
+   "text": "\u2018No End in Sight.\u2019 Nancy Guthrie\u2019s Family Grieves Under a Withering Spotlight.",
+   "source": "google_news",
+   "weight": 94
+  },
+  {
+   "text": "3 children, 1 adult killed in Florida stabbing called \"one of the most horrific incidents\"",
+   "source": "google_news",
+   "weight": 93
+  },
+  {
+   "text": "How Ron DeSantis changed Florida forever",
+   "source": "google_news",
+   "weight": 92
+  },
+  {
+   "text": "One of nation\u2019s largest malls gets a scare when gunfire sends visitors scurrying for cover",
+   "source": "google_news",
+   "weight": 91
+  },
+  {
+   "text": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+   "source": "google_news",
+   "weight": 90
+  },
+  {
+   "text": "At least 21 killed in stampede ahead of French rapper Tiakola\u2019s concert in Cameroon, authorities say",
+   "source": "google_news",
+   "weight": 89
+  },
+  {
+   "text": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+   "source": "google_news",
+   "weight": 88
+  },
+  {
+   "text": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
+   "source": "google_news",
+   "weight": 87
+  },
+  {
+   "text": "'I can never retire': A 65-year-old with 6-figure student loans worries about losing Social Security",
+   "source": "google_news",
+   "weight": 86
+  },
+  {
+   "text": "Fancy credit cards are giving customers an expensive new set of year-end errands",
+   "source": "google_news",
+   "weight": 85
+  },
+  {
+   "text": "The ever-longer race to build the 'holy grail' of batteries is heating up, and little-known QuantumScape is betting on itself",
+   "source": "google_news",
+   "weight": 84
+  },
+  {
+   "text": "Two Hot +12% Yields To Heat Up Your Portfolio",
+   "source": "google_news",
+   "weight": 83
+  },
+  {
+   "text": "The latest Yoto Mini is my kid\u2019s favorite (and only) gadget",
+   "source": "google_news",
+   "weight": 82
+  },
+  {
+   "text": "Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
+   "source": "google_news",
+   "weight": 81
+  },
+  {
+   "text": "It\u2019s Official. I\u2019m a Widget Guy Now",
+   "source": "google_news",
+   "weight": 80
+  },
+  {
+   "text": "\u2018Godfather of AI\u2019 warns world risks a \u2018very bleak future\u2019 if AI isn\u2019t adequately controlled - ABC News",
+   "source": "google_news",
+   "weight": 79
+  },
+  {
+   "text": "Box Office: \u2018Avengers: Doomsday\u2019 Dominates With $118 Million Over Christmas Weekend, \u2018Jumanji: Open World\u2019 Launches to $56 Million",
+   "source": "google_news",
+   "weight": 78
+  },
+  {
+   "text": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "source": "google_news",
+   "weight": 77
+  },
+  {
+   "text": "J.K. Rowling\u2019s Family Gives HBO\u2019s \u2018Harry Potter\u2019 Series a 10/10: \u201cThis Time, We Did It Right,\u201d Calls Snape Actor Paapa Essiedu \u201cPhenomenal\u201d",
+   "source": "google_news",
+   "weight": 76
+  },
+  {
+   "text": "Jessica Simpson and Ex Eric Johnson Reunite for Matching Christmas With Their Kids Two Years After Split",
+   "source": "google_news",
+   "weight": 75
+  },
+  {
+   "text": "Kirk Cousins hears boos after late INT costs Vikings shot to clinch playoff spot",
+   "source": "google_news",
+   "weight": 74
+  },
+  {
+   "text": "Week 16 Fantasy Football Expert Rankings & Start/Sit Advice (2026)",
+   "source": "google_news",
+   "weight": 73
+  },
+  {
+   "text": "Four takeaways & three stars from Illini's 35-14 win over UNC in Duke's Mayo Bowl",
+   "source": "google_news",
+   "weight": 72
+  },
+  {
+   "text": "NFL Network: Bears' Kyle Monangai avoids ACL tear, has MCL sprain after Zaire Franklin tackle",
+   "source": "google_news",
+   "weight": 71
+  },
+  {
+   "text": "Astronauts carry out spacewalk for crucial repairs to International Space Station",
+   "source": "google_news",
+   "weight": 70
+  },
+  {
+   "text": "How to watch the last supermoon of the year",
+   "source": "google_news",
+   "weight": 69
+  },
+  {
+   "text": "We made some big predictions for 2026 in spaceflight. How did we do?",
+   "source": "google_news",
+   "weight": 68
+  },
+  {
+   "text": "A new AI find in a 1968 photo from space: The flash of a nuclear test",
+   "source": "google_news",
+   "weight": 67
+  },
+  {
+   "text": "Congo\u2019s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+   "source": "google_news",
+   "weight": 66
+  },
+  {
+   "text": "Common medications could quietly trigger a stroke-causing heart condition, experts warn",
+   "source": "google_news",
+   "weight": 65
+  },
+  {
+   "text": "Experts warn of \u2018massive surge\u2019 in measles cases in 2027 as vaccination rates decline",
+   "source": "google_news",
+   "weight": 64
+  },
+  {
+   "text": "CDC announces new measles strategy, local doctor warns of virus",
+   "source": "google_news",
+   "weight": 63
+  },
+  {
+   "text": "Trump bans remittances to Somalia",
+   "source": "bluesky",
+   "weight": 50
+  },
+  {
+   "text": "Putin claims chemistry with Trump",
+   "source": "bluesky",
+   "weight": 49
+  },
+  {
+   "text": "Year-end 2026 roundups",
+   "source": "bluesky",
+   "weight": 48
+  },
+  {
+   "text": "First video game you remember",
+   "source": "bluesky",
+   "weight": 47
+  },
+  {
+   "text": "Pro-Netanyahu rally turns violent",
+   "source": "bluesky",
+   "weight": 46
+  },
+  {
+   "text": "Report finds Air Force unprepared for Iran war",
+   "source": "bluesky",
+   "weight": 45
+  },
+  {
+   "text": "HBO Harry Potter boycott calls",
+   "source": "bluesky",
+   "weight": 44
+  },
+  {
+   "text": "Robert Eggers' Werwulf",
+   "source": "bluesky",
+   "weight": 43
+  },
+  {
+   "text": "Avengers: Doomsday",
+   "source": "bluesky",
+   "weight": 42
+  },
+  {
+   "text": "Boxing Day activities",
+   "source": "bluesky",
+   "weight": 41
+  },
+  {
+   "text": "Justice Department withholds Epstein files",
+   "source": "bluesky",
+   "weight": 40
+  },
+  {
+   "text": "China warns US over Cuba threats",
+   "source": "bluesky",
+   "weight": 39
+  },
+  {
+   "text": "Russia strikes Kyiv after truce",
+   "source": "bluesky",
+   "weight": 38
+  },
+  {
+   "text": "ICE arrests of US citizens",
+   "source": "bluesky",
+   "weight": 37
+  },
+  {
+   "text": "Israeli strike targets Hezbollah commander",
+   "source": "bluesky",
+   "weight": 36
+  },
+  {
+   "text": "Possible bomb cyclone threatens East Coast",
+   "source": "bluesky",
+   "weight": 35
+  },
+  {
+   "text": "Hegseth names religious affairs director",
+   "source": "bluesky",
+   "weight": 34
+  },
+  {
+   "text": "Age yourself with a childhood crush",
+   "source": "bluesky",
+   "weight": 33
+  },
+  {
+   "text": "Calls to impeach Trump",
+   "source": "bluesky",
+   "weight": 32
+  },
+  {
+   "text": "Dune: Part Three in theaters",
+   "source": "bluesky",
+   "weight": 31
+  },
+  {
+   "text": "Musk's reported Kremlin contacts",
+   "source": "bluesky",
+   "weight": 30
+  },
+  {
+   "text": "Boreen daily trivia game",
+   "source": "bluesky",
+   "weight": 29
+  },
+  {
+   "text": "TV shows with only one season",
+   "source": "bluesky",
+   "weight": 28
+  },
+  {
+   "text": "Carney on Canada's greatest ally",
+   "source": "bluesky",
+   "weight": 27
+  },
+  {
+   "text": "Calls for Medicare for All",
+   "source": "bluesky",
+   "weight": 26
+  },
+  {
+   "text": "I adopted an unwanted cat from a kill shelter",
+   "source": "reddit/popular",
+   "weight": 76565
+  },
+  {
+   "text": "She ripped a hole in her cat tower and now she just does this all the time",
+   "source": "reddit/popular",
+   "weight": 57963
+  },
+  {
+   "text": "School suspension for leaving during a lockdown drill",
+   "source": "reddit/popular",
+   "weight": 57683
+  },
+  {
+   "text": "Once-in-a-lifetime timing. Right angle, right second!",
+   "source": "reddit/popular",
+   "weight": 54582
+  },
+  {
+   "text": "A picture my brother in law took of me on Christmas.",
+   "source": "reddit/popular",
+   "weight": 53215
+  },
+  {
+   "text": "It\u2019s about the little things",
+   "source": "reddit/popular",
+   "weight": 44670
+  },
+  {
+   "text": "The future of social media and content creation.",
+   "source": "reddit/popular",
+   "weight": 35114
+  },
+  {
+   "text": "meirl",
+   "source": "reddit/popular",
+   "weight": 32575
+  },
+  {
+   "text": "Being a father to many",
+   "source": "reddit/popular",
+   "weight": 29588
+  },
+  {
+   "text": "What looks like a small park in Brazil is actually one single tree",
+   "source": "reddit/popular",
+   "weight": 28880
+  },
+  {
+   "text": "In La La Land (2016), a single camera recorded the scene with Emma Stone dancing and Ryan Gosling playing the piano.",
+   "source": "reddit/popular",
+   "weight": 28984
+  },
+  {
+   "text": "Walking in the Fandoqlu Forest in Iran",
+   "source": "reddit/popular",
+   "weight": 28334
+  },
+  {
+   "text": "I gave my Dad $300 to buy presents for his four grandkids. He gave them each $50.",
+   "source": "reddit/popular",
+   "weight": 25577
+  },
+  {
+   "text": "It's gotta be something juicy enough to start another war for",
+   "source": "reddit/popular",
+   "weight": 25268
+  },
+  {
+   "text": "TIL that In 1957, a 47yr old Japanese man named Momofuku Ando lost everything to bankruptcy. A year later, he invented instant ramen in the wooden backyard shed of a rented house. Today, the world eats between 120 to 123 billion servings per year.",
+   "source": "reddit/popular",
+   "weight": 23220
+  },
+  {
+   "text": "Turned a 12-month jail sentence into a 5-year prison sentence. Repeat violent offender finally faces some real consequences.",
+   "source": "reddit/popular",
+   "weight": 21578
+  },
+  {
+   "text": "Did you know you can just spin cats",
+   "source": "reddit/popular",
+   "weight": 21471
+  },
+  {
+   "text": "She was so proud of her achievement",
+   "source": "reddit/popular",
+   "weight": 21280
+  },
+  {
+   "text": "After Trump sued them for $10B, the BBC just issued 47 subpoenas and is forcing Trump to prove he didn\u2019t incite the January 6 riot.",
+   "source": "reddit/popular",
+   "weight": 20923
+  },
+  {
+   "text": "\"Sometimes I still hear her voice in the wind...\"",
+   "source": "reddit/popular",
+   "weight": 20521
+  },
+  {
+   "text": "Denis villeneuve turned bro into an actual Iraqi uncle",
+   "source": "reddit/popular",
+   "weight": 20610
+  },
+  {
+   "text": "meirl",
+   "source": "reddit/popular",
+   "weight": 20496
+  },
+  {
+   "text": "I LOVE how well this comic communicates the immensely flawed, unhelpful, and harmful mindset of TERFs in like 3 panels",
+   "source": "reddit/popular",
+   "weight": 19500
+  },
+  {
+   "text": "\"I wish there was a way to know you're in the good old days\"",
+   "source": "reddit/popular",
+   "weight": 19425
+  },
+  {
+   "text": "El Sayed on the situation in Cuba: \"...I want you to think about the timing... Every single time the Epstein files come to the news, we start to see a wag the dog operation like this. Venezuela, Iran, now Cuba. This is the effort to change the subject.\"",
+   "source": "reddit/popular",
+   "weight": 18659
+  },
+  {
+   "text": "Ah shit, here we go again...",
+   "source": "reddit/popular",
+   "weight": 18982
+  },
+  {
+   "text": "Make 5th place great again!",
+   "source": "reddit/popular",
+   "weight": 18320
+  },
+  {
+   "text": "Lmfao! I can\u2019t breathe!\ud83e\udd23",
+   "source": "reddit/popular",
+   "weight": 18180
+  },
+  {
+   "text": "How my boy looks at me \ud83e\udd70",
+   "source": "reddit/popular",
+   "weight": 17997
+  },
+  {
+   "text": "Mar 2026 vs Dec 2026",
+   "source": "reddit/popular",
+   "weight": 16685
+  },
+  {
+   "text": "Reading a book",
+   "source": "reddit/popular",
+   "weight": 16023
+  },
+  {
+   "text": "In 1992 a man with a new metal detector went looking for a farmer's lost hammer and found nearly 15,000 Roman coins instead. The hammer was found too",
+   "source": "reddit/popular",
+   "weight": 15876
+  },
+  {
+   "text": "Does he have a point?",
+   "source": "reddit/popular",
+   "weight": 16814
+  },
+  {
+   "text": "Japan\u2019s word of the year is \u2018gyurareru\u2019, a term for losing your job to AI",
+   "source": "reddit/popular",
+   "weight": 15931
+  },
+  {
+   "text": "Why Chinese companies insert real currency onto reels of cable and wire",
+   "source": "reddit/popular",
+   "weight": 15433
+  },
+  {
+   "text": "\u201cExcuse Me, What?\u201d",
+   "source": "reddit/popular",
+   "weight": 15256
+  },
+  {
+   "text": "Intersex, true XX/XY Chimera , \"impossible coat\" and odd-eyes!",
+   "source": "reddit/popular",
+   "weight": 15186
+  },
+  {
+   "text": "US Lawmakers Sound Alarm as Trump Hints Attack on Cuba Could be Imminent",
+   "source": "reddit/popular",
+   "weight": 14452
+  },
+  {
+   "text": "I adopted this old man three months ago, and he is the best thing that\u2019s ever happened to me",
+   "source": "reddit/popular",
+   "weight": 14462
+  },
+  {
+   "text": "Meirl",
+   "source": "reddit/popular",
+   "weight": 14451
+  },
+  {
+   "text": "Afraid of Healthcare",
+   "source": "reddit/popular",
+   "weight": 14347
+  },
+  {
+   "text": "Honest living, just a different cartel",
+   "source": "reddit/popular",
+   "weight": 14896
+  },
+  {
+   "text": "dontBeScared",
+   "source": "reddit/popular",
+   "weight": 14066
+  },
+  {
+   "text": "\ud83d\ude02",
+   "source": "reddit/popular",
+   "weight": 14157
+  },
+  {
+   "text": "the worst thing that cud happen \ud83d\ude2d",
+   "source": "reddit/popular",
+   "weight": 14221
+  },
+  {
+   "text": "In Harry Potter 2026 these normal ass people are Goblins",
+   "source": "reddit/popular",
+   "weight": 13476
+  },
+  {
+   "text": "Found my Lincoln Logs",
+   "source": "reddit/popular",
+   "weight": 13528
+  },
+  {
+   "text": "I love when people just become super philosophical and serious out of nowhere",
+   "source": "reddit/popular",
+   "weight": 13428
+  },
+  {
+   "text": "When you just can't bear it, Travel with a ferret",
+   "source": "reddit/popular",
+   "weight": 13799
+  },
+  {
+   "text": "banning ai in schools is such a good decision",
+   "source": "reddit/popular",
+   "weight": 13162
+  },
+  {
+   "text": "me_irl",
+   "source": "reddit/popular",
+   "weight": 15602
+  },
+  {
+   "text": "Adult Film Power Couple",
+   "source": "reddit/popular",
+   "weight": 13034
+  },
+  {
+   "text": "China Has Directly Warned Trump to Stop Threatening Military Action Against Cuba",
+   "source": "reddit/popular",
+   "weight": 12938
+  },
+  {
+   "text": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
+   "source": "reddit/popular",
+   "weight": 12867
+  },
+  {
+   "text": "I don\u2019t want to sound unappreciative..",
+   "source": "reddit/popular",
+   "weight": 12890
+  },
+  {
+   "text": "Starving Cuba for Nothing",
+   "source": "reddit/popular",
+   "weight": 12393
+  },
+  {
+   "text": "I use q tips to apply super glue on my miniatures, and sometimes it does this but not every time. Is it dangerous and why does it do it",
+   "source": "reddit/popular",
+   "weight": 12338
+  },
+  {
+   "text": "Meirl",
+   "source": "reddit/popular",
+   "weight": 12398
+  },
+  {
+   "text": "Wendy immediately locks in (by @astronnova)",
+   "source": "reddit/popular",
+   "weight": 12199
+  },
+  {
+   "text": "A dog was rescued by firefighters after becoming tightly stuck between two walls at a house in southern Brazil",
+   "source": "reddit/popular",
+   "weight": 12455
+  },
+  {
+   "text": "Pre-surveillance Tech [OC]",
+   "source": "reddit/popular",
+   "weight": 12271
+  },
+  {
+   "text": "[X] We\u2019re not hating PlayStation enough",
+   "source": "reddit/popular",
+   "weight": 12520
+  },
+  {
+   "text": "Megan Fox at a Sports Illustrated event",
+   "source": "reddit/popular",
+   "weight": 12097
+  },
+  {
+   "text": "Chefin it up",
+   "source": "reddit/popular",
+   "weight": 11935
+  },
+  {
+   "text": "Michael Porter Jr on being traded to the Pelicans: \u201cI\u2019m on Uber Eats trying to figure out where can I get some good food? Not good food, just unfried food. That\u2019s been the hardest adjustment. My body doesn\u2019t feel optimal since this trade.\u201d",
+   "source": "reddit/popular",
+   "weight": 11882
+  },
+  {
+   "text": "Badminton",
+   "source": "reddit/popular",
+   "weight": 11923
+  },
+  {
+   "text": "51 Votes Is Enough.Would you support that?",
+   "source": "reddit/popular",
+   "weight": 11863
+  },
+  {
+   "text": "This holiday season, Cheese decided to catch himself on fire",
+   "source": "reddit/popular",
+   "weight": 11585
+  },
+  {
+   "text": "IShowSpeed discovers that fans in South Korea have been calling him by his full name as a sign of respect \u2764\ufe0f",
+   "source": "reddit/popular",
+   "weight": 11495
+  },
+  {
+   "text": "Anyone else enjoy taking a break from the story to just people-watch?",
+   "source": "reddit/popular",
+   "weight": 11343
+  },
+  {
+   "text": "TIL a retired man using a metal detector to help a farmer find a lost hammer in 1992 instead found the Hoxne Hoard, nearly 15,000 Roman coins. The hammer turned up too and is in the British Museum",
+   "source": "reddit/popular",
+   "weight": 11191
+  },
+  {
+   "text": "[Beautiful Trope] Something happens so moving that it stops all the action",
+   "source": "reddit/popular",
+   "weight": 11141
+  },
+  {
+   "text": "Cats forgetting they weigh 9 Pounds",
+   "source": "reddit/popular",
+   "weight": 12269
+  },
+  {
+   "text": "Not the firewood \ud83d\ude2d",
+   "source": "reddit/popular",
+   "weight": 11188
+  },
+  {
+   "text": "\"Duolingo should have an \"l'm going on holiday to this country very soon\" setting so it teaches you \"can I have the bill\" instead of \"the cow boils an egg\"\"",
+   "source": "reddit/popular",
+   "weight": 11409
+  },
+  {
+   "text": "Three gymnasts pull off an insane balancing act on the beach",
+   "source": "reddit/popular",
+   "weight": 11040
+  },
+  {
+   "text": "She left for the night because I went into our daughters room",
+   "source": "reddit/popular",
+   "weight": 11057
+  },
+  {
+   "text": "Japanese mint ice cream rolls with Oreo. Shibuya, Tokyo, Japan.",
+   "source": "reddit/popular",
+   "weight": 10785
+  },
+  {
+   "text": "2027 is gonna be something",
+   "source": "reddit/popular",
+   "weight": 10661
+  },
+  {
+   "text": "Airport Window Cleaner",
+   "source": "reddit/popular",
+   "weight": 10784
+  },
+  {
+   "text": "You wanna fight?",
+   "source": "reddit/popular",
+   "weight": 10650
+  },
+  {
+   "text": "I was wrong about GTA VI on PC",
+   "source": "reddit/popular",
+   "weight": 10459
+  },
+  {
+   "text": "Petah?!?",
+   "source": "reddit/popular",
+   "weight": 10354
+  },
+  {
+   "text": "The Killers Dave Keuning's wife 'completely wheelchair-bound' for the next eight weeks after jumping from window from intruders",
+   "source": "reddit/popular",
+   "weight": 10265
+  },
+  {
+   "text": "Even closed the door, so polite \ud83d\ude2d",
+   "source": "reddit/popular",
+   "weight": 10116
+  },
+  {
+   "text": "U.S. Military Assets Surge Closer to Cuba Amid Rising Tensions",
+   "source": "reddit/popular",
+   "weight": 9956
+  },
+  {
+   "text": "German Language. [OC]",
+   "source": "reddit/popular",
+   "weight": 10156
+  },
+  {
+   "text": "meirl",
+   "source": "reddit/popular",
+   "weight": 9814
+  },
+  {
+   "text": "Cameroonian visual artist and content creator Hamed Toumassie highlights traditional looks inspired by all 54 African countries in this transformation video \ud83c\udf0d",
+   "source": "reddit/popular",
+   "weight": 9554
+  },
+  {
+   "text": "my favorite MCU moment is when Tony Stark tells his AI: 'invent time travel. make no mistakes'",
+   "source": "reddit/popular",
+   "weight": 9478
+  },
+  {
+   "text": "I love boundaries \ud83d\udc9c\ud83e\ude75",
+   "source": "reddit/popular",
+   "weight": 9396
+  },
+  {
+   "text": "Whaaa\u2026 petah why\u2019s he asking for corn",
+   "source": "reddit/popular",
+   "weight": 9348
+  },
+  {
+   "text": "Smuggler's Run [OC]",
+   "source": "reddit/popular",
+   "weight": 9302
+  },
+  {
+   "text": "Another masterpiece from Donarumma",
+   "source": "reddit/popular",
+   "weight": 9276
+  },
+  {
+   "text": "Three people die in ICE custody in December, marking grim record",
+   "source": "reddit/popular",
+   "weight": 9297
+  },
+  {
+   "text": "Marble Destruction",
+   "source": "reddit/popular",
+   "weight": 9221
+  },
+  {
+   "text": "Fake charcuterie board I made for a holiday cookie exchange (it\u2019s all sweet!)",
+   "source": "reddit/popular",
+   "weight": 8868
+  },
+  {
+   "text": "cursed_mistranslation",
+   "source": "reddit/popular",
+   "weight": 8887
+  },
+  {
+   "text": "Why is it bad if they are suddenly happy?",
+   "source": "reddit/popular",
+   "weight": 8999
+  },
+  {
+   "text": "Recycling 2003 hits for a brand-new audience.",
+   "source": "reddit/popular",
+   "weight": 8840
+  }
+ ]
+}

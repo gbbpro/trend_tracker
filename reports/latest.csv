@@ -1,10 +1,25 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,avengersdoomsday.ai,available?,0.49,avengers doomsday,rising,1.74,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,wikipedia",Avengers: Doomsday
-2,end2026roundups.com,available?,0.3,end 2026 roundups,steady,1.04,low,generic phrase,11.81,11.81,bluesky,Year-end 2026 roundups
-3,end2026roundups.ai,available?,0.24,end 2026 roundups,steady,1.04,low,generic phrase,82.7,82.7,bluesky,Year-end 2026 roundups
-4,spacestation.com,taken,1.5,space station,breaking out,18.17,medium,sometimes appears as a proper noun,11.81,11.81,"google_news,wikipedia",International Space Station
-5,spacestation.ai,taken,1.2,space station,breaking out,18.17,medium,sometimes appears as a proper noun,82.7,82.7,"google_news,wikipedia",International Space Station
-6,spacestation.co,unknown (no RDAP for .co),0.97,space station,breaking out,18.17,medium,sometimes appears as a proper noun,15.76,31.2,"google_news,wikipedia",International Space Station
-7,avengersdoomsday.com,taken,0.61,avengers doomsday,rising,1.74,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,wikipedia",Avengers: Doomsday
-8,avengersdoomsday.co,unknown (no RDAP for .co),0.4,avengers doomsday,rising,1.74,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,wikipedia",Avengers: Doomsday
-9,end2026roundups.co,unknown (no RDAP for .co),0.2,end 2026 roundups,steady,1.04,low,generic phrase,15.76,31.2,bluesky,Year-end 2026 roundups
+1,jobtoai.ai,available?,1.45,job to ai,new to tracker,1.0,low,generic phrase,82.7,82.7,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+2,turnsviolent.com,available?,1.28,turns violent,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news",Israeli protest against new government turns violent as Eisenkot warns against incitement
+3,japansword.ai,available?,1.24,japan's word,new to tracker,1.0,low,generic phrase,82.7,82.7,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+4,gyurareruterm.com,available?,1.18,gyurareru term,new to tracker,1.0,low,generic phrase,11.81,11.81,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+5,termforlosing.com,available?,1.18,term for losing,new to tracker,1.0,low,generic phrase,11.81,11.81,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+6,turnsviolent.ai,available?,1.03,turns violent,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news",Israeli protest against new government turns violent as Eisenkot warns against incitement
+7,losingyourjob.ai,available?,0.95,losing your job,new to tracker,1.0,low,generic phrase,82.7,82.7,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+8,gyurareruterm.ai,available?,0.95,gyurareru term,new to tracker,1.0,low,generic phrase,82.7,82.7,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+9,termforlosing.ai,available?,0.95,term for losing,new to tracker,1.0,low,generic phrase,82.7,82.7,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+10,avengersdoomsday.ai,available?,0.89,avengers doomsday,rising,2.58,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_news,wikipedia",Avengers: Doomsday
+11,end2026roundups.com,available?,0.3,end 2026 roundups,steady,1.04,low,generic phrase,11.81,11.81,bluesky,Year-end 2026 roundups
+12,end2026roundups.ai,available?,0.24,end 2026 roundups,steady,1.04,low,generic phrase,82.7,82.7,bluesky,Year-end 2026 roundups
+13,jobtoai.com,taken,1.82,job to ai,new to tracker,1.0,low,generic phrase,11.81,11.81,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+14,japansword.com,taken,1.55,japan's word,new to tracker,1.0,low,generic phrase,11.81,11.81,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+15,losingyourjob.com,taken,1.18,losing your job,new to tracker,1.0,low,generic phrase,11.81,11.81,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+16,jobtoai.co,unknown (no RDAP for .co),1.18,job to ai,new to tracker,1.0,low,generic phrase,15.76,31.2,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+17,avengersdoomsday.com,taken,1.11,avengers doomsday,rising,2.58,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_news,wikipedia",Avengers: Doomsday
+18,japansword.co,unknown (no RDAP for .co),1.0,japan's word,new to tracker,1.0,low,generic phrase,15.76,31.2,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+19,turnsviolent.co,unknown (no RDAP for .co),0.83,turns violent,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news",Israeli protest against new government turns violent as Eisenkot warns against incitement
+20,losingyourjob.co,unknown (no RDAP for .co),0.77,losing your job,new to tracker,1.0,low,generic phrase,15.76,31.2,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+21,gyurareruterm.co,unknown (no RDAP for .co),0.77,gyurareru term,new to tracker,1.0,low,generic phrase,15.76,31.2,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+22,termforlosing.co,unknown (no RDAP for .co),0.77,term for losing,new to tracker,1.0,low,generic phrase,15.76,31.2,"hackernews,reddit/popular","Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+23,avengersdoomsday.co,unknown (no RDAP for .co),0.72,avengers doomsday,rising,2.58,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_news,wikipedia",Avengers: Doomsday
+24,end2026roundups.co,unknown (no RDAP for .co),0.2,end 2026 roundups,steady,1.04,low,generic phrase,15.76,31.2,bluesky,Year-end 2026 roundups

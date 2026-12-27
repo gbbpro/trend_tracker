@@ -1,0 +1,15 @@
+ 1. jobtoai.ai               available?   new to tracker risk=low    job to ai
+ 2. turnsviolent.com         available?   new to tracker risk=low    turns violent
+ 3. japansword.ai            available?   new to tracker risk=low    japan's word
+ 4. gyurareruterm.com        available?   new to tracker risk=low    gyurareru term
+ 5. termforlosing.com        available?   new to tracker risk=low    term for losing
+ 6. turnsviolent.ai          available?   new to tracker risk=low    turns violent
+ 7. losingyourjob.ai         available?   new to tracker risk=low    losing your job
+ 8. gyurareruterm.ai         available?   new to tracker risk=low    gyurareru term
+ 9. termforlosing.ai         available?   new to tracker risk=low    term for losing
+10. avengersdoomsday.ai      available?   rising         risk=medium avengers doomsday
+11. end2026roundups.com      available?   steady         risk=low    end 2026 roundups
+12. end2026roundups.ai       available?   steady         risk=low    end 2026 roundups
+13. jobtoai.com              taken        new to tracker risk=low    job to ai
+14. japansword.com           taken        new to tracker risk=low    japan's word
+15. losingyourjob.com        taken        new to tracker risk=low    losing your job
