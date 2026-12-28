@@ -1,0 +1,4 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,militaryaction.ai,available?,0.55,military action,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,reddit/popular",Senators question Cuba military action
+2,militaryaction.com,taken,0.69,military action,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,reddit/popular",Senators question Cuba military action
+3,militaryaction.co,unknown (no RDAP for .co),0.45,military action,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,reddit/popular",Senators question Cuba military action
