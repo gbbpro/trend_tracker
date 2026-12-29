@@ -1,0 +1,15 @@
+ 1. oldboy.ai                available?   new to tracker risk=low    old boy
+ 2. strikesraise.com         available?   new to tracker risk=low    strikes raise
+ 3. raisesuspicion.com       available?   new to tracker risk=low    raise suspicion
+ 4. strikesraise.ai          available?   new to tracker risk=low    strikes raise
+ 5. raisesuspicion.ai        available?   new to tracker risk=low    raise suspicion
+ 6. avengersdoomsday.ai      available?   rising         risk=medium avengers doomsday
+ 7. oldboy.com               taken        new to tracker risk=low    old boy
+ 8. oldboy.co                taken        new to tracker risk=low    old boy
+ 9. welltimed.com            taken        new to tracker risk=low    well timed
+10. policeofficer.com        taken        new to tracker risk=low    police officer
+11. welltimed.ai             taken        new to tracker risk=low    well timed
+12. policeofficer.ai         taken        new to tracker risk=low    police officer
+13. insidertrading.com       taken        new to tracker risk=low    insider trading
+14. braincell.com            taken        new to tracker risk=medium brain cell
+15. welltimed.co             taken        new to tracker risk=low    well timed
