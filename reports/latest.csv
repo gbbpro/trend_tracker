@@ -1,25 +1,4 @@
 rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
-1,oldboy.ai,available?,1.56,old boy,new to tracker,1.0,low,generic phrase,71.4,71.4,"google_news,reddit/popular","Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China’s criticism"
-2,strikesraise.com,available?,0.92,strikes raise,new to tracker,1.0,low,generic phrase,11.08,11.08,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-3,raisesuspicion.com,available?,0.92,raise suspicion,new to tracker,1.0,low,generic phrase,11.08,11.08,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-4,strikesraise.ai,available?,0.74,strikes raise,new to tracker,1.0,low,generic phrase,71.4,71.4,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-5,raisesuspicion.ai,available?,0.74,raise suspicion,new to tracker,1.0,low,generic phrase,71.4,71.4,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-6,avengersdoomsday.ai,available?,0.48,avengers doomsday,rising,1.73,medium,sometimes appears as a proper noun,71.4,71.4,"bluesky,wikipedia",Avengers: Doomsday
-7,oldboy.com,taken,1.95,old boy,new to tracker,1.0,low,generic phrase,11.08,11.08,"google_news,reddit/popular","Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China’s criticism"
-8,oldboy.co,taken,1.27,old boy,new to tracker,1.0,low,generic phrase,25.0,27.0,"google_news,reddit/popular","Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China’s criticism"
-9,welltimed.com,taken,1.21,well timed,new to tracker,1.0,low,generic phrase,11.08,11.08,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-10,policeofficer.com,taken,1.2,police officer,new to tracker,1.0,low,generic phrase,11.08,11.08,"google_news,reddit/popular",New details emerge after Oregon police officer shoots and kills woman on her way home to Utah for Christmas
-11,welltimed.ai,taken,0.97,well timed,new to tracker,1.0,low,generic phrase,71.4,71.4,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-12,policeofficer.ai,taken,0.96,police officer,new to tracker,1.0,low,generic phrase,71.4,71.4,"google_news,reddit/popular",New details emerge after Oregon police officer shoots and kills woman on her way home to Utah for Christmas
-13,insidertrading.com,taken,0.92,insider trading,new to tracker,1.0,low,generic phrase,11.08,11.08,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-14,braincell.com,taken,0.89,brain cell,new to tracker,1.0,medium,sometimes appears as a proper noun,11.08,11.08,"google_news,reddit/popular",Popular sugar substitute linked to brain cell damage and increased stroke risk
-15,welltimed.co,taken,0.79,well timed,new to tracker,1.0,low,generic phrase,25.0,27.0,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-16,policeofficer.co,unknown (no RDAP for .co),0.78,police officer,new to tracker,1.0,low,generic phrase,25.0,27.0,"google_news,reddit/popular",New details emerge after Oregon police officer shoots and kills woman on her way home to Utah for Christmas
-17,insidertrading.ai,taken,0.74,insider trading,new to tracker,1.0,low,generic phrase,71.4,71.4,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-18,braincell.ai,taken,0.72,brain cell,new to tracker,1.0,medium,sometimes appears as a proper noun,71.4,71.4,"google_news,reddit/popular",Popular sugar substitute linked to brain cell damage and increased stroke risk
-19,strikesraise.co,unknown (no RDAP for .co),0.6,strikes raise,new to tracker,1.0,low,generic phrase,25.0,27.0,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-20,insidertrading.co,taken,0.6,insider trading,new to tracker,1.0,low,generic phrase,25.0,27.0,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-21,raisesuspicion.co,unknown (no RDAP for .co),0.6,raise suspicion,new to tracker,1.0,low,generic phrase,25.0,27.0,"google_news,hackernews",Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading
-22,avengersdoomsday.com,taken,0.6,avengers doomsday,rising,1.73,medium,sometimes appears as a proper noun,11.08,11.08,"bluesky,wikipedia",Avengers: Doomsday
-23,braincell.co,taken,0.58,brain cell,new to tracker,1.0,medium,sometimes appears as a proper noun,25.0,27.0,"google_news,reddit/popular",Popular sugar substitute linked to brain cell damage and increased stroke risk
-24,avengersdoomsday.co,unknown (no RDAP for .co),0.39,avengers doomsday,rising,1.73,medium,sometimes appears as a proper noun,25.0,27.0,"bluesky,wikipedia",Avengers: Doomsday
+1,collegefootball.com,taken,0.35,college football,fading,0.7,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_trends",college football playoffs schedule
+2,collegefootball.ai,taken,0.28,college football,fading,0.7,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_trends",college football playoffs schedule
+3,collegefootball.co,taken,0.23,college football,fading,0.7,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_trends",college football playoffs schedule

@@ -1,0 +1,4 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,collegefootball.com,taken,0.35,college football,fading,0.7,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,google_trends",college football playoffs schedule
+2,collegefootball.ai,taken,0.28,college football,fading,0.7,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,google_trends",college football playoffs schedule
+3,collegefootball.co,taken,0.23,college football,fading,0.7,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,google_trends",college football playoffs schedule
