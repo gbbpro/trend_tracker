@@ -1,0 +1,6 @@
+ 1. worldwelcomes.com        available?   new to tracker risk=low    world welcomes
+ 2. worldwelcomes.ai         available?   new to tracker risk=low    world welcomes
+ 3. welcomes2027.com         available?   new to tracker risk=low    welcomes 2027
+ 4. welcomes2027.ai          available?   new to tracker risk=low    welcomes 2027
+ 5. worldwelcomes.co         unknown (no RDAP for .co) new to tracker risk=low    world welcomes
+ 6. welcomes2027.co          unknown (no RDAP for .co) new to tracker risk=low    welcomes 2027

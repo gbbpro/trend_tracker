@@ -1,0 +1,7 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,worldwelcomes.com,available?,1.25,world welcomes,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news","World welcomes 2027 with fireworks, music and traditional ceremonies"
+2,worldwelcomes.ai,available?,1.0,world welcomes,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news","World welcomes 2027 with fireworks, music and traditional ceremonies"
+3,welcomes2027.com,available?,0.94,welcomes 2027,new to tracker,1.0,low,generic phrase,11.81,11.81,"bluesky,google_news","World welcomes 2027 with fireworks, music and traditional ceremonies"
+4,welcomes2027.ai,available?,0.75,welcomes 2027,new to tracker,1.0,low,generic phrase,82.7,82.7,"bluesky,google_news","World welcomes 2027 with fireworks, music and traditional ceremonies"
+5,worldwelcomes.co,unknown (no RDAP for .co),0.81,world welcomes,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news","World welcomes 2027 with fireworks, music and traditional ceremonies"
+6,welcomes2027.co,unknown (no RDAP for .co),0.61,welcomes 2027,new to tracker,1.0,low,generic phrase,15.76,31.2,"bluesky,google_news","World welcomes 2027 with fireworks, music and traditional ceremonies"
