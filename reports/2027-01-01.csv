@@ -1,0 +1,10 @@
+rank,domain,status,score,phrase,stage,velocity,risk,risk_why,register_usd,renew_usd,sources,example
+1,digger2026.com,available?,0.93,digger 2026,rising,2.17,medium,sometimes appears as a proper noun,11.81,11.81,"reddit/popular,wikipedia",Digger (2026 film)
+2,digger2026.ai,available?,0.74,digger 2026,rising,2.17,medium,sometimes appears as a proper noun,82.7,82.7,"reddit/popular,wikipedia",Digger (2026 film)
+3,thingsof2027.com,available?,0.31,things of 2027,new to tracker,1.0,low,generic phrase,11.81,11.81,bluesky,First things of 2027 meme
+4,thingsof2027.ai,available?,0.25,things of 2027,new to tracker,1.0,low,generic phrase,82.7,82.7,bluesky,First things of 2027 meme
+5,publicdomain.com,taken,0.76,public domain,new to tracker,1.0,medium,sometimes appears as a proper noun,11.81,11.81,"bluesky,hackernews",Public Domain Day 2027 in Literature
+6,publicdomain.ai,taken,0.61,public domain,new to tracker,1.0,medium,sometimes appears as a proper noun,82.7,82.7,"bluesky,hackernews",Public Domain Day 2027 in Literature
+7,digger2026.co,unknown (no RDAP for .co),0.6,digger 2026,rising,2.17,medium,sometimes appears as a proper noun,15.76,31.2,"reddit/popular,wikipedia",Digger (2026 film)
+8,publicdomain.co,taken,0.5,public domain,new to tracker,1.0,medium,sometimes appears as a proper noun,15.76,31.2,"bluesky,hackernews",Public Domain Day 2027 in Literature
+9,thingsof2027.co,unknown (no RDAP for .co),0.2,things of 2027,new to tracker,1.0,low,generic phrase,15.76,31.2,bluesky,First things of 2027 meme

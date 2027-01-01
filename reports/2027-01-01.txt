@@ -1,0 +1,9 @@
+ 1. digger2026.com           available?   rising         risk=medium digger 2026
+ 2. digger2026.ai            available?   rising         risk=medium digger 2026
+ 3. thingsof2027.com         available?   new to tracker risk=low    things of 2027
+ 4. thingsof2027.ai          available?   new to tracker risk=low    things of 2027
+ 5. publicdomain.com         taken        new to tracker risk=medium public domain
+ 6. publicdomain.ai          taken        new to tracker risk=medium public domain
+ 7. digger2026.co            unknown (no RDAP for .co) rising         risk=medium digger 2026
+ 8. publicdomain.co          taken        new to tracker risk=medium public domain
+ 9. thingsof2027.co          unknown (no RDAP for .co) new to tracker risk=low    things of 2027
